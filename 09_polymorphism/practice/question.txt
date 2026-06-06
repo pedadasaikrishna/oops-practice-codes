@@ -1,0 +1,149 @@
+POLYMORPHISM - PRACTICE QUESTIONS
+
+Question 1
+
+Create a Calculator class.
+
+Overload:
+
+- add(int, int)
+- add(int, int, int)
+- add(double, double)
+
+
+--------------------------------------------------
+
+Question 2
+
+Create a Printer class.
+
+Overload:
+
+- print(String)
+- print(int)
+- print(double)
+
+
+--------------------------------------------------
+
+Question 3
+
+Create an Employee class.
+
+Overload:
+
+- display()
+- display(String name)
+- display(String name, int age)
+
+
+--------------------------------------------------
+
+Question 4
+
+Create a Shape class.
+
+Method:
+- area()
+
+Create:
+
+- Circle
+- Rectangle
+
+Override area().
+
+
+--------------------------------------------------
+
+Question 5
+
+Create an Animal class.
+
+Method:
+- sound()
+
+Create:
+
+- Dog
+- Cat
+- Cow
+
+Override sound() in all child classes.
+
+
+--------------------------------------------------
+
+Question 6
+
+Create a Vehicle class.
+
+Method:
+- start()
+
+Create:
+
+- Car
+- Bike
+
+Override start().
+
+
+--------------------------------------------------
+
+Question 7
+
+Create a Payment class.
+
+Method:
+- pay()
+
+Create:
+
+- PhonePe
+- GooglePay
+- Paytm
+
+Override pay().
+
+
+--------------------------------------------------
+
+Question 8
+
+Create a Person class.
+
+Method:
+- introduce()
+
+Create:
+
+- Student
+- Teacher
+
+Override introduce().
+
+
+--------------------------------------------------
+
+Question 9
+
+Create an Animal reference.
+
+Store:
+
+Animal a = new Dog();
+
+Call an overridden method and observe Dynamic Method Dispatch.
+
+
+--------------------------------------------------
+
+Question 10
+
+Create a program demonstrating both:
+
+1. Method Overloading
+2. Method Overriding
+
+in the same project.

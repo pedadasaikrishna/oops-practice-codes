@@ -1,0 +1,151 @@
+INHERITANCE - PRACTICE QUESTIONS
+
+Question 1
+
+Create an Animal class.
+
+Method:
+- eat()
+
+Create a Dog class that inherits Animal.
+
+Call eat() using a Dog object.
+
+
+--------------------------------------------------
+
+Question 2
+
+Create a Vehicle class.
+
+Attributes:
+- brand
+
+Method:
+- start()
+
+Create a Bike class that inherits Vehicle.
+
+
+--------------------------------------------------
+
+Question 3
+
+Create a Person class.
+
+Attributes:
+- name
+- age
+
+Create a Student class that inherits Person.
+
+Print all details.
+
+
+--------------------------------------------------
+
+Question 4
+
+Create Single Inheritance.
+
+Parent:
+- Employee
+
+Child:
+- Manager
+
+Add one method in each class.
+
+
+--------------------------------------------------
+
+Question 5
+
+Create Multilevel Inheritance.
+
+Animal
+  ↓
+Dog
+  ↓
+Puppy
+
+Access methods from all levels.
+
+
+--------------------------------------------------
+
+Question 6
+
+Create Hierarchical Inheritance.
+
+Parent:
+- Vehicle
+
+Children:
+- Car
+- Bike
+
+Call inherited methods from both child classes.
+
+
+--------------------------------------------------
+
+Question 7
+
+Create a Person class.
+
+Method:
+- display()
+
+Create a Teacher class inheriting Person.
+
+Call display() using Teacher object.
+
+
+--------------------------------------------------
+
+Question 8
+
+Create a Vehicle class.
+
+Variable:
+- brand
+
+Create a Car class.
+
+Use super keyword to access the parent variable.
+
+
+--------------------------------------------------
+
+Question 9
+
+Create an Animal class.
+
+Constructor:
+- Print "Animal Constructor"
+
+Create Dog class inheriting Animal.
+
+Observe constructor execution.
+
+
+--------------------------------------------------
+
+Question 10
+
+Create a Person class.
+
+Attributes:
+- name
+
+Method:
+- show()
+
+Create:
+
+- Student
+- Teacher
+- Employee
+
+using Hierarchical Inheritance and access inherited members.

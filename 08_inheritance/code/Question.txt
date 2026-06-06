@@ -1,0 +1,32 @@
+Question: Animal Sound Management System
+
+Create a parent class Animal.
+
+Requirements:
+1. Add a variable:
+   - name
+
+2. Add methods:
+   - eat()
+   - sleep()
+
+3. Create three child classes:
+   - Dog
+   - Cat
+   - Cow
+
+4. Override the sound() method in each child class:
+   - Dog → "Woof Woof!"
+   - Cat → "Meow Meow!"
+   - Cow → "Moo Moo!"
+
+5. Add constructors in all classes and demonstrate constructor chaining using super().
+
+6. In the main method:
+   - Create Animal references for Dog, Cat, and Cow objects.
+   - Store them in an Animal array.
+   - Iterate through the array using a loop.
+   - Call  eat(), and sleep() for each animal.
+
+Goal:
+Understand Inheritance, Dynamic Method Dispatch, Constructor Chaining, and Code Reusability.

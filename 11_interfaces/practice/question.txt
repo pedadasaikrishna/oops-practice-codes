@@ -1,0 +1,141 @@
+INTERFACES - PRACTICE QUESTIONS
+
+Question 1
+
+Create an interface Animal.
+
+Method:
+- sound()
+
+Implement it in:
+
+- Dog
+- Cat
+
+Provide different implementations.
+
+
+--------------------------------------------------
+
+Question 2
+
+Create an interface Shape.
+
+Method:
+- area()
+
+Implement it in:
+
+- Circle
+- Rectangle
+
+
+--------------------------------------------------
+
+Question 3
+
+Create an interface Payment.
+
+Method:
+- pay()
+
+Implement it in:
+
+- PhonePe
+- GooglePay
+- Paytm
+
+
+--------------------------------------------------
+
+Question 4
+
+Create an interface Vehicle.
+
+Method:
+- start()
+
+Implement it in:
+
+- Car
+- Bike
+- Bus
+
+
+--------------------------------------------------
+
+Question 5
+
+Create two interfaces:
+
+- Printable
+- Showable
+
+Implement both in a single class.
+
+
+--------------------------------------------------
+
+Question 6
+
+Create an interface Employee.
+
+Method:
+- work()
+
+Implement it in:
+
+- Developer
+- Tester
+
+
+--------------------------------------------------
+
+Question 7
+
+Create an interface Calculator.
+
+Methods:
+- add()
+- subtract()
+
+Implement it in a class.
+
+
+--------------------------------------------------
+
+Question 8
+
+Create an interface College.
+
+Create a constant:
+
+collegeName
+
+Print it from an implementing class.
+
+
+--------------------------------------------------
+
+Question 9
+
+Create an interface A.
+
+Create interface B that extends A.
+
+Implement B in a class.
+
+
+--------------------------------------------------
+
+Question 10
+
+Create an interface Payment.
+
+Add:
+
+- abstract method
+- default method
+- static method
+
+Implement the interface and call all possible methods.

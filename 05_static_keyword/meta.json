@@ -1,0 +1,11 @@
+{
+  "title": "Static Keyword",
+  "summary": "Explore class-level variables, methods, blocks, and shared behavior using static.",
+  "difficulty": "Beginner",
+  "estimatedTime": "1 Hour",
+  "xp": 125,
+  "order": 5,
+  "category": "Core OOP",
+  "status": "published",
+  "tags": ["static", "class-members", "memory-sharing", "utility-methods"]
+}

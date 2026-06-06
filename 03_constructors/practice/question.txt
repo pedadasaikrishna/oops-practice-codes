@@ -1,0 +1,257 @@
+CONSTRUCTORS - PRACTICE QUESTIONS
+
+Question 1
+
+Create a Student class.
+
+Requirements:
+- name
+- age
+
+Create a No-Argument Constructor that prints:
+"Student Object Created"
+
+Create an object and observe when the constructor gets executed.
+
+
+--------------------------------------------------
+
+Question 2
+
+Create a Car class.
+
+Requirements:
+- brand
+- price
+
+Create a Parameterized Constructor that initializes both variables.
+
+Create two car objects with different values and print their details.
+
+
+--------------------------------------------------
+
+Question 3
+
+Create an Employee class.
+
+Requirements:
+- empId
+- empName
+- salary
+
+Create a No-Argument Constructor that assigns default values.
+
+Print all employee details.
+
+
+--------------------------------------------------
+
+Question 4
+
+Create a Book class.
+
+Requirements:
+- title
+- author
+- price
+
+Create:
+1. No-Argument Constructor
+2. Parameterized Constructor
+
+Create objects using both constructors and print the values.
+
+
+--------------------------------------------------
+
+Question 5
+
+Create a Mobile class.
+
+Requirements:
+- brand
+- ram
+
+Create Constructor Overloading:
+
+Mobile()
+Mobile(String brand)
+Mobile(String brand, int ram)
+
+Create objects using all three constructors.
+
+
+--------------------------------------------------
+
+Question 6
+
+Create a Laptop class.
+
+Requirements:
+- company
+- processor
+- ram
+
+Initialize all values using a Parameterized Constructor.
+
+Create three laptop objects and display details.
+
+
+--------------------------------------------------
+
+Question 7
+
+Create a BankAccount class.
+
+Requirements:
+- accountNumber
+- holderName
+- balance
+
+Create a Parameterized Constructor.
+
+Initialize all attributes through the constructor and print details.
+
+
+--------------------------------------------------
+
+Question 8
+
+Create a Movie class.
+
+Requirements:
+- movieName
+- director
+- rating
+
+Create Constructor Overloading:
+
+Movie()
+Movie(String movieName)
+Movie(String movieName, String director, double rating)
+
+Create objects using all constructors.
+
+
+--------------------------------------------------
+
+Question 9
+
+Create a Rectangle class.
+
+Requirements:
+- length
+- width
+
+Create a Parameterized Constructor.
+
+Create multiple rectangle objects and display their dimensions.
+
+
+--------------------------------------------------
+
+Question 10
+
+Create a Product class.
+
+Requirements:
+- productId
+- productName
+- price
+
+Create:
+- No-Argument Constructor
+- Parameterized Constructor
+
+Create objects using both constructors and print all values.
+
+
+--------------------------------------------------
+
+Question 11
+
+Create a College class.
+
+Requirements:
+- collegeName
+- location
+- ranking
+
+Create Constructor Overloading with:
+1 parameter
+2 parameters
+3 parameters
+
+Create objects using every constructor.
+
+
+--------------------------------------------------
+
+Question 12
+
+Create a Player class.
+
+Requirements:
+- name
+- jerseyNumber
+- team
+
+Create a Parameterized Constructor.
+
+Create five player objects and print their details.
+
+
+--------------------------------------------------
+
+Question 13
+
+Create a Hospital class.
+
+Requirements:
+- hospitalName
+- city
+- doctorCount
+
+Use a No-Argument Constructor to assign default values.
+
+Print all details.
+
+
+--------------------------------------------------
+
+Question 14
+
+Create a Dog class.
+
+Requirements:
+- name
+- breed
+- age
+
+Create both:
+- No-Argument Constructor
+- Parameterized Constructor
+
+Create objects using both and compare outputs.
+
+
+--------------------------------------------------
+
+Question 15
+
+Create a University class.
+
+Requirements:
+- universityName
+- state
+- establishedYear
+
+Demonstrate Constructor Overloading using:
+
+University()
+University(String universityName)
+University(String universityName, String state)
+University(String universityName, String state, int establishedYear)
+
+Create objects using all constructors.

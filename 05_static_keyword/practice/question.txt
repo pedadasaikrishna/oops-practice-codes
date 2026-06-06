@@ -1,0 +1,129 @@
+STATIC KEYWORD - PRACTICE QUESTIONS
+
+Question 1
+
+Create a Student class.
+
+Attributes:
+- name
+- rollNo
+- static collegeName
+
+Create multiple objects and demonstrate that the college name is shared.
+
+
+--------------------------------------------------
+
+Question 2
+
+Create an Employee class.
+
+Attributes:
+- empId
+- empName
+- static companyName
+
+Create multiple employees and print their details.
+
+
+--------------------------------------------------
+
+Question 3
+
+Create a Counter class.
+
+Create a static variable count.
+
+Increment count every time an object is created.
+
+Display the total number of objects created.
+
+
+--------------------------------------------------
+
+Question 4
+
+Create a Calculator class.
+
+Create static methods:
+
+- add()
+- subtract()
+- multiply()
+
+Call them using the class name.
+
+
+--------------------------------------------------
+
+Question 5
+
+Create a Utility class.
+
+Create a static method:
+
+displayMessage()
+
+Call it without creating an object.
+
+
+--------------------------------------------------
+
+Question 6
+
+Create a Demo class.
+
+Create:
+- static variable
+- instance variable
+
+Access them appropriately and observe the difference.
+
+
+--------------------------------------------------
+
+Question 7
+
+Create a Bank class.
+
+Create a static variable:
+
+bankName
+
+Create multiple account objects and show that all share the same bank name.
+
+
+--------------------------------------------------
+
+Question 8
+
+Create a Demo class.
+
+Create a static block.
+
+Print a message from the static block and another from the main method.
+
+Observe the execution order.
+
+
+--------------------------------------------------
+
+Question 9
+
+Create a Product class.
+
+Use a static variable to maintain a common GST percentage for all products.
+
+
+--------------------------------------------------
+
+Question 10
+
+Create a School class.
+
+Demonstrate:
+- static variable
+- static method
+- static block
+
+in a single program.

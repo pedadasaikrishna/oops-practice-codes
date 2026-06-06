@@ -1,0 +1,11 @@
+{
+  "title": "Introduction to OOP",
+  "summary": "Learn the foundations of Object-Oriented Programming, its principles, benefits, and real-world applications.",
+  "difficulty": "Beginner",
+  "estimatedTime": "30 Minutes",
+  "xp": 50,
+  "order": 1,
+  "category": "OOP Fundamentals",
+  "status": "published",
+  "tags": ["oop", "fundamentals", "introduction", "programming"]
+}

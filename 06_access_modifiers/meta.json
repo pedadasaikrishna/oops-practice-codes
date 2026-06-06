@@ -1,0 +1,11 @@
+{
+  "title": "Access Modifiers",
+  "summary": "Control visibility and accessibility of classes, methods, and variables using access modifiers.",
+  "difficulty": "Beginner",
+  "estimatedTime": "1 Hour",
+  "xp": 125,
+  "order": 6,
+  "category": "Core OOP",
+  "status": "published",
+  "tags": ["public", "private", "protected", "default"]
+}

@@ -1,0 +1,19 @@
+Create an abstract class Animal.
+
+Abstract Method:
+- sound()
+
+Concrete Method:
+- eat()
+
+Create:
+
+- Dog
+- Cat
+
+Implement sound() differently in both classes.
+
+Create objects and call methods.
+
+Goal:
+Understand how abstract classes define common behavior while forcing child classes to provide specific implementations.

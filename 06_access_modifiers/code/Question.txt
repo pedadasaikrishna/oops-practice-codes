@@ -1,0 +1,18 @@
+Create a BankAccount class.
+
+Attributes:
+- accountNumber
+- accountHolder
+- balance
+
+Make balance private.
+
+Create public methods:
+
+- setBalance()
+- getBalance()
+
+Create an object and access balance through methods only.
+
+Goal:
+Understand why private variables are used and how access modifiers provide security.

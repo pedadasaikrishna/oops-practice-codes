@@ -1,0 +1,11 @@
+{
+  "title": "Encapsulation",
+  "summary": "Protect object data using data hiding, private members, getters, and setters.",
+  "difficulty": "Intermediate",
+  "estimatedTime": "1.5 Hours",
+  "xp": 150,
+  "order": 7,
+  "category": "OOP Pillars",
+  "status": "published",
+  "tags": ["encapsulation", "data-hiding", "getters", "setters"]
+}

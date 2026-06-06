@@ -1,0 +1,1 @@
+Create a student class with three attributes name, age and rollNo . Create an object of the student class and assign values to the attributes and print them.

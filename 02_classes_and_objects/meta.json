@@ -1,0 +1,11 @@
+{
+  "title": "Classes and Objects",
+  "summary": "Understand classes as blueprints and objects as real-world instances created from them.",
+  "difficulty": "Beginner",
+  "estimatedTime": "1 Hour",
+  "xp": 100,
+  "order": 2,
+  "category": "Core OOP",
+  "status": "published",
+  "tags": ["classes", "objects", "instance", "oop"]
+}

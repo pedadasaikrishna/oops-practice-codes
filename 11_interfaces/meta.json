@@ -1,0 +1,11 @@
+{
+  "title": "Interfaces",
+  "summary": "Implement contracts, achieve multiple inheritance, and understand interface-based design.",
+  "difficulty": "Intermediate",
+  "estimatedTime": "2 Hours",
+  "xp": 200,
+  "order": 11,
+  "category": "OOP Pillars",
+  "status": "published",
+  "tags": ["interfaces", "multiple-inheritance", "contracts", "diamond-problem"]
+}

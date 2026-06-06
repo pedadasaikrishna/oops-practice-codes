@@ -1,0 +1,27 @@
+question 1) Create a Calculator class.
+
+Create multiple methods with the same name:
+    add(int a, int b)
+    add(int a, int b, int c)
+    add(double a, double b)
+
+Call all methods.
+
+Goal:
+Understand Method Overloading (Compile-Time Polymorphism).
+
+question 2) Create a Payment class.
+
+Method:
+- pay()
+
+Create child:
+
+- PhonePe
+- GooglePay
+- Paytm
+
+Override pay().
+
+Goal:
+Understand Method Overriding(Run-Time Polymorphism).

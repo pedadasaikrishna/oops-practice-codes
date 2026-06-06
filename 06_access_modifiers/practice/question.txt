@@ -1,0 +1,132 @@
+ACCESS MODIFIERS - PRACTICE QUESTIONS
+
+Question 1
+
+Create a Student class.
+
+Attributes:
+- name
+- age
+
+Make age private.
+
+Create setter and getter methods.
+
+
+--------------------------------------------------
+
+Question 2
+
+Create an Employee class.
+
+Attributes:
+- empId
+- empName
+- salary
+
+Make salary private and access it through methods.
+
+
+--------------------------------------------------
+
+Question 3
+
+Create a BankAccount class.
+
+Attributes:
+- accountNumber
+- balance
+
+Make balance private.
+
+Implement deposit and withdraw methods.
+
+
+--------------------------------------------------
+
+Question 4
+
+Create a Car class.
+
+Attributes:
+- brand
+- model
+- price
+
+Use private variables and public getter/setter methods.
+
+
+--------------------------------------------------
+
+Question 5
+
+Create a Product class.
+
+Store product details using private variables.
+
+Access them through public methods.
+
+
+--------------------------------------------------
+
+Question 6
+
+Create a Vehicle class.
+
+Declare a protected variable:
+
+brand
+
+Create a child class and access brand inside it.
+
+
+--------------------------------------------------
+
+Question 7
+
+Create a College class.
+
+Use default access for variables and methods.
+
+Access them from another class in the same package.
+
+
+--------------------------------------------------
+
+Question 8
+
+Create a Student class.
+
+Create:
+
+- private variable
+- default variable
+- protected variable
+- public variable
+
+Observe which members are accessible.
+
+
+--------------------------------------------------
+
+Question 9
+
+Create a Hospital class.
+
+Store doctorCount as private.
+
+Provide public methods to update and retrieve it.
+
+
+--------------------------------------------------
+
+Question 10
+
+Create a User class.
+
+Store password as private.
+
+Allow access only through getter and setter methods.
+
+Goal:
+Understand how encapsulation uses access modifiers.

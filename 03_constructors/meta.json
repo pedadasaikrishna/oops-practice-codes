@@ -1,0 +1,11 @@
+{
+  "title": "Constructors",
+  "summary": "Master object initialization using default, no-argument, parameterized, and overloaded constructors.",
+  "difficulty": "Beginner",
+  "estimatedTime": "1.5 Hours",
+  "xp": 125,
+  "order": 3,
+  "category": "Core OOP",
+  "status": "published",
+  "tags": ["constructors", "initialization", "overloading", "objects"]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Polymorphism",
+  "summary": "Understand compile-time and runtime polymorphism through method overloading and overriding.",
+  "difficulty": "Intermediate",
+  "estimatedTime": "2 Hours",
+  "xp": 200,
+  "order": 9,
+  "category": "OOP Pillars",
+  "status": "published",
+  "tags": ["polymorphism", "overloading", "overriding", "dynamic-dispatch"]
+}

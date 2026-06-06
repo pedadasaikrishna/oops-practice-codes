@@ -1,0 +1,133 @@
+ENCAPSULATION - PRACTICE QUESTIONS
+
+Question 1
+
+Create a Student class.
+
+Private Variables:
+- name
+- age
+
+Create getter and setter methods.
+
+
+--------------------------------------------------
+
+Question 2
+
+Create an Employee class.
+
+Private Variables:
+- empId
+- empName
+- salary
+
+Access salary only through getter and setter methods.
+
+
+--------------------------------------------------
+
+Question 3
+
+Create a BankAccount class.
+
+Private Variables:
+- accountNumber
+- balance
+
+Prevent negative balance using validation.
+
+
+--------------------------------------------------
+
+Question 4
+
+Create a Product class.
+
+Private Variables:
+- productId
+- productName
+- price
+
+Create getter and setter methods for all variables.
+
+
+--------------------------------------------------
+
+Question 5
+
+Create a Mobile class.
+
+Private Variables:
+- brand
+- ram
+- storage
+
+Display data using getter methods.
+
+
+--------------------------------------------------
+
+Question 6
+
+Create a Car class.
+
+Private Variables:
+- brand
+- model
+- price
+
+Allow price updates only if the value is greater than zero.
+
+
+--------------------------------------------------
+
+Question 7
+
+Create a College class.
+
+Private Variables:
+- collegeName
+- location
+
+Create methods to read and update values.
+
+
+--------------------------------------------------
+
+Question 8
+
+Create a Hospital class.
+
+Private Variables:
+- hospitalName
+- doctorCount
+
+Validate doctorCount before updating.
+
+
+--------------------------------------------------
+
+Question 9
+
+Create a User class.
+
+Private Variables:
+- username
+- password
+
+Allow password updates only through setter methods.
+
+
+--------------------------------------------------
+
+Question 10
+
+Create a LibraryBook class.
+
+Private Variables:
+- title
+- author
+- price
+
+Create complete getter and setter methods and display all details using getters.

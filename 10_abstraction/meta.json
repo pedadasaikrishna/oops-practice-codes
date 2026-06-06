@@ -1,0 +1,11 @@
+{
+  "title": "Abstraction",
+  "summary": "Focus on essential behavior while hiding implementation details using abstract classes.",
+  "difficulty": "Intermediate",
+  "estimatedTime": "1.5 Hours",
+  "xp": 175,
+  "order": 10,
+  "category": "OOP Pillars",
+  "status": "published",
+  "tags": ["abstraction", "abstract-class", "abstract-method", "design"]
+}

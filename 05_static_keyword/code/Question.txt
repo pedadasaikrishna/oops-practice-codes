@@ -1,0 +1,15 @@
+Create a Student class.
+
+Attributes:
+- name
+- rollNo
+- static collegeName
+
+Assign the same college name to all students.
+
+Create 3 student objects.
+
+Print details and observe that all objects share the same collegeName.
+
+Goal:
+Understand that static variables belong to the class and are shared among all objects.

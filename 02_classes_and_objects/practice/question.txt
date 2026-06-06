@@ -1,0 +1,54 @@
+Question 1
+
+Create a Car class.
+
+Attributes:
+- brand
+- model
+- price
+
+Create 2 car objects and print their details.
+
+Question 2
+
+Create a Book class.
+
+Attributes:
+- title
+- author
+- price
+
+Create 3 book objects and display their information.
+
+Question 3
+
+Create a Mobile class.
+
+Attributes:
+- brand
+- ram
+- storage
+
+Create 2 mobile objects and print their configurations.
+
+Question 4
+
+Create a Student class.
+
+Attributes:
+- name
+- age
+- branch
+
+Create 5 student objects and print their details.
+
+Question 5
+
+Create a Movie class.
+
+Attributes:
+- movieName
+- director
+- rating
+
+Create 3 movie objects and display all movie information.

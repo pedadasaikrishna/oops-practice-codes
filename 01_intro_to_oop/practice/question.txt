@@ -1,0 +1,45 @@
+After examples, solve these without seeing any code.
+
+Q1 ) Design a Dog class.
+
+Attributes:
+    name
+    breed
+    age
+
+Print dog details.
+
+Q2 ) Design a College class.
+
+Attributes:
+    collegeName
+    location
+    ranking
+
+Create 3 colleges.
+
+Q3 ) Design a Bike class.
+
+Attributes:
+    brand
+    mileage
+    price
+
+Method: showDetails()
+Q4 ) Design a Hospital class.
+
+Attributes:
+    hospitalName
+    doctorCount
+    city
+
+Print details.
+
+Q5 ) Design a Product class.
+
+Attributes:
+    id
+    name
+    price
+
+Method: displayProduct()

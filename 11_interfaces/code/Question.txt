@@ -1,0 +1,22 @@
+Question: Smart Device (Diamond Problem using Interfaces)
+
+Create two interfaces:
+
+1. Camera interfaces
+   Method:
+   - capturePhoto()
+
+2. MusicPlayer interfaces
+   Method:
+   - playMusic()
+
+Create a class SmartPhone that implements both Camera and MusicPlayer.
+
+Implement all methods in SmartPhone.
+
+In the main method:
+- Create a SmartPhone object.
+- Call both methods.
+
+Goal:
+Understand Multiple Inheritance through Interfaces and how Java avoids the Diamond Problem.

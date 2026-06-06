@@ -1,0 +1,7 @@
+Create an Employee class with the following attributes:
+- empId
+- empName
+- salary
+Create 3 employee objects.
+Assign different values to each object.
+Print the details of all employees.

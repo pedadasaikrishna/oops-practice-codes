@@ -1,0 +1,14 @@
+Create a Student class.
+
+Attributes:
+- name
+- age
+
+Create a Parameterized Constructor where parameter names and instance variable names are the same.
+
+Use the this keyword to initialize the object variables.
+
+Create multiple Student objects and print their details.
+
+Goal:
+Understand why this is required when local variables and instance variables have the same name.

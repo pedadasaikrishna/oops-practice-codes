@@ -1,0 +1,11 @@
+{
+  "title": "Inheritance",
+  "summary": "Learn how child classes reuse and extend the functionality of parent classes.",
+  "difficulty": "Intermediate",
+  "estimatedTime": "2 Hours",
+  "xp": 175,
+  "order": 8,
+  "category": "OOP Pillars",
+  "status": "published",
+  "tags": ["inheritance", "extends", "super", "is-a-relationship"]
+}

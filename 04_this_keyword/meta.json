@@ -1,0 +1,11 @@
+{
+  "title": "this Keyword",
+  "summary": "Learn how the this keyword refers to the current object and enables constructor chaining.",
+  "difficulty": "Beginner",
+  "estimatedTime": "45 Minutes",
+  "xp": 100,
+  "order": 4,
+  "category": "Core OOP",
+  "status": "published",
+  "tags": ["this", "current-object", "constructor-chaining", "reference"]
+}

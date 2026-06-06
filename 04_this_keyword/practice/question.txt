@@ -1,0 +1,131 @@
+THIS KEYWORD - PRACTICE QUESTIONS
+
+Question 1
+
+Create an Employee class.
+
+Attributes:
+- empId
+- empName
+
+Use a Parameterized Constructor and initialize variables using this.
+
+
+--------------------------------------------------
+
+Question 2
+
+Create a Car class.
+
+Attributes:
+- brand
+- price
+
+Use this keyword to initialize the instance variables.
+
+
+--------------------------------------------------
+
+Question 3
+
+Create a Book class.
+
+Attributes:
+- title
+- author
+- price
+
+Use this keyword inside a Parameterized Constructor.
+
+
+--------------------------------------------------
+
+Question 4
+
+Create a Mobile class.
+
+Attributes:
+- brand
+- ram
+
+Create a display() method.
+
+Create another method show() and call display() using this.
+
+
+--------------------------------------------------
+
+Question 5
+
+Create a Student class.
+
+Create:
+- Default Constructor
+- Parameterized Constructor
+
+Use this() to call the Default Constructor from the Parameterized Constructor.
+
+
+--------------------------------------------------
+
+Question 6
+
+Create a BankAccount class.
+
+Attributes:
+- accountNumber
+- holderName
+- balance
+
+Initialize all values using this keyword.
+
+
+--------------------------------------------------
+
+Question 7
+
+Create a Laptop class.
+
+Attributes:
+- company
+- processor
+
+Create a method that returns the current object using:
+
+return this;
+
+
+--------------------------------------------------
+
+Question 8
+
+Create a Movie class.
+
+Create a method that passes the current object as an argument using:
+
+methodName(this);
+
+
+--------------------------------------------------
+
+Question 9
+
+Create a College class.
+
+Demonstrate Constructor Chaining using:
+
+this();
+
+
+--------------------------------------------------
+
+Question 10
+
+Create an Employee class.
+
+Demonstrate all major uses of this keyword in a single program:
+
+1. Refer current object variables
+2. Call current object method
+3. Call current class constructor
+4. Return current object
