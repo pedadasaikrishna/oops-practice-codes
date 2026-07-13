@@ -7,5 +7,13 @@
   "order": 1,
   "category": "OOP Fundamentals",
   "status": "published",
-  "tags": ["oop", "fundamentals", "introduction", "programming"]
+  "tags": ["oop", "fundamentals", "introduction", "programming"],
+      "author": {
+        "name": "Path4DSA",
+        "LinkedinProfileUrl": "https://www.linkedin.com/company/path4dsa"
+    },
+    "Contributors": {
+        "name": "Sai Krishna",
+        "LinkedinProfileUrl": "https://www.linkedin.com/in/pedada-sai-krishna-94339b297/"
+    }
 }

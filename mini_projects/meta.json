@@ -1,3 +1,16 @@
 {
-  "status": "Comming soon"
+  "status": "Comming soon",
+  "title": "Mini Projects",
+  "summary": "Apply your OOP knowledge to build real-world projects and enhance your coding skills.",
+  "difficulty": "Advanced",
+  "estimatedTime": "5 Hours",
+  "xp": 300,
+      "author": {
+        "name": "Path4DSA",
+        "LinkedinProfileUrl": "https://www.linkedin.com/company/path4dsa"
+    },
+    "Contributors": {
+        "name": "Sai Krishna",
+        "LinkedinProfileUrl": "https://www.linkedin.com/in/pedada-sai-krishna-94339b297/"
+    }
 }

@@ -7,5 +7,13 @@
   "order": 7,
   "category": "OOP Pillars",
   "status": "published",
-  "tags": ["encapsulation", "data-hiding", "getters", "setters"]
+  "tags": ["encapsulation", "data-hiding", "getters", "setters"],
+      "author": {
+        "name": "Path4DSA",
+        "LinkedinProfileUrl": "https://www.linkedin.com/company/path4dsa"
+    },
+    "Contributors": {
+        "name": "Sai Krishna",
+        "LinkedinProfileUrl": "https://www.linkedin.com/in/pedada-sai-krishna-94339b297/"
+    }
 }

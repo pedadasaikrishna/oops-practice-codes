@@ -7,5 +7,13 @@
   "order": 9,
   "category": "OOP Pillars",
   "status": "published",
-  "tags": ["polymorphism", "overloading", "overriding", "dynamic-dispatch"]
+  "tags": ["polymorphism", "overloading", "overriding", "dynamic-dispatch"],
+      "author": {
+        "name": "Path4DSA",
+        "LinkedinProfileUrl": "https://www.linkedin.com/company/path4dsa"
+    },
+    "Contributors": {
+        "name": "Sai Krishna",
+        "LinkedinProfileUrl": "https://www.linkedin.com/in/pedada-sai-krishna-94339b297/"
+    }
 }
