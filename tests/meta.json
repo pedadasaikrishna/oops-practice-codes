@@ -1,0 +1,25 @@
+{
+  "title": "OOP Practice Tests",
+    "description": "Practice tests covering all Object-Oriented Programming concepts from basics to advanced topics.",
+  "mcqs": [
+    {
+      "id": "test1",
+      "title": "OOP Practice Test",
+      "file": "mcqs/test1.json",
+      "questions": 30,
+      "level": "Intermediate",
+      "time": 15
+    }
+  ],
+
+  "coding": [
+    {
+        "id": "test2",
+        "title": "OOP Coding Test",
+        "file": "coding/links.json",
+        "questions": 5,
+        "level": "Advanced",
+        "time": 30
+    }
+  ]
+}

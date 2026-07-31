@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "question": "What is Object-Oriented Programming (OOP)?",
+    "options": [
+      "A programming paradigm based on objects",
+      "A database management technique",
+      "A networking protocol",
+      "A compiler optimization"
+    ],
+    "correctOption": 1,
+    "explanation": "OOP is a programming paradigm that organizes software around objects containing data and behavior.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is NOT one of the four pillars of OOP?",
+    "options": [
+      "Encapsulation",
+      "Compilation",
+      "Inheritance",
+      "Polymorphism"
+    ],
+    "correctOption": 2,
+    "explanation": "Compilation is not an OOP principle. The four pillars are Encapsulation, Abstraction, Inheritance, and Polymorphism.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "question": "A class is best described as:",
+    "options": [
+      "An instance of an object",
+      "A blueprint for creating objects",
+      "A function",
+      "A package"
+    ],
+    "correctOption": 2,
+    "explanation": "A class acts as a blueprint from which objects are created.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 4,
+    "question": "An object is:",
+    "options": [
+      "A variable",
+      "An instance of a class",
+      "A method",
+      "A constructor"
+    ],
+    "correctOption": 2,
+    "explanation": "An object is a runtime instance of a class.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "question": "Which OOP feature bundles data and methods into a single unit?",
+    "options": [
+      "Inheritance",
+      "Encapsulation",
+      "Polymorphism",
+      "Abstraction"
+    ],
+    "correctOption": 2,
+    "explanation": "Encapsulation combines data and methods into a class and controls access to them.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "question": "Which OOP feature focuses on hiding implementation details?",
+    "options": [
+      "Inheritance",
+      "Abstraction",
+      "Compilation",
+      "Aggregation"
+    ],
+    "correctOption": 2,
+    "explanation": "Abstraction exposes only essential information while hiding implementation details.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 7,
+    "question": "Which OOP concept promotes code reusability?",
+    "options": [
+      "Inheritance",
+      "Abstraction",
+      "Encapsulation",
+      "Overloading"
+    ],
+    "correctOption": 1,
+    "explanation": "Inheritance allows a class to reuse properties and methods from another class.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 8,
+    "question": "Which OOP concept allows one interface to have multiple implementations?",
+    "options": [
+      "Encapsulation",
+      "Abstraction",
+      "Polymorphism",
+      "Composition"
+    ],
+    "correctOption": 3,
+    "explanation": "Polymorphism enables the same interface to behave differently depending on the object.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 9,
+    "question": "Method Overloading is an example of:",
+    "options": [
+      "Runtime Polymorphism",
+      "Compile-time Polymorphism",
+      "Inheritance",
+      "Abstraction"
+    ],
+    "correctOption": 2,
+    "explanation": "Method overloading is resolved during compilation.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 10,
+    "question": "Method Overriding is an example of:",
+    "options": [
+      "Compile-time Polymorphism",
+      "Runtime Polymorphism",
+      "Constructor Chaining",
+      "Static Binding"
+    ],
+    "correctOption": 2,
+    "explanation": "Method overriding is resolved at runtime using dynamic dispatch.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 11,
+    "question": "Which keyword is commonly used to inherit a class in Java?",
+    "options": [
+      "implements",
+      "extends",
+      "inherits",
+      "super"
+    ],
+    "correctOption": 2,
+    "explanation": "The 'extends' keyword is used for class inheritance in Java.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 12,
+    "question": "Which keyword refers to the current object in Java?",
+    "options": [
+      "self",
+      "current",
+      "this",
+      "super"
+    ],
+    "correctOption": 3,
+    "explanation": "The 'this' keyword refers to the current object.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 13,
+    "question": "Which keyword is used to access members of the parent class?",
+    "options": [
+      "parent",
+      "base",
+      "super",
+      "this"
+    ],
+    "correctOption": 3,
+    "explanation": "The 'super' keyword accesses members of the immediate parent class.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 14,
+    "question": "A constructor is mainly used to:",
+    "options": [
+      "Destroy objects",
+      "Initialize objects",
+      "Delete variables",
+      "Call static methods"
+    ],
+    "correctOption": 2,
+    "explanation": "Constructors initialize object state during object creation.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 15,
+    "question": "What is the name of a constructor without parameters?",
+    "options": [
+      "Parameterized Constructor",
+      "Copy Constructor",
+      "Default Constructor",
+      "Static Constructor"
+    ],
+    "correctOption": 3,
+    "explanation": "A constructor without parameters is called a default (or no-argument) constructor.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 16,
+    "question": "Which access modifier provides the highest level of data hiding?",
+    "options": [
+      "public",
+      "protected",
+      "default",
+      "private"
+    ],
+    "correctOption": 4,
+    "explanation": "Private members are accessible only within the same class.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 17,
+    "question": "Which access modifier allows access from anywhere?",
+    "options": [
+      "private",
+      "protected",
+      "public",
+      "default"
+    ],
+    "correctOption": 3,
+    "explanation": "Public members are accessible from any class.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 18,
+    "question": "Which relationship represents an 'IS-A' relationship?",
+    "options": [
+      "Composition",
+      "Aggregation",
+      "Inheritance",
+      "Association"
+    ],
+    "correctOption": 3,
+    "explanation": "Inheritance models an IS-A relationship between classes.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 19,
+    "question": "Which relationship represents a 'HAS-A' relationship?",
+    "options": [
+      "Inheritance",
+      "Association",
+      "Aggregation/Composition",
+      "Polymorphism"
+    ],
+    "correctOption": 3,
+    "explanation": "Aggregation and Composition both represent HAS-A relationships.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 20,
+    "question": "Which OOP principle improves security by preventing direct access to data?",
+    "options": [
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism",
+      "Overloading"
+    ],
+    "correctOption": 1,
+    "explanation": "Encapsulation protects data using access modifiers.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 21,
+    "question": "Which of the following supports runtime method selection?",
+    "options": [
+      "Method Overloading",
+      "Method Overriding",
+      "Constructor Overloading",
+      "Static Methods"
+    ],
+    "correctOption": 2,
+    "explanation": "Runtime method selection occurs through method overriding.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 22,
+    "question": "Which keyword prevents a method from being overridden in Java?",
+    "options": [
+      "static",
+      "private",
+      "const",
+      "final"
+    ],
+    "correctOption": 4,
+    "explanation": "A final method cannot be overridden.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 23,
+    "question": "Which keyword prevents a class from being inherited?",
+    "options": [
+      "static",
+      "private",
+      "final",
+      "abstract"
+    ],
+    "correctOption": 3,
+    "explanation": "A final class cannot be extended.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 24,
+    "question": "Which OOP principle allows extending an existing class without modifying it?",
+    "options": [
+      "Inheritance",
+      "Compilation",
+      "Encapsulation",
+      "Packaging"
+    ],
+    "correctOption": 1,
+    "explanation": "Inheritance extends existing functionality by creating derived classes.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 25,
+    "question": "Which type of inheritance is NOT directly supported for classes in Java?",
+    "options": [
+      "Single",
+      "Multilevel",
+      "Hierarchical",
+      "Multiple"
+    ],
+    "correctOption": 4,
+    "explanation": "Java does not support multiple inheritance through classes to avoid ambiguity.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 26,
+    "question": "An abstract class:",
+    "options": [
+      "Can always be instantiated",
+      "Cannot be instantiated directly",
+      "Cannot contain methods",
+      "Cannot have constructors"
+    ],
+    "correctOption": 2,
+    "explanation": "Abstract classes serve as base classes and cannot be instantiated directly.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 27,
+    "question": "Which of the following best describes polymorphism?",
+    "options": [
+      "One object, one behavior",
+      "One interface, many implementations",
+      "Many classes, one constructor",
+      "One class, many variables"
+    ],
+    "correctOption": 2,
+    "explanation": "Polymorphism allows different implementations behind a common interface.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 28,
+    "question": "Why are getter and setter methods commonly used?",
+    "options": [
+      "To improve compilation speed",
+      "To support encapsulation",
+      "To enable inheritance",
+      "To reduce memory usage"
+    ],
+    "correctOption": 2,
+    "explanation": "Getters and setters provide controlled access to private fields.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 29,
+    "question": "Which feature allows an object to take many forms?",
+    "options": [
+      "Abstraction",
+      "Encapsulation",
+      "Polymorphism",
+      "Aggregation"
+    ],
+    "correctOption": 3,
+    "explanation": "Polymorphism enables an object reference to refer to different object types.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 30,
+    "question": "Which statement about OOP is TRUE?",
+    "options": [
+      "Objects cannot communicate with each other",
+      "Classes are created from objects",
+      "Objects are created from classes",
+      "Inheritance hides implementation details"
+    ],
+    "correctOption": 3,
+    "explanation": "Objects are instances created from class definitions.",
+    "difficulty": "Easy"
+  }
+]
