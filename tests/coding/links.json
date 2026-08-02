@@ -1,0 +1,250 @@
+[
+  {
+    "question_id": 1,
+    "question": "Design a Class",
+    "platform": "GeeksforGeeks",
+    "question_link": "https://www.geeksforgeeks.org/problems/design-a-class/1",
+    "topics": ["Classes", "Objects", "Methods"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 2,
+    "question": "Constructor",
+    "platform": "GeeksforGeeks",
+    "question_link": "https://www.geeksforgeeks.org/problems/constructor/1",
+    "topics": ["Classes", "Objects", "Constructors", "Object Initialization"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 3,
+    "question": "Constructor Overloading",
+    "platform": "GeeksforGeeks",
+    "question_link": "https://www.geeksforgeeks.org/problems/constructor-overloading/1",
+    "topics": ["Constructors", "Constructor Overloading", "Object Initialization"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 4,
+    "question": "Addition",
+    "platform": "GeeksforGeeks",
+    "question_link": "https://www.geeksforgeeks.org/problems/addition/1",
+    "topics": ["Classes", "Objects", "Methods", "Static Methods"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 5,
+    "question": "Encapsulation in Java",
+    "platform": "GeeksforGeeks",
+    "question_link": "https://www.geeksforgeeks.org/problems/encapsulation-in-java/0",
+    "topics": ["Encapsulation", "Data Hiding", "Private Fields", "Getters", "Setters"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 6,
+    "question": "Inheritance in Java",
+    "platform": "GeeksforGeeks",
+    "question_link": "https://www.geeksforgeeks.org/problems/inheritance-in-java/1",
+    "topics": ["Inheritance", "Parent Class", "Child Class", "Code Reusability"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 7,
+    "question": "Method Overloading in Java",
+    "platform": "GeeksforGeeks",
+    "question_link": "https://www.geeksforgeeks.org/problems/method-overloading-in-java/1",
+    "topics": ["Method Overloading", "Compile-Time Polymorphism", "Methods"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 8,
+    "question": "Abstraction in Java",
+    "platform": "GeeksforGeeks",
+    "question_link": "https://www.geeksforgeeks.org/problems/abstraction-in-java/1",
+    "topics": ["Abstraction", "Abstract Classes", "Abstract Methods", "Inheritance"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 9,
+    "question": "Inheritance",
+    "platform": "HackerRank",
+    "question_link": "https://www.hackerrank.com/challenges/inheritance/problem",
+    "topics": ["Inheritance", "Parent Class", "Child Class", "Constructors", "Method Overriding"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 10,
+    "question": "Java Inheritance I",
+    "platform": "HackerRank",
+    "question_link": "https://www.hackerrank.com/challenges/java-inheritance-1/problem",
+    "topics": ["Inheritance", "extends", "Code Reusability", "Methods"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 11,
+    "question": "Inheritance Introduction",
+    "platform": "HackerRank",
+    "question_link": "https://www.hackerrank.com/challenges/inheritance-introduction/problem",
+    "topics": ["Inheritance", "Base Class", "Derived Class", "Polymorphism"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 12,
+    "question": "Java Interface",
+    "platform": "HackerRank",
+    "question_link": "https://www.hackerrank.com/challenges/java-interface/problem",
+    "topics": ["Interfaces", "Abstraction", "Polymorphism", "Implementation"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 13,
+    "question": "Java Abstract Class",
+    "platform": "HackerRank",
+    "question_link": "https://www.hackerrank.com/challenges/java-abstract-class/problem",
+    "topics": ["Abstract Classes", "Abstraction", "Inheritance", "Abstract Methods"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 14,
+    "question": "Abstract Classes",
+    "platform": "HackerRank",
+    "question_link": "https://www.hackerrank.com/challenges/abstract-classes/problem",
+    "topics": ["Abstract Classes", "Inheritance", "Method Overriding", "Abstraction"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 15,
+    "question": "Wizards and Warriors",
+    "platform": "Exercism",
+    "question_link": "https://exercism.org/tracks/java/exercises/wizards-and-warriors",
+    "topics": ["Inheritance", "Polymorphism", "Method Overriding", "Class Design"],
+    "complexity": "Easy-Medium"
+  },
+  {
+    "question_id": 16,
+    "question": "Design Parking System",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/problems/design-parking-system/",
+    "topics": ["Classes", "Objects", "Constructors", "Encapsulation", "Design"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 17,
+    "question": "Design HashMap",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/problems/design-hashmap/",
+    "topics": ["Class Design", "Encapsulation", "Methods", "Object State", "Design"],
+    "complexity": "Easy"
+  },
+  {
+    "question_id": 18,
+    "question": "Design Linked List",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/problems/design-linked-list/",
+    "topics": ["Classes", "Objects", "Encapsulation", "Object Relationships", "Design"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 19,
+    "question": "Design Browser History",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/problems/design-browser-history/",
+    "topics": ["Classes", "Objects", "Encapsulation", "State Management", "Design"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 20,
+    "question": "Design a Stack With Increment Operation",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/problems/design-a-stack-with-increment-operation/",
+    "topics": ["Classes", "Objects", "Encapsulation", "Methods", "State Management"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 21,
+    "question": "Design Twitter",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/problems/design-twitter/",
+    "topics": ["Classes", "Objects", "Encapsulation", "Composition", "Object Collaboration", "Design"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 22,
+    "question": "Design Add and Search Words Data Structure",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+    "topics": ["Class Design", "Encapsulation", "Methods", "Object State", "Design"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 23,
+    "question": "Vehicle Rental System",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/tag/object-oriented-design/",
+    "topics": ["Inheritance", "Polymorphism", "Composition", "Interfaces", "Encapsulation"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 24,
+    "question": "Library Management System",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/post/7205594/library-management-system-lld-by-nikhil-se73j/",
+    "topics": ["Classes", "Composition", "Association", "Encapsulation", "Interfaces"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 25,
+    "question": "Vending Machine",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/post/6652386/system-design-notes-by-anonymous_user-83qm/",
+    "topics": ["Abstraction", "Encapsulation", "Composition", "Interfaces", "State Pattern"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 26,
+    "question": "ATM Machine",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/post/6652386/system-design-notes-by-anonymous_user-83qm/",
+    "topics": ["Abstraction", "Encapsulation", "Interfaces", "Composition", "State Management"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 27,
+    "question": "Parking Lot System",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/post/3270191/system-design-parking-lot/",
+    "topics": ["Inheritance", "Polymorphism", "Composition", "Interfaces", "Encapsulation", "SOLID"],
+    "complexity": "Medium-Hard"
+  },
+  {
+    "question_id": 28,
+    "question": "Tic-Tac-Toe",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/tag/object-oriented-design/",
+    "topics": ["Classes", "Objects", "Encapsulation", "Composition", "Polymorphism", "Game State"],
+    "complexity": "Medium"
+  },
+  {
+    "question_id": 29,
+    "question": "Chess Game",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/post/6652386/system-design-notes-by-anonymous_user-83qm/",
+    "topics": ["Inheritance", "Polymorphism", "Abstraction", "Composition", "Interfaces", "Strategy Pattern"],
+    "complexity": "Hard"
+  },
+  {
+    "question_id": 30,
+    "question": "Splitwise",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/post/6652386/system-design-notes-by-anonymous_user-83qm/",
+    "topics": ["Interfaces", "Polymorphism", "Composition", "Strategy Pattern", "SOLID Principles"],
+    "complexity": "Hard"
+  },
+  {
+    "question_id": 31,
+    "question": "Elevator System",
+    "platform": "LeetCode",
+    "question_link": "https://leetcode.com/discuss/post/6652386/system-design-notes-by-anonymous_user-83qm/",
+    "topics": ["Abstraction", "Polymorphism", "Composition", "Interfaces", "State Pattern", "Strategy Pattern", "SOLID"],
+    "complexity": "Hard"
+  }
+]
