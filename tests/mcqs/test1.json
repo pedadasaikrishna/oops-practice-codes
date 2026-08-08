@@ -1,392 +1,422 @@
 [
   {
     "id": 1,
-    "question": "What is Object-Oriented Programming (OOP)?",
+    "question": "Which statement best defines Object-Oriented Programming (OOP)?",
+    "type": "mcq",
     "options": [
-      "A programming paradigm based on objects",
-      "A database management technique",
-      "A networking protocol",
-      "A compiler optimization"
+      "A programming paradigm that organizes software around objects containing state and behavior",
+      "A programming technique used only for database management",
+      "A programming paradigm that eliminates the need for functions",
+      "A compiler optimization technique used to reduce memory usage"
     ],
     "correctOption": 1,
-    "explanation": "OOP is a programming paradigm that organizes software around objects containing data and behavior.",
+    "explanation": "OOP is a programming paradigm that models software using objects that have identity, state, and behavior. It provides mechanisms such as encapsulation, inheritance, polymorphism, and abstraction.",
     "difficulty": "Easy"
   },
   {
     "id": 2,
-    "question": "Which of the following is NOT one of the four pillars of OOP?",
+    "question": "Which statement about a Java object is technically the most accurate?",
+    "type": "mcq",
     "options": [
-      "Encapsulation",
-      "Compilation",
-      "Inheritance",
-      "Polymorphism"
+      "An object is only a reference variable stored in the stack",
+      "An object is a runtime entity and an instance of a class, possessing identity, state, and behavior",
+      "An object is the same thing as a class",
+      "An object exists only during compilation"
     ],
     "correctOption": 2,
-    "explanation": "Compilation is not an OOP principle. The four pillars are Encapsulation, Abstraction, Inheritance, and Polymorphism.",
-    "difficulty": "Easy"
+    "explanation": "A class defines the structure and behavior, while an object is a runtime instance of that class. An object has identity, state represented by its fields, and behavior represented by its methods.",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
-    "question": "A class is best described as:",
+    "question": "What is the primary purpose of a constructor in Java?",
+    "type": "mcq",
     "options": [
-      "An instance of an object",
-      "A blueprint for creating objects",
-      "A function",
-      "A package"
+      "To allocate memory for every method in a class",
+      "To initialize the state of an object during object creation",
+      "To destroy an object manually",
+      "To override methods of the parent class"
     ],
     "correctOption": 2,
-    "explanation": "A class acts as a blueprint from which objects are created.",
-    "difficulty": "Easy"
+    "explanation": "A constructor is used to initialize an object's state. The new operator is responsible for object creation and memory allocation; the constructor initializes the newly created object.",
+    "difficulty": "Medium"
   },
   {
     "id": 4,
-    "question": "An object is:",
+    "question": "Which statement correctly distinguishes encapsulation from data hiding?",
+    "type": "mcq",
     "options": [
-      "A variable",
-      "An instance of a class",
-      "A method",
-      "A constructor"
+      "They are always exactly the same concept",
+      "Encapsulation bundles data and behavior and controls access, while data hiding focuses on restricting direct access to implementation details",
+      "Data hiding means using inheritance, while encapsulation means using polymorphism",
+      "Encapsulation is possible only with interfaces"
     ],
     "correctOption": 2,
-    "explanation": "An object is a runtime instance of a class.",
-    "difficulty": "Easy"
+    "explanation": "Encapsulation is the bundling of data and behavior together while controlling access to that data. Data hiding is specifically concerned with restricting direct access to internal implementation details.",
+    "difficulty": "Medium"
   },
   {
     "id": 5,
-    "question": "Which OOP feature bundles data and methods into a single unit?",
+    "question": "Given class Dog extends Animal, which relationship is being represented?",
+    "type": "mcq",
     "options": [
-      "Inheritance",
-      "Encapsulation",
-      "Polymorphism",
-      "Abstraction"
+      "Dog HAS-A Animal",
+      "Dog USES-A Animal",
+      "Dog IS-A Animal",
+      "Dog OWNS-A Animal"
     ],
-    "correctOption": 2,
-    "explanation": "Encapsulation combines data and methods into a class and controls access to them.",
+    "correctOption": 3,
+    "explanation": "Inheritance represents an IS-A relationship. If Dog extends Animal, Dog is a specialized form of Animal. In contrast, a Car containing an Engine represents a HAS-A relationship.",
     "difficulty": "Easy"
   },
   {
     "id": 6,
-    "question": "Which OOP feature focuses on hiding implementation details?",
+    "question": "Which statement about Java polymorphism is correct?",
+    "type": "mcq",
     "options": [
-      "Inheritance",
-      "Abstraction",
-      "Compilation",
-      "Aggregation"
+      "Method overloading is resolved using the runtime object type",
+      "Method overriding enables runtime polymorphism through dynamic method dispatch",
+      "Static methods participate in runtime overriding exactly like instance methods",
+      "Constructors can be overridden to achieve polymorphism"
     ],
     "correctOption": 2,
-    "explanation": "Abstraction exposes only essential information while hiding implementation details.",
-    "difficulty": "Easy"
+    "explanation": "Overloading is resolved at compile time, while overridden instance methods are selected at runtime based on the actual object. Static methods are hidden rather than overridden, and constructors cannot be overridden.",
+    "difficulty": "Hard"
   },
   {
     "id": 7,
-    "question": "Which OOP concept promotes code reusability?",
+    "question": "Which statement best describes abstraction?",
+    "type": "mcq",
     "options": [
-      "Inheritance",
-      "Abstraction",
-      "Encapsulation",
-      "Overloading"
+      "Exposing every implementation detail to the caller",
+      "Hiding all data permanently from every class",
+      "Exposing essential features while hiding implementation details",
+      "Copying all methods from a parent class"
     ],
-    "correctOption": 1,
-    "explanation": "Inheritance allows a class to reuse properties and methods from another class.",
+    "correctOption": 3,
+    "explanation": "Abstraction focuses on what an object does rather than how it does it. Interfaces and abstract classes are major Java mechanisms for achieving abstraction.",
     "difficulty": "Easy"
   },
   {
     "id": 8,
-    "question": "Which OOP concept allows one interface to have multiple implementations?",
-    "options": [
-      "Encapsulation",
-      "Abstraction",
-      "Polymorphism",
-      "Composition"
-    ],
-    "correctOption": 3,
-    "explanation": "Polymorphism enables the same interface to behave differently depending on the object.",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 9,
-    "question": "Method Overloading is an example of:",
-    "options": [
-      "Runtime Polymorphism",
-      "Compile-time Polymorphism",
-      "Inheritance",
-      "Abstraction"
-    ],
-    "correctOption": 2,
-    "explanation": "Method overloading is resolved during compilation.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 10,
-    "question": "Method Overriding is an example of:",
-    "options": [
-      "Compile-time Polymorphism",
-      "Runtime Polymorphism",
-      "Constructor Chaining",
-      "Static Binding"
-    ],
-    "correctOption": 2,
-    "explanation": "Method overriding is resolved at runtime using dynamic dispatch.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 11,
-    "question": "Which keyword is commonly used to inherit a class in Java?",
-    "options": [
-      "implements",
-      "extends",
-      "inherits",
-      "super"
-    ],
-    "correctOption": 2,
-    "explanation": "The 'extends' keyword is used for class inheritance in Java.",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 12,
-    "question": "Which keyword refers to the current object in Java?",
-    "options": [
-      "self",
-      "current",
-      "this",
-      "super"
-    ],
-    "correctOption": 3,
-    "explanation": "The 'this' keyword refers to the current object.",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 13,
-    "question": "Which keyword is used to access members of the parent class?",
-    "options": [
-      "parent",
-      "base",
-      "super",
-      "this"
-    ],
-    "correctOption": 3,
-    "explanation": "The 'super' keyword accesses members of the immediate parent class.",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 14,
-    "question": "A constructor is mainly used to:",
-    "options": [
-      "Destroy objects",
-      "Initialize objects",
-      "Delete variables",
-      "Call static methods"
-    ],
-    "correctOption": 2,
-    "explanation": "Constructors initialize object state during object creation.",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 15,
-    "question": "What is the name of a constructor without parameters?",
-    "options": [
-      "Parameterized Constructor",
-      "Copy Constructor",
-      "Default Constructor",
-      "Static Constructor"
-    ],
-    "correctOption": 3,
-    "explanation": "A constructor without parameters is called a default (or no-argument) constructor.",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 16,
-    "question": "Which access modifier provides the highest level of data hiding?",
-    "options": [
-      "public",
-      "protected",
-      "default",
-      "private"
-    ],
-    "correctOption": 4,
-    "explanation": "Private members are accessible only within the same class.",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 17,
-    "question": "Which access modifier allows access from anywhere?",
-    "options": [
-      "private",
-      "protected",
-      "public",
-      "default"
-    ],
-    "correctOption": 3,
-    "explanation": "Public members are accessible from any class.",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 18,
-    "question": "Which relationship represents an 'IS-A' relationship?",
-    "options": [
-      "Composition",
-      "Aggregation",
-      "Inheritance",
-      "Association"
-    ],
-    "correctOption": 3,
-    "explanation": "Inheritance models an IS-A relationship between classes.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 19,
-    "question": "Which relationship represents a 'HAS-A' relationship?",
+    "question": "A Car contains an Engine, and the Engine is strongly owned by the Car and is created as part of the Car's lifecycle. Which relationship most closely represents this design?",
+    "type": "mcq",
     "options": [
       "Inheritance",
       "Association",
-      "Aggregation/Composition",
-      "Polymorphism"
+      "Aggregation",
+      "Composition"
+    ],
+    "correctOption": 4,
+    "explanation": "Composition represents a strong ownership relationship where the contained object's lifecycle is closely tied to the containing object. A common example is a House and its Rooms or a Car and a strongly owned Engine.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 9,
+    "question": "Which SOLID principle states that a class should have one reason to change?",
+    "type": "mcq",
+    "options": [
+      "Open/Closed Principle",
+      "Single Responsibility Principle",
+      "Liskov Substitution Principle",
+      "Dependency Inversion Principle"
+    ],
+    "correctOption": 2,
+    "explanation": "The Single Responsibility Principle states that a class should have one responsibility and therefore one primary reason to change.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 10,
+    "question": "Consider: Animal a = new Dog(); a.sound(); Dog overrides sound(). Which implementation should execute when sound() is an instance method?",
+    "type": "mcq",
+    "options": [
+      "Animal.sound(), because the reference type is Animal",
+      "Dog.sound(), because runtime dispatch uses the actual object",
+      "Neither method, because upcasting disables overriding",
+      "Both methods automatically execute"
+    ],
+    "correctOption": 2,
+    "explanation": "The reference type determines what members are accessible at compile time, but an overridden instance method is selected using the actual runtime object. Since the object is a Dog, Dog.sound() executes.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 11,
+    "question": "What is the output of the following Java code?\n\nclass Parent {\n    Parent() {\n        System.out.print("P ");\n    }\n}\n\nclass Child extends Parent {\n    Child() {\n        System.out.print("C ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Child c = new Child();\n    }\n}",
+    "type": "debug",
+    "options": [
+      "C P",
+      "P C",
+      "C",
+      "Compilation error because Parent has no explicit super()"
+    ],
+    "correctOption": 2,
+    "explanation": "When a Child object is created, the parent constructor must execute before the child constructor. Java implicitly inserts super() as the first statement of Child's constructor. Therefore the output is P C.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 12,
+    "question": "What is the output?\n\nclass Test {\n    int x = 10;\n\n    Test() {\n        int x = 20;\n        System.out.println(x);\n        System.out.println(this.x);\n    }\n\n    public static void main(String[] args) {\n        new Test();\n    }\n}",
+    "type": "debug",
+    "options": [
+      "10 10",
+      "20 20",
+      "20 10",
+      "10 20"
     ],
     "correctOption": 3,
-    "explanation": "Aggregation and Composition both represent HAS-A relationships.",
+    "explanation": "Inside the constructor, the local variable x shadows the instance field. Therefore x refers to the local variable and prints 20. this.x explicitly refers to the instance field and prints 10.",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 13,
+    "question": "Identify the output.\n\nclass Parent {\n    static void show() {\n        System.out.print("Parent ");\n    }\n}\n\nclass Child extends Parent {\n    static void show() {\n        System.out.print("Child ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Parent p = new Child();\n        p.show();\n    }\n}",
+    "type": "debug",
+    "options": [
+      "Parent",
+      "Child",
+      "Parent Child",
+      "Compilation error because static methods cannot exist in both classes"
+    ],
+    "correctOption": 1,
+    "explanation": "Static methods are resolved using the reference type rather than dynamically dispatched using the runtime object. The reference type is Parent, so Parent.show() executes. This is method hiding, not method overriding.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 14,
+    "question": "What is the output?\n\nclass Parent {\n    void show() {\n        System.out.print("Parent ");\n    }\n}\n\nclass Child extends Parent {\n    @Override\n    void show() {\n        System.out.print("Child ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Parent p = new Child();\n        p.show();\n    }\n}",
+    "type": "debug",
+    "options": [
+      "Parent",
+      "Child",
+      "Parent Child",
+      "Compilation error because p is declared as Parent"
+    ],
+    "correctOption": 2,
+    "explanation": "This is runtime polymorphism. The reference type is Parent, but the actual object is Child. Because show() is an overridden instance method, dynamic method dispatch selects Child.show().",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 15,
+    "question": "What happens when this code is compiled?\n\nclass Parent {\n    private void show() {\n        System.out.println("Parent");\n    }\n}\n\nclass Child extends Parent {\n    @Override\n    void show() {\n        System.out.println("Child");\n    }\n}",
+    "type": "debug",
+    "options": [
+      "It compiles and Child.show() overrides Parent.show()",
+      "It compiles but Parent.show() executes",
+      "Compilation error because a private method cannot be overridden",
+      "Runtime error occurs when show() is called"
+    ],
+    "correctOption": 3,
+    "explanation": "A private method is not accessible to the child class and is not inherited in the normal overriding sense. Therefore it cannot be overridden. The @Override annotation causes a compilation error.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 16,
+    "question": "Determine the output.\n\nclass A {\n    void print(int x) {\n        System.out.print("A-int ");\n    }\n\n    void print(double x) {\n        System.out.print("A-double ");\n    }\n}\n\nclass B extends A {\n    @Override\n    void print(double x) {\n        System.out.print("B-double ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        A obj = new B();\n        obj.print(10);\n    }\n}",
+    "type": "debug",
+    "options": [
+      "A-int",
+      "B-double",
+      "A-double",
+      "Compilation error"
+    ],
+    "correctOption": 1,
+    "explanation": "First, overload resolution happens at compile time. For the integer literal 10, print(int) is the best match, so A.print(int) is selected. The fact that B overrides print(double) does not change the selected overload. Runtime dispatch is applied only after the method signature has been selected.",
+    "difficulty": "Very Hard"
+  },
+  {
+    "id": 17,
+    "question": "What is the output?\n\nclass A {\n    int x = 10;\n}\n\nclass B extends A {\n    int x = 20;\n\n    void show() {\n        System.out.println(x);\n        System.out.println(super.x);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new B().show();\n    }\n}",
+    "type": "debug",
+    "options": [
+      "10 10",
+      "20 20",
+      "20 10",
+      "10 20"
+    ],
+    "correctOption": 3,
+    "explanation": "Fields are not polymorphically overridden like instance methods. Inside B, x refers to B's field. super.x explicitly accesses the parent field. Therefore the output is 20 followed by 10.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 18,
+    "question": "What happens when this code is compiled?\n\nclass Parent {\n    Parent(int x) {\n        System.out.println(x);\n    }\n}\n\nclass Child extends Parent {\n    Child() {\n        System.out.println("Child");\n    }\n}",
+    "type": "debug",
+    "options": [
+      "It compiles successfully and automatically calls Parent(0)",
+      "It compiles successfully and Parent() is called",
+      "Compilation error because Java inserts super(), but Parent has no no-argument constructor",
+      "Runtime exception occurs when Child is instantiated"
+    ],
+    "correctOption": 3,
+    "explanation": "If a constructor does not explicitly call a superclass constructor, Java inserts super(). But Parent declares only Parent(int), so Parent() does not exist. Therefore Child's constructor causes a compilation error.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 19,
+    "question": "What is printed?\n\nclass Account {\n    private double balance;\n\n    public void setBalance(double balance) {\n        if (balance >= 0) {\n            this.balance = balance;\n        }\n    }\n\n    public double getBalance() {\n        return balance;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Account a = new Account();\n        a.setBalance(-500);\n        System.out.println(a.getBalance());\n    }\n}",
+    "type": "debug",
+    "options": [
+      "-500.0",
+      "500.0",
+      "0.0",
+      "Compilation error because balance is private"
+    ],
+    "correctOption": 3,
+    "explanation": "The balance field is private and can only be modified through the controlled setter. Because -500 fails the validation condition, the assignment does not happen. The field therefore retains its default value of 0.0. This demonstrates encapsulation and validation.",
     "difficulty": "Medium"
   },
   {
     "id": 20,
-    "question": "Which OOP principle improves security by preventing direct access to data?",
+    "question": "Determine the output.\n\nclass Demo {\n    static int count = 0;\n\n    Demo() {\n        count++;\n    }\n\n    public static void main(String[] args) {\n        Demo a = new Demo();\n        Demo b = new Demo();\n        Demo c = new Demo();\n        System.out.println(c.count);\n    }\n}",
+    "type": "debug",
     "options": [
-      "Encapsulation",
-      "Inheritance",
-      "Polymorphism",
-      "Overloading"
+      "0",
+      "1",
+      "2",
+      "3"
     ],
-    "correctOption": 1,
-    "explanation": "Encapsulation protects data using access modifiers.",
-    "difficulty": "Easy"
+    "correctOption": 4,
+    "explanation": "count is static, so there is one shared copy associated with the class rather than a separate copy for each object. Each constructor increments the same variable. After three objects are created, count is 3.",
+    "difficulty": "Medium"
   },
   {
     "id": 21,
-    "question": "Which of the following supports runtime method selection?",
+    "question": "What is the output?\n\nabstract class Animal {\n    abstract void sound();\n\n    void eat() {\n        System.out.print("Eat ");\n    }\n}\n\nclass Dog extends Animal {\n    void sound() {\n        System.out.print("Bark ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal a = new Dog();\n        a.eat();\n        a.sound();\n    }\n}",
+    "type": "debug",
     "options": [
-      "Method Overloading",
-      "Method Overriding",
-      "Constructor Overloading",
-      "Static Methods"
+      "Eat Bark",
+      "Bark Eat",
+      "Compilation error because an abstract class cannot have concrete methods",
+      "Compilation error because an abstract class cannot be used as a reference type"
     ],
-    "correctOption": 2,
-    "explanation": "Runtime method selection occurs through method overriding.",
+    "correctOption": 1,
+    "explanation": "An abstract class can contain both abstract and concrete methods. The Animal reference can refer to a Dog object. eat() is inherited normally, while sound() is implemented by Dog and selected through runtime polymorphism.",
     "difficulty": "Medium"
   },
   {
     "id": 22,
-    "question": "Which keyword prevents a method from being overridden in Java?",
+    "question": "What happens when the following code is compiled?\n\ninterface Payment {\n    void pay();\n}\n\nclass UPI implements Payment {\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Payment p = new UPI();\n    }\n}",
+    "type": "debug",
     "options": [
-      "static",
-      "private",
-      "const",
-      "final"
+      "It compiles because interface methods are automatically ignored",
+      "It compiles because every class automatically inherits interface implementation",
+      "Compilation error because UPI must implement pay() or be declared abstract",
+      "Runtime error because interfaces cannot be used as reference types"
     ],
-    "correctOption": 4,
-    "explanation": "A final method cannot be overridden.",
+    "correctOption": 3,
+    "explanation": "A concrete class implementing an interface must provide implementations for the interface's abstract methods. UPI neither implements pay() nor declares itself abstract, so compilation fails.",
     "difficulty": "Medium"
   },
   {
     "id": 23,
-    "question": "Which keyword prevents a class from being inherited?",
+    "question": "Determine the output.\n\nclass A {\n    A() {\n        System.out.print("A ");\n    }\n}\n\nclass B extends A {\n    B() {\n        this(10);\n        System.out.print("B0 ");\n    }\n\n    B(int x) {\n        System.out.print("B1 ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new B();\n    }\n}",
+    "type": "debug",
     "options": [
-      "static",
-      "private",
-      "final",
-      "abstract"
+      "B0 B1 A",
+      "A B1 B0",
+      "B1 B0 A",
+      "Compilation error because this() cannot call another constructor"
     ],
-    "correctOption": 3,
-    "explanation": "A final class cannot be extended.",
-    "difficulty": "Medium"
+    "correctOption": 2,
+    "explanation": "B() first delegates to B(int) using this(10). Before B(int) executes, its implicit super() calls A(). Therefore the order is A, then B1, then control returns to B() and prints B0.",
+    "difficulty": "Very Hard"
   },
   {
     "id": 24,
-    "question": "Which OOP principle allows extending an existing class without modifying it?",
+    "question": "What is the output?\n\nclass Parent {\n    void show() {\n        System.out.print("Parent ");\n    }\n}\n\nclass Child extends Parent {\n    void show() {\n        System.out.print("Child ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Parent p = new Child();\n        Child c = (Child) p;\n        c.show();\n    }\n}",
+    "type": "debug",
     "options": [
-      "Inheritance",
-      "Compilation",
-      "Encapsulation",
-      "Packaging"
+      "Parent",
+      "Child",
+      "Compilation error because downcasting is never allowed",
+      "ClassCastException"
     ],
-    "correctOption": 1,
-    "explanation": "Inheritance extends existing functionality by creating derived classes.",
-    "difficulty": "Medium"
+    "correctOption": 2,
+    "explanation": "The object stored in p is actually a Child object, so casting the Parent reference back to Child is valid. This is downcasting. After the cast, c.show() invokes the overridden Child.show().",
+    "difficulty": "Hard"
   },
   {
     "id": 25,
-    "question": "Which type of inheritance is NOT directly supported for classes in Java?",
+    "question": "What happens at runtime?\n\nclass Animal {\n}\n\nclass Dog extends Animal {\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal a = new Animal();\n        Dog d = (Dog) a;\n        System.out.println("Success");\n    }\n}",
+    "type": "debug",
     "options": [
-      "Single",
-      "Multilevel",
-      "Hierarchical",
-      "Multiple"
+      "Success",
+      "Compilation error because downcasting syntax is invalid",
+      "ClassCastException",
+      "NullPointerException"
     ],
-    "correctOption": 4,
-    "explanation": "Java does not support multiple inheritance through classes to avoid ambiguity.",
-    "difficulty": "Medium"
+    "correctOption": 3,
+    "explanation": "The cast is syntactically legal because Dog is a subclass of Animal, but the actual object is an Animal, not a Dog. At runtime the JVM detects the invalid cast and throws ClassCastException.",
+    "difficulty": "Hard"
   },
   {
     "id": 26,
-    "question": "An abstract class:",
+    "question": "What is the output?\n\nclass Parent {\n    int value = 10;\n}\n\nclass Child extends Parent {\n    int value = 20;\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Parent p = new Child();\n        System.out.println(p.value);\n    }\n}",
+    "type": "debug",
     "options": [
-      "Can always be instantiated",
-      "Cannot be instantiated directly",
-      "Cannot contain methods",
-      "Cannot have constructors"
+      "10",
+      "20",
+      "30",
+      "Compilation error because fields cannot be declared in child classes"
     ],
-    "correctOption": 2,
-    "explanation": "Abstract classes serve as base classes and cannot be instantiated directly.",
-    "difficulty": "Medium"
+    "correctOption": 1,
+    "explanation": "Fields are resolved using the reference type, not through dynamic method dispatch. The reference type is Parent, so p.value refers to Parent.value. This demonstrates an important difference between field access and overridden instance methods.",
+    "difficulty": "Very Hard"
   },
   {
     "id": 27,
-    "question": "Which of the following best describes polymorphism?",
+    "question": "Identify the output.\n\nclass Parent {\n    Parent() {\n        show();\n    }\n\n    void show() {\n        System.out.print("Parent ");\n    }\n}\n\nclass Child extends Parent {\n    int x = 20;\n\n    Child() {\n        System.out.print(x);\n    }\n\n    @Override\n    void show() {\n        System.out.print(x + "");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Child();\n    }\n}",
+    "type": "debug",
     "options": [
-      "One object, one behavior",
-      "One interface, many implementations",
-      "Many classes, one constructor",
-      "One class, many variables"
+      "20 20",
+      "0 20",
+      "0 0",
+      "Compilation error because constructors cannot call overridden methods"
     ],
     "correctOption": 2,
-    "explanation": "Polymorphism allows different implementations behind a common interface.",
-    "difficulty": "Easy"
+    "explanation": "During object construction, the parent constructor executes before the child instance fields are initialized. However, show() is an overridable instance method, so dynamic dispatch calls Child.show(). At that moment Child.x still has its default value 0. After parent construction finishes, x is initialized to 20 and the Child constructor prints 20.",
+    "difficulty": "Very Hard"
   },
   {
     "id": 28,
-    "question": "Why are getter and setter methods commonly used?",
+    "question": "What is the output?\n\ninterface A {\n    default void show() {\n        System.out.print("A ");\n    }\n}\n\ninterface B {\n    default void show() {\n        System.out.print("B ");\n    }\n}\n\nclass C implements A, B {\n    public void show() {\n        A.super.show();\n        B.super.show();\n        System.out.print("C ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new C().show();\n    }\n}",
+    "type": "debug",
     "options": [
-      "To improve compilation speed",
-      "To support encapsulation",
-      "To enable inheritance",
-      "To reduce memory usage"
+      "A B C",
+      "C",
+      "A C",
+      "Compilation error because Java does not allow a class to implement two interfaces"
     ],
-    "correctOption": 2,
-    "explanation": "Getters and setters provide controlled access to private fields.",
-    "difficulty": "Easy"
+    "correctOption": 1,
+    "explanation": "Java allows a class to implement multiple interfaces. Both interfaces provide conflicting default methods, so C must resolve the conflict by overriding show(). Inside the method, A.super.show() and B.super.show() explicitly invoke the two default implementations.",
+    "difficulty": "Very Hard"
   },
   {
     "id": 29,
-    "question": "Which feature allows an object to take many forms?",
+    "question": "What is the output?\n\nclass Engine {\n    void start() {\n        System.out.print("Engine ");\n    }\n}\n\nclass Car {\n    private Engine engine = new Engine();\n\n    void startCar() {\n        engine.start();\n        System.out.print("Car ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car();\n        c.startCar();\n    }\n}",
+    "type": "debug",
     "options": [
-      "Abstraction",
-      "Encapsulation",
-      "Polymorphism",
-      "Aggregation"
+      "Car Engine",
+      "Engine Car",
+      "Engine",
+      "Compilation error because Car cannot contain an Engine object"
     ],
-    "correctOption": 3,
-    "explanation": "Polymorphism enables an object reference to refer to different object types.",
-    "difficulty": "Easy"
+    "correctOption": 2,
+    "explanation": "Car has an Engine, representing a HAS-A relationship. startCar() first invokes engine.start(), which prints Engine, and then prints Car. This demonstrates composition-style object modeling and delegation of behavior.",
+    "difficulty": "Medium"
   },
   {
     "id": 30,
-    "question": "Which statement about OOP is TRUE?",
+    "question": "What is the output?\n\nclass Parent {\n    Parent() {\n        System.out.print("P ");\n    }\n}\n\nclass Child extends Parent {\n    Child() {\n        System.out.print("C ");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Parent p = new Child();\n        System.out.println(p instanceof Parent);\n        System.out.println(p instanceof Child);\n    }\n}",
+    "type": "debug",
     "options": [
-      "Objects cannot communicate with each other",
-      "Classes are created from objects",
-      "Objects are created from classes",
-      "Inheritance hides implementation details"
+      "P C true true",
+      "C P true false",
+      "P C false true",
+      "Compilation error because instanceof cannot be used with inheritance"
     ],
-    "correctOption": 3,
-    "explanation": "Objects are instances created from class definitions.",
-    "difficulty": "Easy"
+    "correctOption": 1,
+    "explanation": "Creating Child first executes the Parent constructor and then the Child constructor, producing P C. The actual object is Child, and Child is also an instance of Parent because of inheritance. Therefore both instanceof expressions evaluate to true.",
+    "difficulty": "Hard"
   }
 ]
