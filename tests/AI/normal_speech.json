@@ -4,13 +4,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "OOP",
-    "question": "What is Object-Oriented Programming?",
+    "question": "Can you explain what Object-Oriented Programming (OOP) is in your own words?",
     "image": null,
-    "expected_answer": "A paradigm organizing software using classes and objects focusing on data and behavior together.",
+    "expected_answer": "Object-Oriented Programming is a programming paradigm that organizes software around objects, which are created from classes. Each object combines data (fields) and behavior (methods). For example, a Car object has data such as color and speed, and behavior such as start() and brake().",
     "keywords": [
+      "object-oriented programming",
+      "paradigm",
       "classes",
       "objects",
-      "paradigm"
+      "data",
+      "behavior"
     ],
     "must_cover": [
       "Definition of OOP"
@@ -28,12 +31,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "OOP",
-    "question": "Why is OOP used?",
+    "question": "Why do developers use Object-Oriented Programming? What problems does it help solve?",
     "image": null,
-    "expected_answer": "For reusability, maintainability, modularity, scalability, security.",
+    "expected_answer": "OOP helps manage complexity in large programs by dividing them into self-contained objects. It improves reusability, maintainability, modularity, scalability and security. For example, a User class can be reused across an application, and a change to its internal logic stays in one place.",
     "keywords": [
+      "complexity",
       "reusability",
-      "maintainability"
+      "maintainability",
+      "modularity",
+      "scalability",
+      "security"
     ],
     "must_cover": [
       "Advantages"
@@ -51,12 +58,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "OOP",
-    "question": "What is a class?",
+    "question": "What is a class in Java, and what role does it play in a program?",
     "image": null,
-    "expected_answer": "A blueprint or template used to create objects.",
+    "expected_answer": "A class is a user-defined blueprint or template for creating objects. It declares fields that describe the state and methods that describe the behavior of those objects. For example, a Student class may declare name and rollNo fields and a study() method.",
     "keywords": [
+      "class",
       "blueprint",
-      "template"
+      "template",
+      "objects",
+      "fields",
+      "methods"
     ],
     "must_cover": [
       "Definition"
@@ -74,11 +85,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "OOP",
-    "question": "What is an object?",
+    "question": "What is an object in Java? Can you explain it with an example?",
     "image": null,
-    "expected_answer": "An instance of a class.",
+    "expected_answer": "An object is an instance of a class that exists in memory at runtime. It has state (field values), behavior (methods) and identity. For example, Student s = new Student(); creates a Student object and s refers to it.",
     "keywords": [
-      "instance"
+      "object",
+      "instance",
+      "state",
+      "behavior",
+      "identity",
+      "new"
     ],
     "must_cover": [
       "Definition"
@@ -96,12 +112,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "OOP",
-    "question": "Difference between class and object?",
+    "question": "How is a class different from an object?",
     "image": null,
-    "expected_answer": "Class is blueprint; object is real implementation/instance.",
+    "expected_answer": "A class is a blueprint that defines structure and behavior, while an object is a concrete instance created from that blueprint. A class is declared once, but many objects can be created from it, each with its own instance data. For example, Car is a class, and a particular red car in the program is an object.",
     "keywords": [
+      "class",
+      "object",
       "blueprint",
-      "instance"
+      "instance",
+      "structure",
+      "instance data"
     ],
     "must_cover": [
       "Comparison"
@@ -119,14 +139,17 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "OOP",
-    "question": "What are four pillars of OOP?",
+    "question": "What are the four pillars of Object-Oriented Programming? Briefly explain each one.",
     "image": null,
-    "expected_answer": "Encapsulation, Inheritance, Polymorphism, Abstraction.",
+    "expected_answer": "The four pillars are encapsulation, inheritance, polymorphism and abstraction. Encapsulation bundles data with methods and controls access, inheritance lets a class reuse another class, polymorphism lets one call behave in different ways, and abstraction hides implementation details behind a simple interface.",
     "keywords": [
       "encapsulation",
       "inheritance",
       "polymorphism",
-      "abstraction"
+      "abstraction",
+      "reuse",
+      "access",
+      "implementation details"
     ],
     "must_cover": [
       "Four pillars"
@@ -144,13 +167,17 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Encapsulation",
-    "question": "What is encapsulation?",
+    "question": "What do you understand by encapsulation in Java?",
     "image": null,
-    "expected_answer": "Binding data and methods into a single unit.",
+    "expected_answer": "Encapsulation is the bundling of data and the methods that operate on it into a single unit, usually a class, while controlling access to the data. For example, a BankAccount keeps balance private and changes it only through deposit() and withdraw().",
     "keywords": [
-      "binding",
+      "encapsulation",
+      "bundling",
       "data",
-      "methods"
+      "methods",
+      "single unit",
+      "private",
+      "access"
     ],
     "must_cover": [
       "Definition"
@@ -168,12 +195,17 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Inheritance",
-    "question": "What is inheritance?",
+    "question": "What is inheritance in Java, and how does it work?",
     "image": null,
-    "expected_answer": "One class acquires properties/methods of another.",
+    "expected_answer": "Inheritance is a mechanism in which a child class acquires the accessible fields and methods of a parent class using the extends keyword. It supports code reuse and an IS-A relationship. For example, class Dog extends Animal lets Dog use the eat() method defined in Animal.",
     "keywords": [
-      "acquire",
-      "properties"
+      "inheritance",
+      "acquires",
+      "parent class",
+      "child class",
+      "extends",
+      "reuse",
+      "IS-A"
     ],
     "must_cover": [
       "Definition"
@@ -191,12 +223,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Polymorphism",
-    "question": "What is polymorphism?",
+    "question": "What is polymorphism? Can you describe it with a simple example?",
     "image": null,
-    "expected_answer": "One interface behaves differently in different situations.",
+    "expected_answer": "Polymorphism means \"many forms\": the same method name or interface can behave differently depending on the arguments or the actual object. For example, calling sound() through an Animal reference prints a bark for a Dog and a meow for a Cat.",
     "keywords": [
-      "one interface",
-      "many forms"
+      "polymorphism",
+      "many forms",
+      "same method",
+      "interface",
+      "object",
+      "behave differently"
     ],
     "must_cover": [
       "Definition"
@@ -214,12 +250,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Abstraction",
-    "question": "What is abstraction?",
+    "question": "What is abstraction, and how does it simplify programming?",
     "image": null,
-    "expected_answer": "Hiding implementation details exposing necessary functionality.",
+    "expected_answer": "Abstraction means hiding implementation details and exposing only the essential functionality. It lets users focus on what an object does rather than how it does it. For example, you call car.start() without knowing how the engine ignition works internally.",
     "keywords": [
+      "abstraction",
       "hiding",
-      "implementation"
+      "implementation details",
+      "essential functionality",
+      "what",
+      "how"
     ],
     "must_cover": [
       "Definition"
@@ -237,11 +277,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Advantages of OOP?",
+    "question": "What are the main advantages of Object-Oriented Programming over procedural programming?",
     "image": null,
-    "expected_answer": "Reusability, scalability, security, maintainability, modularity.",
+    "expected_answer": "Compared with procedural programming, OOP offers reusability through inheritance and composition, modularity through classes, better data protection through encapsulation, and flexibility through polymorphism. These make large applications easier to maintain and scale.",
     "keywords": [
-      "reusability"
+      "reusability",
+      "modularity",
+      "data protection",
+      "flexibility",
+      "maintain",
+      "scale",
+      "procedural"
     ],
     "must_cover": [
       "Advantages"
@@ -259,12 +305,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Why Java called object-oriented?",
+    "question": "Why is Java called an object-oriented programming language?",
     "image": null,
-    "expected_answer": "Organizes programs using classes/objects supporting four pillars.",
+    "expected_answer": "Java is called object-oriented because programs are built from classes and objects, and it supports encapsulation, inheritance, polymorphism and abstraction. Almost all code lives inside a class. For example, even the main method must be declared within a class or similar type.",
     "keywords": [
+      "object-oriented",
       "classes",
-      "objects"
+      "objects",
+      "encapsulation",
+      "inheritance",
+      "polymorphism",
+      "abstraction"
     ],
     "must_cover": [
       "Reason"
@@ -282,12 +333,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Is Java completely object-oriented?",
+    "question": "Is Java a purely object-oriented language? Justify your answer.",
     "image": null,
-    "expected_answer": "No, has primitive types int,char,float,boolean.",
+    "expected_answer": "No, Java is not purely object-oriented. It has eight primitive types (byte, short, int, long, float, double, char and boolean) that are not objects. It also has static members that belong to a class rather than to any object. Wrapper classes such as Integer provide object versions of primitives.",
     "keywords": [
-      "primitive",
-      "not purely"
+      "not purely",
+      "primitive types",
+      "not objects",
+      "static members",
+      "wrapper classes",
+      "Integer"
     ],
     "must_cover": [
       "Primitives"
@@ -305,11 +360,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Can object be created without class?",
+    "question": "Is it possible to create an object in Java without a class? Explain.",
     "image": null,
-    "expected_answer": "No, every object from a class.",
+    "expected_answer": "No. Every object in Java is an instance of some class, and arrays are objects too, with classes generated by the JVM. Even anonymous classes and lambda expressions are backed by a class at runtime, although you do not name it yourself.",
     "keywords": [
-      "class required"
+      "instance",
+      "class",
+      "arrays",
+      "anonymous classes",
+      "lambda",
+      "runtime"
     ],
     "must_cover": [
       "Rule"
@@ -327,12 +387,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "What happens when object created?",
+    "question": "What happens internally when an object is created using the new keyword?",
     "image": null,
-    "expected_answer": "Memory allocated and constructor invoked.",
+    "expected_answer": "The JVM loads and initializes the class if needed, allocates memory on the heap and gives fields their default values. It then runs the parent constructor, followed by field initializers, instance blocks and the class's constructor body. Finally, a reference to the new object is returned.",
     "keywords": [
+      "loads",
+      "heap",
       "memory",
-      "constructor"
+      "default values",
+      "constructor",
+      "reference"
     ],
     "must_cover": [
       "Process"
@@ -350,11 +414,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Instance variable?",
+    "question": "What is an instance variable, and how does it behave across different objects?",
     "image": null,
-    "expected_answer": "Variable declared in class outside methods; each object own copy.",
+    "expected_answer": "An instance variable is a non-static field declared inside a class but outside any method, constructor or block. Each object gets its own copy, so changing it in one object does not affect another. For example, every Student object has its own name.",
     "keywords": [
-      "instance variable"
+      "instance variable",
+      "non-static",
+      "field",
+      "outside any method",
+      "own copy",
+      "object"
     ],
     "must_cover": [
       "Definition"
@@ -372,11 +441,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Method?",
+    "question": "What is a method in Java, and why do we use methods?",
     "image": null,
-    "expected_answer": "Defines behavior of object.",
+    "expected_answer": "A method is a named block of code inside a class that performs a task and defines the behavior of a class or object. It can accept parameters and return a value, and it avoids repeating code. For example, int add(int a, int b) returns the sum of two numbers.",
     "keywords": [
-      "behavior"
+      "method",
+      "block of code",
+      "behavior",
+      "parameters",
+      "return a value",
+      "repeating code"
     ],
     "must_cover": [
       "Definition"
@@ -394,11 +468,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Object initialization?",
+    "question": "What is object initialization, and in which ways can it be done in Java?",
     "image": null,
-    "expected_answer": "Assigning values to object variables during creation.",
+    "expected_answer": "Object initialization is giving an object's fields their starting values. It can be done through field initializers, instance initializer blocks, constructors, or afterwards through methods and direct field assignment. For example, new Student(\"Ravi\", 10) initializes fields through a constructor.",
     "keywords": [
-      "initialization"
+      "initialization",
+      "fields",
+      "starting values",
+      "initializer block",
+      "constructor",
+      "methods"
     ],
     "must_cover": [
       "Definition"
@@ -416,11 +495,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Relationship objects and classes?",
+    "question": "How are classes and objects related to each other?",
     "image": null,
-    "expected_answer": "Objects are instances; classes define structure.",
+    "expected_answer": "A class defines the structure and behavior, and objects are instances of that class. One class can produce many objects that share the same method definitions but hold separate field values. For example, two Car objects may have different colors.",
     "keywords": [
-      "instance"
+      "class",
+      "objects",
+      "instances",
+      "structure",
+      "behavior",
+      "field values"
     ],
     "must_cover": [
       "Relationship"
@@ -438,11 +522,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "OOP",
-    "question": "Classes user-defined data types?",
+    "question": "Why are classes considered user-defined data types in Java?",
     "image": null,
-    "expected_answer": "Allow custom types per requirements.",
+    "expected_answer": "A class lets the programmer define a new type that groups related data and operations according to the needs of the problem. Variables can then be declared with that type, just like built-in types. For example, Employee e; declares a variable of the user-defined type Employee.",
     "keywords": [
-      "user-defined"
+      "user-defined",
+      "type",
+      "groups",
+      "data",
+      "operations",
+      "variables"
     ],
     "must_cover": [
       "Reason"
@@ -460,11 +549,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Classes & Objects",
-    "question": "Class definition?",
+    "question": "How would you define a class, and what can it contain?",
     "image": null,
-    "expected_answer": "User-defined blueprint with data members and methods.",
+    "expected_answer": "A class is a user-defined blueprint for objects. It can contain fields, methods, constructors, initializer blocks and nested classes or interfaces. For example, a Book class may have a title field, a constructor and a display() method.",
     "keywords": [
-      "blueprint"
+      "user-defined",
+      "blueprint",
+      "fields",
+      "methods",
+      "constructors",
+      "initializer blocks",
+      "nested"
     ],
     "must_cover": [
       "Definition"
@@ -482,12 +577,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Classes & Objects",
-    "question": "Object definition?",
+    "question": "How would you define an object in terms of memory and behavior?",
     "image": null,
-    "expected_answer": "Instance occupying memory accessing variables/methods.",
+    "expected_answer": "An object is an instance of a class that is allocated memory, typically on the heap, to hold its instance variables. Its methods are accessed through a reference. For example, s.name and s.study() access the state and behavior of the object referred to by s.",
     "keywords": [
       "instance",
-      "memory"
+      "memory",
+      "heap",
+      "instance variables",
+      "methods",
+      "reference"
     ],
     "must_cover": [
       "Definition"
@@ -505,12 +604,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Classes & Objects",
-    "question": "Class vs object table?",
+    "question": "Can you compare a class and an object point by point?",
     "image": null,
-    "expected_answer": "Blueprint vs instance, logical vs physical, no memory vs memory.",
+    "expected_answer": "A class is a blueprint and an object is an instance. A class is a logical definition, while an object is a concrete entity at runtime. A class is declared with the class keyword and an object is usually created with new. Instance fields get memory for each object, not from the declaration alone, although the class's metadata and static fields do occupy memory.",
     "keywords": [
       "blueprint",
-      "instance"
+      "instance",
+      "logical",
+      "runtime",
+      "class keyword",
+      "new",
+      "memory"
     ],
     "must_cover": [
       "Comparison"
@@ -528,11 +632,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Classes & Objects",
-    "question": "Multiple objects from one class?",
+    "question": "Can we create multiple objects from a single class? How do they differ?",
     "image": null,
-    "expected_answer": "Yes, each stores different values.",
+    "expected_answer": "Yes, any number of objects can normally be created from one class, subject to available memory and the class design. Each has its own identity and copy of instance variables, while static variables are shared. For example, s1 and s2 can be two Student objects with different names.",
     "keywords": [
-      "multiple"
+      "any number of objects",
+      "identity",
+      "copy",
+      "instance variables",
+      "static",
+      "shared"
     ],
     "must_cover": [
       "Fact"
@@ -550,12 +659,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Classes & Objects",
-    "question": "Reference variable stores?",
+    "question": "What exactly does a reference variable store in Java?",
     "image": null,
-    "expected_answer": "Address/reference of object, not object.",
+    "expected_answer": "A reference variable stores a reference to an object (or null), not the object itself. The reference identifies where the object is, but Java does not expose it as a raw memory address. For example, after Student b = a; both variables refer to the same object.",
     "keywords": [
       "reference",
-      "address"
+      "not the object",
+      "null",
+      "same object",
+      "memory address"
     ],
     "must_cover": [
       "Fact"
@@ -573,12 +685,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Constructors",
-    "question": "What is constructor?",
+    "question": "What is a constructor in Java, and what are its key characteristics?",
     "image": null,
-    "expected_answer": "Special member to initialize objects, auto called on creation.",
+    "expected_answer": "A constructor is a special block used to initialize a new object. It has the same name as the class, has no return type and is invoked automatically when the object is created with new. For example, Student() { } is a constructor of the Student class.",
     "keywords": [
+      "constructor",
       "initialize",
-      "automatic"
+      "same name",
+      "no return type",
+      "automatically",
+      "new"
     ],
     "must_cover": [
       "Definition"
@@ -596,11 +712,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Constructors",
-    "question": "Why constructors used?",
+    "question": "Why do we use constructors? What would happen without them?",
     "image": null,
-    "expected_answer": "Initialize object data at creation.",
+    "expected_answer": "Constructors make sure an object starts in a valid state by setting its initial values at creation. Without your own constructor, the compiler supplies a default one and fields keep default values unless initialized elsewhere, so you would have to set them separately.",
     "keywords": [
-      "initialize"
+      "valid state",
+      "initial values",
+      "creation",
+      "default one",
+      "default values"
     ],
     "must_cover": [
       "Purpose"
@@ -618,12 +738,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Constructors",
-    "question": "Constructor vs method?",
+    "question": "How does a constructor differ from a regular method?",
     "image": null,
-    "expected_answer": "Same name no return auto; method any name return type explicit.",
+    "expected_answer": "A constructor has the same name as the class, has no return type, runs when an object is created and is not inherited. A method can have any valid name, must declare a return type (or void), is called explicitly and can be inherited.",
     "keywords": [
-      "return type",
-      "automatic"
+      "same name",
+      "no return type",
+      "object is created",
+      "not inherited",
+      "method",
+      "called explicitly"
     ],
     "must_cover": [
       "Difference"
@@ -641,12 +765,14 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Constructors",
-    "question": "Types of constructors?",
+    "question": "What types of constructors are there in Java?",
     "image": null,
-    "expected_answer": "Default, no-arg, parameterized; overloading supported.",
+    "expected_answer": "Constructors are commonly classified as default (generated by the compiler), no-argument (written by the programmer with no parameters) and parameterized (accepting parameters). A class can have several constructors through constructor overloading.",
     "keywords": [
       "default",
+      "no-argument",
       "parameterized",
+      "compiler",
       "overloading"
     ],
     "must_cover": [
@@ -665,11 +791,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Constructors",
-    "question": "Default constructor?",
+    "question": "What is a default constructor, and when does the compiler provide it?",
     "image": null,
-    "expected_answer": "Auto provided if none defined.",
+    "expected_answer": "A default constructor is a no-argument constructor that the compiler generates only when a class declares no constructor at all. It calls the parent's no-argument constructor with super(). If you declare any constructor, the default one is not generated.",
     "keywords": [
-      "default"
+      "default constructor",
+      "compiler",
+      "no-argument",
+      "no constructor",
+      "super()"
     ],
     "must_cover": [
       "Definition"
@@ -687,11 +817,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Constructors",
-    "question": "Parameterized constructor?",
+    "question": "What is a parameterized constructor, and why is it useful?",
     "image": null,
-    "expected_answer": "Accepts args during creation.",
+    "expected_answer": "A parameterized constructor accepts arguments so that each object can be initialized with its own values at creation. For example, Student(String name, int age) lets you write new Student(\"Anu\", 20).",
     "keywords": [
-      "arguments"
+      "parameterized",
+      "arguments",
+      "initialized",
+      "own values",
+      "creation"
     ],
     "must_cover": [
       "Definition"
@@ -709,11 +843,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Constructors",
-    "question": "Constructor overloading?",
+    "question": "What is constructor overloading? Give an example.",
     "image": null,
-    "expected_answer": "Yes multiple with different params.",
+    "expected_answer": "Constructor overloading means declaring several constructors in the same class with different parameter lists, differing in number, type or order. For example, Box() creates a default-sized box, while Box(int w, int h) creates one with a given size.",
     "keywords": [
-      "overloading"
+      "constructor overloading",
+      "same class",
+      "parameter lists",
+      "number",
+      "type",
+      "order"
     ],
     "must_cover": [
       "Fact"
@@ -731,11 +870,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Constructors",
-    "question": "Constructors return values?",
+    "question": "Can a constructor return a value? Explain why or why not.",
     "image": null,
-    "expected_answer": "No return types.",
+    "expected_answer": "A constructor cannot declare a return type or return a value, because its job is to initialize the object; the new expression itself yields the reference. A plain return; is allowed to exit early. If you add a return type, it becomes an ordinary method.",
     "keywords": [
-      "no return"
+      "return type",
+      "return a value",
+      "initialize",
+      "new",
+      "reference",
+      "return;",
+      "method"
     ],
     "must_cover": [
       "Fact"
@@ -753,11 +898,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Constructors",
-    "question": "When constructor executed?",
+    "question": "At what point is a constructor executed during object creation?",
     "image": null,
-    "expected_answer": "Immediately after object creation.",
+    "expected_answer": "A constructor runs as part of the new operation, after memory is allocated and fields receive default values, but before the reference is returned to the caller. The parent class constructor runs before the child's constructor body.",
     "keywords": [
-      "execution"
+      "new",
+      "memory is allocated",
+      "default values",
+      "before the reference is returned",
+      "parent class constructor"
     ],
     "must_cover": [
       "Timing"
@@ -775,11 +924,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Constructors",
-    "question": "Multiple constructors?",
+    "question": "Can a class have more than one constructor? How does Java choose which one to call?",
     "image": null,
-    "expected_answer": "Yes constructor overloading.",
+    "expected_answer": "Yes, through constructor overloading. Each constructor must have a different parameter list, and the compiler selects one based on the number and types of arguments passed. For example, new Box(5, 10) calls the two-int constructor.",
     "keywords": [
-      "overloading"
+      "constructor overloading",
+      "overloading",
+      "parameter list",
+      "compiler",
+      "arguments"
     ],
     "must_cover": [
       "Fact"
@@ -797,11 +950,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "this Keyword",
-    "question": "What is this?",
+    "question": "What is the this keyword in Java?",
     "image": null,
-    "expected_answer": "Reference to current object.",
+    "expected_answer": "this is a reference to the current object, meaning the object whose method or constructor is running. It can be used to access its fields and methods. It is not available in static contexts.",
     "keywords": [
-      "current object"
+      "this",
+      "reference",
+      "current object",
+      "method",
+      "constructor",
+      "static context"
     ],
     "must_cover": [
       "Definition"
@@ -819,11 +977,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "this Keyword",
-    "question": "Why this used?",
+    "question": "Why do we use the this keyword? What ambiguity does it resolve?",
     "image": null,
-    "expected_answer": "Differentiate instance and local variables.",
+    "expected_answer": "A common use of this is to distinguish instance variables from parameters or local variables with the same name. In this.name = name; this.name is the field and name is the parameter. It is also used for chaining and passing the current object.",
     "keywords": [
-      "differentiate"
+      "distinguish",
+      "instance variables",
+      "local variables",
+      "parameters",
+      "same name"
     ],
     "must_cover": [
       "Purpose"
@@ -841,11 +1003,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "this Keyword",
-    "question": "this in constructor?",
+    "question": "Can we use this inside a constructor? How is it typically used?",
     "image": null,
-    "expected_answer": "Yes commonly for initialization.",
+    "expected_answer": "Yes. It is commonly used to assign parameters to fields, as in this.id = id;. It can also call another constructor of the same class using this().",
     "keywords": [
-      "constructor"
+      "constructor",
+      "this",
+      "assign",
+      "fields",
+      "parameters",
+      "this()"
     ],
     "must_cover": [
       "Fact"
@@ -863,11 +1030,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "this Keyword",
-    "question": "this call another constructor?",
+    "question": "How can one constructor call another constructor of the same class?",
     "image": null,
-    "expected_answer": "Yes via this().",
+    "expected_answer": "It uses this() with matching arguments. For example, a no-argument constructor can call this(\"Unknown\", 0) to reuse the logic of the parameterized constructor and avoid duplicate code.",
     "keywords": [
-      "this()"
+      "this()",
+      "arguments",
+      "reuse",
+      "duplicate code"
     ],
     "must_cover": [
       "Fact"
@@ -885,12 +1055,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "this Keyword",
-    "question": "Constructor chaining?",
+    "question": "What is constructor chaining, and why is it useful?",
     "image": null,
-    "expected_answer": "Calling one constructor from another using this().",
+    "expected_answer": "Constructor chaining is calling one constructor from another: within the same class using this(), or in the parent class using super(). It centralizes initialization logic and avoids code duplication.",
     "keywords": [
-      "chaining",
-      "this()"
+      "constructor chaining",
+      "this()",
+      "super()",
+      "parent class",
+      "initialization",
+      "duplication"
     ],
     "must_cover": [
       "Definition"
@@ -908,11 +1082,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "this Keyword",
-    "question": "Rule for this()?",
+    "question": "What rules must be followed when calling this() inside a constructor?",
     "image": null,
-    "expected_answer": "Must be first statement.",
+    "expected_answer": "this() can be used only in a constructor, and recursive chains are not allowed. Traditionally, up to Java 24, it must be the first statement. Java 25 allows some statements before it, as long as they do not use the object under construction, apart from limited field assignment. A constructor cannot call both this() and super().",
     "keywords": [
-      "first statement"
+      "constructor",
+      "first statement",
+      "Java 25",
+      "recursive",
+      "super()"
     ],
     "must_cover": [
       "Rule"
@@ -930,11 +1108,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "this Keyword",
-    "question": "this call methods?",
+    "question": "Can we use this to call a method of the current class?",
     "image": null,
-    "expected_answer": "Yes this.display().",
+    "expected_answer": "Yes, this.display() calls display() on the current object. The this prefix is usually optional, since writing display() has the same effect inside an instance method.",
     "keywords": [
-      "method"
+      "this.display()",
+      "current object",
+      "method",
+      "optional",
+      "instance method"
     ],
     "must_cover": [
       "Fact"
@@ -952,11 +1134,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "this Keyword",
-    "question": "this as argument?",
+    "question": "Can this be passed as an argument to a method or constructor? When is that useful?",
     "image": null,
-    "expected_answer": "Yes pass current object.",
+    "expected_answer": "Yes. Passing this gives another method or object a reference to the current object. It is useful for callbacks and registration, for example button.addListener(this);.",
     "keywords": [
-      "argument"
+      "pass",
+      "current object",
+      "reference",
+      "callbacks",
+      "registration"
     ],
     "must_cover": [
       "Fact"
@@ -974,11 +1160,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "this Keyword",
-    "question": "this returned from method?",
+    "question": "Can a method return this? What is the benefit of doing so?",
     "image": null,
-    "expected_answer": "Yes return this.",
+    "expected_answer": "Yes, return this; returns the current object. It enables method chaining, as used in builders, for example builder.setName(\"Ravi\").setAge(20);.",
     "keywords": [
-      "return"
+      "return this",
+      "current object",
+      "method chaining",
+      "builder"
     ],
     "must_cover": [
       "Fact"
@@ -996,11 +1185,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "this Keyword",
-    "question": "What stored in this?",
+    "question": "What does the this reference actually hold?",
     "image": null,
-    "expected_answer": "Reference of current object.",
+    "expected_answer": "this holds a reference to the object on which the current instance method or constructor is operating. When obj.show() runs, this inside show() refers to the same object as obj.",
     "keywords": [
-      "reference"
+      "reference",
+      "current instance method",
+      "instance method",
+      "constructor",
+      "same object"
     ],
     "must_cover": [
       "Fact"
@@ -1018,12 +1211,17 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Static Keyword",
-    "question": "What is static?",
+    "question": "What does the static keyword mean in Java?",
     "image": null,
-    "expected_answer": "Belongs to class not object; shared among all objects.",
+    "expected_answer": "static means a member belongs to the class itself rather than to individual objects. It can be applied to variables, methods, blocks and nested classes. For example, Math.PI is accessed without creating a Math object.",
     "keywords": [
-      "class",
-      "shared"
+      "static",
+      "belongs to the class",
+      "rather than to individual objects",
+      "variables",
+      "methods",
+      "blocks",
+      "nested classes"
     ],
     "must_cover": [
       "Definition"
@@ -1041,11 +1239,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Static Keyword",
-    "question": "Static variable?",
+    "question": "What is a static variable, and how is it shared between objects?",
     "image": null,
-    "expected_answer": "Shared among all objects.",
+    "expected_answer": "A static variable, or class variable, has a single copy per class (per class loader) shared by all its objects. A change made through one object is visible to all. For example, a static count can track how many objects have been created.",
     "keywords": [
-      "shared"
+      "static variable",
+      "class variable",
+      "single copy",
+      "shared",
+      "all its objects",
+      "count"
     ],
     "must_cover": [
       "Definition"
@@ -1063,11 +1266,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Static Keyword",
-    "question": "Why static variables?",
+    "question": "Why would you use a static variable instead of an instance variable?",
     "image": null,
-    "expected_answer": "Save memory for common value.",
+    "expected_answer": "Use a static variable for data common to all objects, such as a company name or a counter. Only one copy is stored, which saves memory and keeps the value consistent.",
     "keywords": [
-      "memory"
+      "common",
+      "one copy",
+      "saves memory",
+      "consistent",
+      "counter"
     ],
     "must_cover": [
       "Purpose"
@@ -1085,11 +1292,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Static Keyword",
-    "question": "Static method?",
+    "question": "What is a static method, and when should you use one?",
     "image": null,
-    "expected_answer": "Belongs to class callable without object.",
+    "expected_answer": "A static method belongs to the class and can be called without creating an object. It suits utility operations that do not depend on instance state, such as Math.max(a, b).",
     "keywords": [
-      "class method"
+      "static method",
+      "belongs to the class",
+      "without creating an object",
+      "utility",
+      "instance state"
     ],
     "must_cover": [
       "Definition"
@@ -1107,11 +1318,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Static Keyword",
-    "question": "Static method access instance vars?",
+    "question": "Can a static method access instance variables directly? Why?",
     "image": null,
-    "expected_answer": "No.",
+    "expected_answer": "No, not directly, because a static method has no this reference and may be called when no object exists. It can access an instance variable through an explicit object reference, such as s.name.",
     "keywords": [
-      "no access"
+      "not directly",
+      "no this",
+      "no object",
+      "instance variable",
+      "object reference"
     ],
     "must_cover": [
       "Fact"
@@ -1129,11 +1344,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Static Keyword",
-    "question": "How call static method?",
+    "question": "How do you call a static method in Java?",
     "image": null,
-    "expected_answer": "ClassName.methodName().",
+    "expected_answer": "The recommended way is through the class name: ClassName.methodName(), for example Math.sqrt(16). Within the same class the method name alone is enough. Calling it through an object reference compiles but is discouraged.",
     "keywords": [
-      "class name"
+      "class name",
+      "ClassName.methodName()",
+      "same class",
+      "object reference",
+      "discouraged"
     ],
     "must_cover": [
       "Syntax"
@@ -1151,11 +1370,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Static Keyword",
-    "question": "Why main static?",
+    "question": "Why is the main method traditionally declared static?",
     "image": null,
-    "expected_answer": "JVM calls without object.",
+    "expected_answer": "Declaring main static lets the JVM invoke it at program start without creating an object of the class. The classic form is public static void main(String[] args). Java 25 also allows instance main methods, in which case the launcher creates the object.",
     "keywords": [
-      "JVM"
+      "static",
+      "JVM",
+      "without creating an object",
+      "program start",
+      "public static void main",
+      "Java 25"
     ],
     "must_cover": [
       "Reason"
@@ -1173,11 +1397,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Static Keyword",
-    "question": "Static block?",
+    "question": "What is a static block, and when is it executed?",
     "image": null,
-    "expected_answer": "For static init; executes class load.",
+    "expected_answer": "A static block is a block marked static that performs class-level initialization. It runs once per class loader, when the class is initialized, typically before first active use. For example, it can populate a static map.",
     "keywords": [
-      "static block"
+      "static block",
+      "initialization",
+      "once",
+      "class is initialized",
+      "class loader"
     ],
     "must_cover": [
       "Definition"
@@ -1195,11 +1423,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Static Keyword",
-    "question": "Static block vs main order?",
+    "question": "In what order do a static block and the main method execute in the same class?",
     "image": null,
-    "expected_answer": "Static block first then main.",
+    "expected_answer": "The static block runs first, during class initialization, and main runs afterwards. Multiple static blocks and static field initializers execute in the order they appear in the source.",
     "keywords": [
-      "order"
+      "static block",
+      "first",
+      "main",
+      "class initialization",
+      "order they appear"
     ],
     "must_cover": [
       "Order"
@@ -1217,11 +1449,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Static Keyword",
-    "question": "Static vs non-static vars?",
+    "question": "What is the difference between static and non-static (instance) variables?",
     "image": null,
-    "expected_answer": "Shared one copy vs separate per object.",
+    "expected_answer": "A static variable has one copy shared by the class and is normally accessed with the class name. An instance variable has a separate copy in every object and is accessed through an object reference.",
     "keywords": [
-      "shared"
+      "static",
+      "instance",
+      "one copy",
+      "shared",
+      "separate copy",
+      "class name",
+      "object reference"
     ],
     "must_cover": [
       "Difference"
@@ -1239,11 +1477,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Access Modifiers",
-    "question": "What are access modifiers?",
+    "question": "What are access modifiers in Java, and why are they needed?",
     "image": null,
-    "expected_answer": "Keywords controlling accessibility.",
+    "expected_answer": "Access modifiers control where classes, fields, methods and constructors can be accessed. They support encapsulation by hiding internal details and exposing only what other code needs.",
     "keywords": [
-      "access"
+      "access modifiers",
+      "control",
+      "accessed",
+      "classes",
+      "fields",
+      "encapsulation"
     ],
     "must_cover": [
       "Definition"
@@ -1261,11 +1504,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Access Modifiers",
-    "question": "How many?",
+    "question": "How many access levels does Java provide? Can you name them?",
     "image": null,
-    "expected_answer": "Four: private, default, protected, public.",
+    "expected_answer": "Java has four access levels: private, default (package-private), protected and public. Three use keywords; default access applies when no modifier is written.",
     "keywords": [
-      "four"
+      "four",
+      "private",
+      "default",
+      "package-private",
+      "protected",
+      "public"
     ],
     "must_cover": [
       "Count"
@@ -1283,11 +1531,14 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Access Modifiers",
-    "question": "Most restrictive?",
+    "question": "Which is the most restrictive access modifier, and what does it restrict?",
     "image": null,
-    "expected_answer": "private.",
+    "expected_answer": "private is the most restrictive. A private member is accessible only within the top-level class that declares it, including its nested classes.",
     "keywords": [
-      "private"
+      "private",
+      "most restrictive",
+      "top-level class",
+      "nested classes"
     ],
     "must_cover": [
       "Fact"
@@ -1305,11 +1556,14 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Access Modifiers",
-    "question": "Least restrictive?",
+    "question": "Which is the least restrictive access modifier?",
     "image": null,
-    "expected_answer": "public.",
+    "expected_answer": "public is the least restrictive. A public class or member can be accessed from any package, provided the containing type and module are also accessible.",
     "keywords": [
-      "public"
+      "public",
+      "least restrictive",
+      "any package",
+      "module"
     ],
     "must_cover": [
       "Fact"
@@ -1327,12 +1581,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Access Modifiers",
-    "question": "Default modifier?",
+    "question": "What is default (package-private) access in Java?",
     "image": null,
-    "expected_answer": "Package access.",
+    "expected_answer": "When no access modifier is specified, a class or class member is accessible only within the same package. It is called default or package-private access. Note that interface members without a modifier are usually public instead.",
     "keywords": [
       "default",
-      "package"
+      "package-private",
+      "no access modifier",
+      "same package"
     ],
     "must_cover": [
       "Definition"
@@ -1350,11 +1606,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Access Modifiers",
-    "question": "Protected?",
+    "question": "Where can a protected member be accessed from?",
     "image": null,
-    "expected_answer": "Same class/package/child class.",
+    "expected_answer": "A protected member is accessible within the same class, anywhere in the same package, and in subclasses in other packages through inheritance. Outside the package, access is limited to references of the subclass type or its subtypes.",
     "keywords": [
-      "protected"
+      "protected",
+      "same class",
+      "same package",
+      "subclasses",
+      "other packages",
+      "inheritance"
     ],
     "must_cover": [
       "Definition"
@@ -1372,11 +1633,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Access Modifiers",
-    "question": "Private outside class?",
+    "question": "Can private members be accessed outside their class?",
     "image": null,
-    "expected_answer": "No.",
+    "expected_answer": "Not directly from another top-level class. They can be exposed in a controlled way through public methods such as getters. Nested classes can access them, and reflection may bypass the check if permitted.",
     "keywords": [
-      "private"
+      "not directly",
+      "getters",
+      "nested classes",
+      "reflection"
     ],
     "must_cover": [
       "Fact"
@@ -1394,11 +1658,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Access Modifiers",
-    "question": "Encapsulation modifier?",
+    "question": "Which access modifier is mainly used to achieve encapsulation, and how?",
     "image": null,
-    "expected_answer": "private with getters/setters.",
+    "expected_answer": "private is mainly used. Fields are declared private and accessed through public methods, such as getters, setters or business methods, which can validate changes.",
     "keywords": [
-      "private"
+      "private",
+      "fields",
+      "public methods",
+      "getters",
+      "setters",
+      "validate"
     ],
     "must_cover": [
       "Usage"
@@ -1416,11 +1685,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Access Modifiers",
-    "question": "Top-level class private?",
+    "question": "Can a top-level class be declared private in Java?",
     "image": null,
-    "expected_answer": "No, public/default only.",
+    "expected_answer": "No. A top-level class can only be public or default (package-private). A nested class, however, can be private.",
     "keywords": [
-      "top-level"
+      "no",
+      "top-level class",
+      "public",
+      "default",
+      "package-private",
+      "nested class"
     ],
     "must_cover": [
       "Fact"
@@ -1438,11 +1712,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Access Modifiers",
-    "question": "Inheritance modifier?",
+    "question": "Which access modifier is typically used to share members with subclasses?",
     "image": null,
-    "expected_answer": "protected.",
+    "expected_answer": "protected is typically used, as it makes members available to subclasses, even in other packages, while hiding them from unrelated classes there. It also grants access to every class in the same package.",
     "keywords": [
-      "protected"
+      "protected",
+      "subclasses",
+      "other packages",
+      "same package"
     ],
     "must_cover": [
       "Usage"
@@ -1460,11 +1737,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Encapsulation",
-    "question": "Encapsulation definition?",
+    "question": "How would you define encapsulation in one or two clear sentences?",
     "image": null,
-    "expected_answer": "Binding data and methods into single unit.",
+    "expected_answer": "Encapsulation is wrapping data and the methods that work on it into a single unit, such as a class. Access to the data is controlled so that the object stays in a valid state.",
     "keywords": [
-      "binding"
+      "wrapping",
+      "data",
+      "methods",
+      "single unit",
+      "controlled"
     ],
     "must_cover": [
       "Definition"
@@ -1482,12 +1763,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Encapsulation",
-    "question": "How achieved?",
+    "question": "How do you achieve encapsulation in a Java class?",
     "image": null,
-    "expected_answer": "private vars + public getters/setters.",
+    "expected_answer": "Declare fields private and provide public methods to read or change them as needed. Setters can validate input; for example, setAge() can reject negative values.",
     "keywords": [
-      "getter",
-      "setter"
+      "fields private",
+      "public methods",
+      "Setters",
+      "validate"
     ],
     "must_cover": [
       "Implementation"
@@ -1505,11 +1788,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Encapsulation",
-    "question": "Why important?",
+    "question": "Why is encapsulation important in software development?",
     "image": null,
-    "expected_answer": "Data security, hiding, controlled access, maintainability.",
+    "expected_answer": "Encapsulation protects data, enables controlled access and validation, and hides internal design. This improves maintainability because the implementation can change without affecting code that uses the class.",
     "keywords": [
-      "security"
+      "protects data",
+      "controlled access",
+      "validation",
+      "hides",
+      "maintainability",
+      "implementation"
     ],
     "must_cover": [
       "Benefits"
@@ -1527,11 +1815,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Encapsulation",
-    "question": "Data hiding?",
+    "question": "What is data hiding, and how is it implemented in Java?",
     "image": null,
-    "expected_answer": "Restrict direct access via modifiers.",
+    "expected_answer": "Data hiding means preventing outside code from directly accessing an object's internal data. It is mainly implemented by declaring fields private and exposing only the operations that are needed.",
     "keywords": [
-      "data hiding"
+      "data hiding",
+      "directly accessing",
+      "internal data",
+      "private",
+      "operations"
     ],
     "must_cover": [
       "Definition"
@@ -1549,11 +1841,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Encapsulation",
-    "question": "Encapsulation vs data hiding?",
+    "question": "How is encapsulation different from data hiding?",
     "image": null,
-    "expected_answer": "Wrapping vs restricting access.",
+    "expected_answer": "Encapsulation is wrapping data and methods together in one unit. Data hiding is restricting access to that data, usually with private. Encapsulation provides the structure through which data hiding is commonly applied.",
     "keywords": [
-      "wrapping"
+      "encapsulation",
+      "wrapping",
+      "data hiding",
+      "restricting access",
+      "private"
     ],
     "must_cover": [
       "Difference"
@@ -1571,11 +1867,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Encapsulation",
-    "question": "Getter method?",
+    "question": "What is a getter method, and why is it used?",
     "image": null,
-    "expected_answer": "Retrieves private variable value.",
+    "expected_answer": "A getter is a method that returns the value of a private field, for example getName(). It gives controlled read access and can return a copy to protect mutable data.",
     "keywords": [
-      "getter"
+      "getter",
+      "returns",
+      "private field",
+      "read access",
+      "copy"
     ],
     "must_cover": [
       "Definition"
@@ -1593,11 +1893,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Encapsulation",
-    "question": "Setter method?",
+    "question": "What is a setter method, and how does it help protect data?",
     "image": null,
-    "expected_answer": "Updates private variable value.",
+    "expected_answer": "A setter is a method that updates the value of a private field, for example setAge(int age). It gives controlled write access and can validate the value before assigning it.",
     "keywords": [
-      "setter"
+      "setter",
+      "updates",
+      "private field",
+      "write access",
+      "validate"
     ],
     "must_cover": [
       "Definition"
@@ -1615,12 +1919,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Encapsulation",
-    "question": "Encapsulation without getters/setters?",
+    "question": "Is it possible to achieve encapsulation without using getters and setters?",
     "image": null,
-    "expected_answer": "No for fresher-level.",
+    "expected_answer": "Yes. Getters and setters are not required. A class can keep fields private and expose meaningful operations such as deposit() and withdraw(). Immutable classes can set values through a constructor and provide no setters.",
     "keywords": [
-      "getter",
-      "setter"
+      "yes",
+      "not required",
+      "private",
+      "operations",
+      "immutable",
+      "constructor"
     ],
     "must_cover": [
       "Fact"
@@ -1638,11 +1946,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Encapsulation",
-    "question": "Real-world example?",
+    "question": "Can you give a real-world example of encapsulation?",
     "image": null,
-    "expected_answer": "ATM machine.",
+    "expected_answer": "An ATM is a good example. You use options such as withdraw and check balance, but you cannot directly modify the bank's records. The machine validates your PIN and controls every change.",
     "keywords": [
-      "ATM"
+      "ATM",
+      "withdraw",
+      "balance",
+      "cannot directly modify",
+      "validates",
+      "controls"
     ],
     "must_cover": [
       "Example"
@@ -1660,11 +1973,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Inheritance",
-    "question": "Inheritance definition?",
+    "question": "What is inheritance, and what relationship does it establish between classes?",
     "image": null,
-    "expected_answer": "One class acquires properties/methods of another.",
+    "expected_answer": "Inheritance lets a child class acquire the accessible members of a parent class, establishing an IS-A relationship. For example, a Car is a Vehicle, so class Car extends Vehicle.",
     "keywords": [
-      "acquire"
+      "inheritance",
+      "acquire",
+      "parent class",
+      "child class",
+      "IS-A",
+      "extends"
     ],
     "must_cover": [
       "Definition"
@@ -1682,11 +2000,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Inheritance",
-    "question": "Why used?",
+    "question": "Why do we use inheritance? What benefits does it provide?",
     "image": null,
-    "expected_answer": "Reusability, maintainability, less duplication.",
+    "expected_answer": "Inheritance promotes code reuse, reduces duplication and improves maintainability, because common logic lives in the parent class. It also enables runtime polymorphism through method overriding.",
     "keywords": [
-      "reusability"
+      "reuse",
+      "duplication",
+      "maintainability",
+      "parent class",
+      "polymorphism",
+      "overriding"
     ],
     "must_cover": [
       "Benefits"
@@ -1704,11 +2027,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Inheritance",
-    "question": "Keyword?",
+    "question": "Which keyword is used to inherit a class in Java? Show its syntax.",
     "image": null,
-    "expected_answer": "extends.",
+    "expected_answer": "The extends keyword is used: class Dog extends Animal { }. An interface is adopted with implements, and one interface inherits another with extends.",
     "keywords": [
-      "extends"
+      "extends",
+      "class",
+      "inherit",
+      "implements",
+      "interface"
     ],
     "must_cover": [
       "Keyword"
@@ -1726,11 +2053,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Inheritance",
-    "question": "Parent class?",
+    "question": "What is a parent class (superclass)?",
     "image": null,
-    "expected_answer": "Class whose members inherited.",
+    "expected_answer": "A parent class, also called a superclass or base class, is a class that another class extends. Its accessible fields and methods are inherited by the subclass. In class Dog extends Animal, Animal is the parent.",
     "keywords": [
-      "parent"
+      "parent class",
+      "superclass",
+      "base class",
+      "extends",
+      "inherited"
     ],
     "must_cover": [
       "Definition"
@@ -1748,11 +2079,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Inheritance",
-    "question": "Child class?",
+    "question": "What is a child class (subclass)?",
     "image": null,
-    "expected_answer": "Class that inherits.",
+    "expected_answer": "A child class, also called a subclass or derived class, is a class that extends another. It inherits accessible members and can add new ones or override inherited instance methods. In class Dog extends Animal, Dog is the child.",
     "keywords": [
-      "child"
+      "child class",
+      "subclass",
+      "derived class",
+      "extends",
+      "inherits",
+      "override"
     ],
     "must_cover": [
       "Definition"
@@ -1770,13 +2106,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Inheritance",
-    "question": "Types supported?",
+    "question": "What types of inheritance does Java support?",
     "image": null,
-    "expected_answer": "Single, multilevel, hierarchical.",
+    "expected_answer": "With classes, Java supports single, multilevel and hierarchical inheritance. Multiple inheritance of classes is not supported, though a type can inherit from multiple interfaces, which also allows hybrid structures.",
     "keywords": [
       "single",
       "multilevel",
-      "hierarchical"
+      "hierarchical",
+      "multiple",
+      "interfaces",
+      "hybrid"
     ],
     "must_cover": [
       "Types"
@@ -1794,11 +2133,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Inheritance",
-    "question": "Multiple inheritance classes?",
+    "question": "Why does Java not support multiple inheritance with classes? How is it achieved instead?",
     "image": null,
-    "expected_answer": "No, via interfaces only.",
+    "expected_answer": "A Java class can extend only one class, which avoids ambiguity such as the diamond problem, where two parents provide conflicting members. A class can instead implement multiple interfaces and must resolve any conflicting default methods.",
     "keywords": [
-      "interfaces"
+      "one class",
+      "ambiguity",
+      "diamond problem",
+      "implement",
+      "multiple interfaces",
+      "default methods"
     ],
     "must_cover": [
       "Fact"
@@ -1816,11 +2160,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Inheritance",
-    "question": "Constructors inherited?",
+    "question": "Are constructors inherited by a subclass?",
     "image": null,
-    "expected_answer": "No.",
+    "expected_answer": "No, constructors are not inherited. A subclass must use its own declared or default constructor, which invokes a superclass constructor, explicitly or implicitly through super().",
     "keywords": [
-      "not inherited"
+      "not inherited",
+      "subclass",
+      "own declared or default constructor",
+      "superclass",
+      "super()"
     ],
     "must_cover": [
       "Fact"
@@ -1838,11 +2186,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Inheritance",
-    "question": "super keyword?",
+    "question": "What is the super keyword, and where is it used?",
     "image": null,
-    "expected_answer": "Refers immediate parent object; access vars/methods/constructors.",
+    "expected_answer": "super refers to the immediate parent class portion of the current object. It is used to access parent fields, call parent methods that have been overridden, and invoke parent constructors with super().",
     "keywords": [
-      "super"
+      "super",
+      "immediate parent",
+      "fields",
+      "methods",
+      "constructors",
+      "super()"
     ],
     "must_cover": [
       "Definition"
@@ -1860,11 +2213,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Inheritance",
-    "question": "IS-A relationship?",
+    "question": "What is an IS-A relationship in Java?",
     "image": null,
-    "expected_answer": "Represents inheritance.",
+    "expected_answer": "An IS-A relationship means a subtype can be treated as its supertype. It is created with extends or implements. For example, a Dog IS-A Animal, so Animal a = new Dog(); is valid.",
     "keywords": [
-      "IS-A"
+      "IS-A",
+      "subtype",
+      "supertype",
+      "extends",
+      "implements"
     ],
     "must_cover": [
       "Concept"
@@ -1882,11 +2239,16 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Polymorphism",
-    "question": "Polymorphism definition?",
+    "question": "How would you explain polymorphism to someone new to programming?",
     "image": null,
-    "expected_answer": "One thing many forms.",
+    "expected_answer": "Polymorphism means one thing taking many forms. Just as a person can act as a teacher, parent or customer, the same method call can behave differently depending on the object or arguments.",
     "keywords": [
-      "many forms"
+      "one thing",
+      "many forms",
+      "same method",
+      "behave differently",
+      "object",
+      "arguments"
     ],
     "must_cover": [
       "Definition"
@@ -1904,12 +2266,14 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Polymorphism",
-    "question": "Types?",
+    "question": "What are the two main types of polymorphism in Java?",
     "image": null,
-    "expected_answer": "Compile-time and run-time.",
+    "expected_answer": "They are compile-time polymorphism, achieved through method overloading, and runtime polymorphism, achieved through method overriding.",
     "keywords": [
       "compile-time",
-      "run-time"
+      "runtime",
+      "method overloading",
+      "method overriding"
     ],
     "must_cover": [
       "Types"
@@ -1927,11 +2291,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Polymorphism",
-    "question": "Compile-time polymorphism?",
+    "question": "What is compile-time polymorphism, and how is it achieved?",
     "image": null,
-    "expected_answer": "Method overloading; compiler decides.",
+    "expected_answer": "Compile-time (static) polymorphism is when the compiler decides which method signature to call, based on the declared argument types. It is achieved through method overloading, for example add(int, int) and add(double, double).",
     "keywords": [
-      "overloading"
+      "compile-time",
+      "static",
+      "compiler",
+      "argument types",
+      "method overloading"
     ],
     "must_cover": [
       "Definition"
@@ -1949,11 +2317,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Polymorphism",
-    "question": "Run-time polymorphism?",
+    "question": "What is runtime polymorphism, and how does Java decide which method to run?",
     "image": null,
-    "expected_answer": "Method overriding; JVM decides at runtime.",
+    "expected_answer": "Runtime (dynamic) polymorphism is achieved through method overriding. The JVM chooses the implementation according to the actual object, not the reference type. With Animal a = new Dog(); a.sound() runs Dog's version.",
     "keywords": [
-      "overriding"
+      "runtime",
+      "dynamic",
+      "method overriding",
+      "JVM",
+      "actual object",
+      "reference type"
     ],
     "must_cover": [
       "Definition"
@@ -1971,11 +2344,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Polymorphism",
-    "question": "Method overloading?",
+    "question": "What is method overloading? What makes overloaded methods different?",
     "image": null,
-    "expected_answer": "Same name different params.",
+    "expected_answer": "Method overloading is having several methods with the same name but different parameter lists, differing in number, type or order. A different return type alone is not enough.",
     "keywords": [
-      "overloading"
+      "overloading",
+      "same name",
+      "different parameter lists",
+      "number",
+      "type",
+      "order",
+      "return type"
     ],
     "must_cover": [
       "Definition"
@@ -1993,11 +2372,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Polymorphism",
-    "question": "Method overriding?",
+    "question": "What is method overriding, and what conditions must be met?",
     "image": null,
-    "expected_answer": "New implementation in child class.",
+    "expected_answer": "Method overriding is when a subclass provides its own implementation of an inherited instance method. The name and parameters must match, the return type must be the same or covariant, access cannot be weaker, and checked exceptions cannot be broader.",
     "keywords": [
-      "overriding"
+      "overriding",
+      "subclass",
+      "implementation",
+      "parameters must match",
+      "covariant",
+      "access",
+      "checked exceptions"
     ],
     "must_cover": [
       "Definition"
@@ -2015,11 +2400,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Polymorphism",
-    "question": "Dynamic method dispatch?",
+    "question": "What is dynamic method dispatch in Java?",
     "image": null,
-    "expected_answer": "Overridden method resolved at runtime.",
+    "expected_answer": "Dynamic method dispatch is the mechanism by which a call to an overridden method is resolved at runtime based on the actual object, even when a parent type reference is used. It is how runtime polymorphism works.",
     "keywords": [
-      "dispatch"
+      "dynamic method dispatch",
+      "overridden method",
+      "runtime",
+      "actual object",
+      "parent type reference",
+      "polymorphism"
     ],
     "must_cover": [
       "Definition"
@@ -2037,11 +2427,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Polymorphism",
-    "question": "Constructors overridden?",
+    "question": "Can a constructor be overridden? Explain your reasoning.",
     "image": null,
-    "expected_answer": "No, not inherited.",
+    "expected_answer": "No. Overriding applies to inherited instance methods, and constructors are not inherited. A constructor must also carry its own class's name. Constructors can, however, be overloaded.",
     "keywords": [
-      "not overridden"
+      "no",
+      "No",
+      "not inherited",
+      "class's name",
+      "overloaded"
     ],
     "must_cover": [
       "Fact"
@@ -2059,11 +2453,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Polymorphism",
-    "question": "Static methods overridden?",
+    "question": "Can static methods be overridden? What happens if a subclass declares the same static method?",
     "image": null,
-    "expected_answer": "No, hidden.",
+    "expected_answer": "No. A subclass static method with the same signature hides the parent's method. The method chosen depends on the class or reference type at compile time, not on the runtime object.",
     "keywords": [
-      "hidden"
+      "No",
+      "hides",
+      "reference type",
+      "compile time"
     ],
     "must_cover": [
       "Fact"
@@ -2081,12 +2478,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Polymorphism",
-    "question": "Overloading vs overriding?",
+    "question": "What are the key differences between method overloading and method overriding?",
     "image": null,
-    "expected_answer": "Compile vs runtime, same class vs parent/child, different vs same params.",
+    "expected_answer": "Overloading uses the same name with different parameter lists, can occur within one class or across a hierarchy, and is resolved at compile time. Overriding redefines an inherited instance method with the same parameters in a subclass and is dispatched at runtime.",
     "keywords": [
       "overloading",
-      "overriding"
+      "overriding",
+      "parameter lists",
+      "compile time",
+      "runtime",
+      "within one class",
+      "subclass"
     ],
     "must_cover": [
       "Difference"
@@ -2104,11 +2506,15 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Abstraction",
-    "question": "Abstraction definition?",
+    "question": "How would you define abstraction with an everyday example?",
     "image": null,
-    "expected_answer": "Hiding implementation details exposing essential functionality.",
+    "expected_answer": "Abstraction means exposing essential features while hiding how they work. With a TV remote, you press a button to change the channel without knowing about the electronics inside.",
     "keywords": [
-      "hiding"
+      "abstraction",
+      "essential features",
+      "hiding",
+      "how they work",
+      "remote"
     ],
     "must_cover": [
       "Definition"
@@ -2126,11 +2532,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "Why used?",
+    "question": "Why is abstraction used in Java applications?",
     "image": null,
-    "expected_answer": "Reduce complexity, improve security/maintainability, hide internals.",
+    "expected_answer": "Abstraction reduces complexity, lets code depend on contracts rather than implementations, and improves maintainability and flexibility. Hidden details can change without affecting callers, and limiting what is exposed can help security.",
     "keywords": [
-      "complexity"
+      "complexity",
+      "contracts",
+      "implementations",
+      "maintainability",
+      "flexibility",
+      "security"
     ],
     "must_cover": [
       "Benefits"
@@ -2148,12 +2559,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "How achieved?",
+    "question": "How is abstraction achieved in Java?",
     "image": null,
-    "expected_answer": "Abstract classes and interfaces.",
+    "expected_answer": "It is achieved mainly through abstract classes and interfaces. They declare what operations are available, while concrete classes supply the behavior. Ordinary methods and encapsulation also provide a level of abstraction.",
     "keywords": [
-      "abstract class",
-      "interface"
+      "abstract classes",
+      "interfaces",
+      "operations",
+      "concrete classes",
+      "behavior"
     ],
     "must_cover": [
       "Implementation"
@@ -2171,11 +2585,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "Abstract class?",
+    "question": "What is an abstract class in Java?",
     "image": null,
-    "expected_answer": "Declared abstract; cannot instantiate.",
+    "expected_answer": "An abstract class is declared with the abstract keyword and cannot be instantiated directly. It serves as a base class and may contain abstract methods, concrete methods, fields and constructors.",
     "keywords": [
-      "abstract"
+      "abstract class",
+      "abstract keyword",
+      "cannot be instantiated",
+      "base class",
+      "concrete methods",
+      "constructors"
     ],
     "must_cover": [
       "Definition"
@@ -2193,11 +2612,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "Abstract method?",
+    "question": "What is an abstract method, and who is responsible for implementing it?",
     "image": null,
-    "expected_answer": "Method without implementation.",
+    "expected_answer": "An abstract method is declared without a body, for example abstract void draw();. The first concrete subclass in the hierarchy must have an implementation for it, either its own or one inherited.",
     "keywords": [
-      "abstract method"
+      "abstract method",
+      "without a body",
+      "concrete subclass",
+      "implementation"
     ],
     "must_cover": [
       "Definition"
@@ -2215,11 +2637,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "Abstract class normal methods?",
+    "question": "Can an abstract class contain regular (concrete) methods?",
     "image": null,
-    "expected_answer": "Yes both abstract and concrete.",
+    "expected_answer": "Yes. An abstract class can have both abstract methods and concrete methods. Concrete methods hold shared behavior that subclasses inherit, and a class can even be abstract with no abstract methods.",
     "keywords": [
-      "concrete"
+      "abstract methods",
+      "concrete methods",
+      "shared behavior",
+      "inherit",
+      "subclasses"
     ],
     "must_cover": [
       "Fact"
@@ -2237,11 +2663,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "Object of abstract class?",
+    "question": "Can we create an object of an abstract class?",
     "image": null,
-    "expected_answer": "No.",
+    "expected_answer": "No, you cannot instantiate it directly. You can use it as a reference type for a subclass object. Writing new with a body, as an anonymous class, creates an object of an unnamed concrete subclass.",
     "keywords": [
-      "instantiate"
+      "cannot instantiate",
+      "reference type",
+      "subclass object",
+      "anonymous class"
     ],
     "must_cover": [
       "Fact"
@@ -2259,11 +2688,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "Child not implement abstract method?",
+    "question": "What happens if a child class does not implement all the abstract methods of its parent?",
     "image": null,
-    "expected_answer": "Child must be abstract.",
+    "expected_answer": "The child class must itself be declared abstract; otherwise the code fails to compile. The next concrete subclass then has to implement the remaining methods.",
     "keywords": [
-      "abstract"
+      "declared abstract",
+      "compile",
+      "concrete subclass",
+      "implement",
+      "remaining methods"
     ],
     "must_cover": [
       "Rule"
@@ -2281,12 +2714,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "Abstraction vs encapsulation?",
+    "question": "What is the difference between abstraction and encapsulation?",
     "image": null,
-    "expected_answer": "Hides implementation vs hides data.",
+    "expected_answer": "Abstraction focuses on what an object does and hides implementation complexity, typically using interfaces or abstract classes. Encapsulation bundles data with methods and protects the data, typically using private fields and public methods.",
     "keywords": [
+      "abstraction",
       "implementation",
-      "data"
+      "what",
+      "encapsulation",
+      "data",
+      "private",
+      "interfaces"
     ],
     "must_cover": [
       "Difference"
@@ -2304,12 +2742,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Abstraction",
-    "question": "Concepts for abstraction?",
+    "question": "Which Java constructs are used to implement abstraction, and when would you choose each?",
     "image": null,
-    "expected_answer": "Abstract classes and interfaces.",
+    "expected_answer": "Abstract classes and interfaces are used. Choose an abstract class when related classes share state or code, and an interface when you want to define a capability that unrelated classes can implement.",
     "keywords": [
-      "abstract class",
-      "interface"
+      "abstract classes",
+      "interfaces",
+      "share state",
+      "code",
+      "capability",
+      "unrelated classes"
     ],
     "must_cover": [
       "Concepts"
@@ -2327,11 +2769,17 @@
     "type": "normal_speech",
     "difficulty": "beginner",
     "topic": "Interfaces",
-    "question": "Interface definition?",
+    "question": "What is an interface in Java?",
     "image": null,
-    "expected_answer": "Blueprint with abstract methods and constants.",
+    "expected_answer": "An interface is a reference type that defines a contract that implementing classes agree to follow. It can contain abstract methods, constants, default, static and private methods, and nested types.",
     "keywords": [
-      "blueprint"
+      "interface",
+      "reference type",
+      "contract",
+      "abstract methods",
+      "constants",
+      "default",
+      "static"
     ],
     "must_cover": [
       "Definition"
@@ -2349,11 +2797,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "Why used?",
+    "question": "Why do we use interfaces in Java?",
     "image": null,
-    "expected_answer": "Abstraction, multiple inheritance, loose coupling.",
+    "expected_answer": "Interfaces provide abstraction, loose coupling and a form of multiple inheritance. Code can depend on an interface such as List and switch between ArrayList and LinkedList easily.",
     "keywords": [
-      "multiple inheritance"
+      "abstraction",
+      "loose coupling",
+      "multiple inheritance",
+      "List"
     ],
     "must_cover": [
       "Benefits"
@@ -2371,11 +2822,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "Object of interface?",
+    "question": "Can we create an object of an interface?",
     "image": null,
-    "expected_answer": "No.",
+    "expected_answer": "No, an interface cannot be instantiated directly. It can be a reference type for an implementing object, as in List<String> list = new ArrayList<>();. Anonymous classes and lambdas can supply implementations.",
     "keywords": [
-      "instantiate"
+      "cannot be instantiated",
+      "reference type",
+      "implementing object",
+      "anonymous classes",
+      "lambdas"
     ],
     "must_cover": [
       "Fact"
@@ -2393,12 +2848,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "extends vs implements?",
+    "question": "What is the difference between the extends and implements keywords?",
     "image": null,
-    "expected_answer": "extends class inheritance; implements interface.",
+    "expected_answer": "extends is used when a class inherits another class, or an interface inherits other interfaces. implements is used when a class agrees to provide the behavior of one or more interfaces.",
     "keywords": [
       "extends",
-      "implements"
+      "implements",
+      "class",
+      "interface",
+      "inherits"
     ],
     "must_cover": [
       "Difference"
@@ -2416,11 +2874,17 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "Interface methods abstract?",
+    "question": "Are all methods in an interface abstract by default?",
     "image": null,
-    "expected_answer": "Yes public abstract by default.",
+    "expected_answer": "A method with no body and no default, static or private modifier is implicitly public and abstract. Default, static and private methods have bodies and are not abstract.",
     "keywords": [
-      "abstract"
+      "implicitly",
+      "public",
+      "abstract",
+      "default",
+      "static",
+      "private",
+      "body"
     ],
     "must_cover": [
       "Fact"
@@ -2438,11 +2902,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "Interface variables final?",
+    "question": "Are variables declared in an interface final by default?",
     "image": null,
-    "expected_answer": "Yes public static final by default.",
+    "expected_answer": "Yes. Interface fields are implicitly public, static and final, so they are constants that must be initialized when declared. A final reference can still point to a mutable object.",
     "keywords": [
-      "final"
+      "public",
+      "static",
+      "final",
+      "constants",
+      "initialized"
     ],
     "must_cover": [
       "Fact"
@@ -2460,12 +2928,15 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "Method implementations in interface?",
+    "question": "Can an interface contain method implementations? Since which Java versions?",
     "image": null,
-    "expected_answer": "Yes default and static (Java 8).",
+    "expected_answer": "Yes. Since Java 8, interfaces can have default and static methods with bodies, and since Java 9 they can also have private methods.",
     "keywords": [
       "default",
-      "static"
+      "static methods",
+      "Java 8",
+      "private methods",
+      "Java 9"
     ],
     "must_cover": [
       "Fact"
@@ -2483,11 +2954,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "Multiple interfaces?",
+    "question": "Can a class implement more than one interface?",
     "image": null,
-    "expected_answer": "Yes class can implement multiple.",
+    "expected_answer": "Yes, for example class Duck implements Flyable, Swimmable. The class must satisfy all the contracts, and it must override a method if inherited defaults conflict.",
     "keywords": [
-      "multiple"
+      "implements",
+      "contracts",
+      "override",
+      "conflict"
     ],
     "must_cover": [
       "Fact"
@@ -2505,11 +2979,14 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "Interface extend interface?",
+    "question": "Can an interface extend another interface?",
     "image": null,
-    "expected_answer": "Yes.",
+    "expected_answer": "Yes, using extends, and it can extend several interfaces at once. A concrete implementing class must satisfy the inherited abstract methods as well as its own interface's methods.",
     "keywords": [
-      "extends"
+      "extends",
+      "several interfaces",
+      "inherited",
+      "abstract methods"
     ],
     "must_cover": [
       "Fact"
@@ -2527,11 +3004,16 @@
     "type": "normal_speech",
     "difficulty": "intermediate",
     "topic": "Interfaces",
-    "question": "Multiple inheritance feature?",
+    "question": "Which Java feature enables multiple inheritance, and how does it handle conflicts?",
     "image": null,
-    "expected_answer": "Interfaces.",
+    "expected_answer": "Interfaces enable multiple inheritance of type and of default behavior. If two unrelated interfaces provide the same default method, the class must override it and may call one using InterfaceName.super.method().",
     "keywords": [
-      "interfaces"
+      "interfaces",
+      "multiple inheritance",
+      "type",
+      "default method",
+      "override",
+      "InterfaceName.super"
     ],
     "must_cover": [
       "Feature"
