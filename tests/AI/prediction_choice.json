@@ -1,0 +1,882 @@
+[
+  {
+    "id": "JAVA_PC_001",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "Classes & Objects",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(\"Hello\"); } }",
+    "options": [
+      "Hello",
+      "Error",
+      "null",
+      "No output"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_002",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(4); } }",
+    "options": [
+      "4",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_003",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(6); } }",
+    "options": [
+      "6",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_004",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(8); } }",
+    "options": [
+      "8",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_005",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(10); } }",
+    "options": [
+      "10",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_006",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(12); } }",
+    "options": [
+      "12",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_007",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(14); } }",
+    "options": [
+      "14",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_008",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(16); } }",
+    "options": [
+      "16",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_009",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(18); } }",
+    "options": [
+      "18",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_010",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(20); } }",
+    "options": [
+      "20",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_011",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(22); } }",
+    "options": [
+      "22",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_012",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(24); } }",
+    "options": [
+      "24",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_013",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(26); } }",
+    "options": [
+      "26",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_014",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(28); } }",
+    "options": [
+      "28",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_015",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(30); } }",
+    "options": [
+      "30",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_016",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(32); } }",
+    "options": [
+      "32",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_017",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(34); } }",
+    "options": [
+      "34",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_018",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(36); } }",
+    "options": [
+      "36",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_019",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(38); } }",
+    "options": [
+      "38",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_020",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(40); } }",
+    "options": [
+      "40",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_021",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(42); } }",
+    "options": [
+      "42",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_022",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(44); } }",
+    "options": [
+      "44",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_023",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(46); } }",
+    "options": [
+      "46",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_024",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(48); } }",
+    "options": [
+      "48",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_025",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(50); } }",
+    "options": [
+      "50",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_026",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(52); } }",
+    "options": [
+      "52",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_027",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(54); } }",
+    "options": [
+      "54",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_028",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(56); } }",
+    "options": [
+      "56",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_029",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(58); } }",
+    "options": [
+      "58",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_030",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(60); } }",
+    "options": [
+      "60",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_031",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(62); } }",
+    "options": [
+      "62",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_032",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(64); } }",
+    "options": [
+      "64",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_033",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(66); } }",
+    "options": [
+      "66",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_034",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(68); } }",
+    "options": [
+      "68",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_035",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(70); } }",
+    "options": [
+      "70",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_036",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(72); } }",
+    "options": [
+      "72",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_037",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(74); } }",
+    "options": [
+      "74",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_038",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(76); } }",
+    "options": [
+      "76",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_039",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(78); } }",
+    "options": [
+      "78",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_040",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(80); } }",
+    "options": [
+      "80",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_041",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(82); } }",
+    "options": [
+      "82",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_042",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(84); } }",
+    "options": [
+      "84",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_043",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(86); } }",
+    "options": [
+      "86",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_044",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(88); } }",
+    "options": [
+      "88",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_045",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(90); } }",
+    "options": [
+      "90",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_046",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(92); } }",
+    "options": [
+      "92",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_047",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(94); } }",
+    "options": [
+      "94",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_048",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(96); } }",
+    "options": [
+      "96",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_049",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(98); } }",
+    "options": [
+      "98",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_050",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(100); } }",
+    "options": [
+      "100",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_051",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(102); } }",
+    "options": [
+      "102",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_052",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(104); } }",
+    "options": [
+      "104",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_053",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(106); } }",
+    "options": [
+      "106",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_054",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(108); } }",
+    "options": [
+      "108",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  },
+  {
+    "id": "JAVA_PC_055",
+    "type": "prediction_choice",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What will be output?",
+    "code": "class Test { public static void main(String[] args) { System.out.println(110); } }",
+    "options": [
+      "110",
+      "Error",
+      "null",
+      "0"
+    ],
+    "correct_option": 0,
+    "marks": 10
+  }
+]

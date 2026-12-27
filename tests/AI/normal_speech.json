@@ -1,0 +1,2547 @@
+[
+  {
+    "id": "JAVA_NS_001",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What is Object-Oriented Programming?",
+    "image": null,
+    "expected_answer": "A paradigm organizing software using classes and objects focusing on data and behavior together.",
+    "keywords": [
+      "classes",
+      "objects",
+      "paradigm"
+    ],
+    "must_cover": [
+      "Definition of OOP"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_002",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Why is OOP used?",
+    "image": null,
+    "expected_answer": "For reusability, maintainability, modularity, scalability, security.",
+    "keywords": [
+      "reusability",
+      "maintainability"
+    ],
+    "must_cover": [
+      "Advantages"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_003",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What is a class?",
+    "image": null,
+    "expected_answer": "A blueprint or template used to create objects.",
+    "keywords": [
+      "blueprint",
+      "template"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_004",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What is an object?",
+    "image": null,
+    "expected_answer": "An instance of a class.",
+    "keywords": [
+      "instance"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_005",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Difference between class and object?",
+    "image": null,
+    "expected_answer": "Class is blueprint; object is real implementation/instance.",
+    "keywords": [
+      "blueprint",
+      "instance"
+    ],
+    "must_cover": [
+      "Comparison"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_006",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "What are four pillars of OOP?",
+    "image": null,
+    "expected_answer": "Encapsulation, Inheritance, Polymorphism, Abstraction.",
+    "keywords": [
+      "encapsulation",
+      "inheritance",
+      "polymorphism",
+      "abstraction"
+    ],
+    "must_cover": [
+      "Four pillars"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_007",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Encapsulation",
+    "question": "What is encapsulation?",
+    "image": null,
+    "expected_answer": "Binding data and methods into a single unit.",
+    "keywords": [
+      "binding",
+      "data",
+      "methods"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_008",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Inheritance",
+    "question": "What is inheritance?",
+    "image": null,
+    "expected_answer": "One class acquires properties/methods of another.",
+    "keywords": [
+      "acquire",
+      "properties"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_009",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Polymorphism",
+    "question": "What is polymorphism?",
+    "image": null,
+    "expected_answer": "One interface behaves differently in different situations.",
+    "keywords": [
+      "one interface",
+      "many forms"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_010",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Abstraction",
+    "question": "What is abstraction?",
+    "image": null,
+    "expected_answer": "Hiding implementation details exposing necessary functionality.",
+    "keywords": [
+      "hiding",
+      "implementation"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_011",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Advantages of OOP?",
+    "image": null,
+    "expected_answer": "Reusability, scalability, security, maintainability, modularity.",
+    "keywords": [
+      "reusability"
+    ],
+    "must_cover": [
+      "Advantages"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_012",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Why Java called object-oriented?",
+    "image": null,
+    "expected_answer": "Organizes programs using classes/objects supporting four pillars.",
+    "keywords": [
+      "classes",
+      "objects"
+    ],
+    "must_cover": [
+      "Reason"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_013",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Is Java completely object-oriented?",
+    "image": null,
+    "expected_answer": "No, has primitive types int,char,float,boolean.",
+    "keywords": [
+      "primitive",
+      "not purely"
+    ],
+    "must_cover": [
+      "Primitives"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_014",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Can object be created without class?",
+    "image": null,
+    "expected_answer": "No, every object from a class.",
+    "keywords": [
+      "class required"
+    ],
+    "must_cover": [
+      "Rule"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_015",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "What happens when object created?",
+    "image": null,
+    "expected_answer": "Memory allocated and constructor invoked.",
+    "keywords": [
+      "memory",
+      "constructor"
+    ],
+    "must_cover": [
+      "Process"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_016",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Instance variable?",
+    "image": null,
+    "expected_answer": "Variable declared in class outside methods; each object own copy.",
+    "keywords": [
+      "instance variable"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_017",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Method?",
+    "image": null,
+    "expected_answer": "Defines behavior of object.",
+    "keywords": [
+      "behavior"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_018",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Object initialization?",
+    "image": null,
+    "expected_answer": "Assigning values to object variables during creation.",
+    "keywords": [
+      "initialization"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_019",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Relationship objects and classes?",
+    "image": null,
+    "expected_answer": "Objects are instances; classes define structure.",
+    "keywords": [
+      "instance"
+    ],
+    "must_cover": [
+      "Relationship"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_020",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Classes user-defined data types?",
+    "image": null,
+    "expected_answer": "Allow custom types per requirements.",
+    "keywords": [
+      "user-defined"
+    ],
+    "must_cover": [
+      "Reason"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_021",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Classes & Objects",
+    "question": "Class definition?",
+    "image": null,
+    "expected_answer": "User-defined blueprint with data members and methods.",
+    "keywords": [
+      "blueprint"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_022",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Classes & Objects",
+    "question": "Object definition?",
+    "image": null,
+    "expected_answer": "Instance occupying memory accessing variables/methods.",
+    "keywords": [
+      "instance",
+      "memory"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_023",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Classes & Objects",
+    "question": "Class vs object table?",
+    "image": null,
+    "expected_answer": "Blueprint vs instance, logical vs physical, no memory vs memory.",
+    "keywords": [
+      "blueprint",
+      "instance"
+    ],
+    "must_cover": [
+      "Comparison"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_024",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Classes & Objects",
+    "question": "Multiple objects from one class?",
+    "image": null,
+    "expected_answer": "Yes, each stores different values.",
+    "keywords": [
+      "multiple"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_025",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Classes & Objects",
+    "question": "Reference variable stores?",
+    "image": null,
+    "expected_answer": "Address/reference of object, not object.",
+    "keywords": [
+      "reference",
+      "address"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_026",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Constructors",
+    "question": "What is constructor?",
+    "image": null,
+    "expected_answer": "Special member to initialize objects, auto called on creation.",
+    "keywords": [
+      "initialize",
+      "automatic"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_027",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Constructors",
+    "question": "Why constructors used?",
+    "image": null,
+    "expected_answer": "Initialize object data at creation.",
+    "keywords": [
+      "initialize"
+    ],
+    "must_cover": [
+      "Purpose"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_028",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Constructors",
+    "question": "Constructor vs method?",
+    "image": null,
+    "expected_answer": "Same name no return auto; method any name return type explicit.",
+    "keywords": [
+      "return type",
+      "automatic"
+    ],
+    "must_cover": [
+      "Difference"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_029",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Constructors",
+    "question": "Types of constructors?",
+    "image": null,
+    "expected_answer": "Default, no-arg, parameterized; overloading supported.",
+    "keywords": [
+      "default",
+      "parameterized",
+      "overloading"
+    ],
+    "must_cover": [
+      "Types"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_030",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Constructors",
+    "question": "Default constructor?",
+    "image": null,
+    "expected_answer": "Auto provided if none defined.",
+    "keywords": [
+      "default"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_031",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Constructors",
+    "question": "Parameterized constructor?",
+    "image": null,
+    "expected_answer": "Accepts args during creation.",
+    "keywords": [
+      "arguments"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_032",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Constructors",
+    "question": "Constructor overloading?",
+    "image": null,
+    "expected_answer": "Yes multiple with different params.",
+    "keywords": [
+      "overloading"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_033",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Constructors",
+    "question": "Constructors return values?",
+    "image": null,
+    "expected_answer": "No return types.",
+    "keywords": [
+      "no return"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_034",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Constructors",
+    "question": "When constructor executed?",
+    "image": null,
+    "expected_answer": "Immediately after object creation.",
+    "keywords": [
+      "execution"
+    ],
+    "must_cover": [
+      "Timing"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_035",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Constructors",
+    "question": "Multiple constructors?",
+    "image": null,
+    "expected_answer": "Yes constructor overloading.",
+    "keywords": [
+      "overloading"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_036",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "this Keyword",
+    "question": "What is this?",
+    "image": null,
+    "expected_answer": "Reference to current object.",
+    "keywords": [
+      "current object"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_037",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "this Keyword",
+    "question": "Why this used?",
+    "image": null,
+    "expected_answer": "Differentiate instance and local variables.",
+    "keywords": [
+      "differentiate"
+    ],
+    "must_cover": [
+      "Purpose"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_038",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "this in constructor?",
+    "image": null,
+    "expected_answer": "Yes commonly for initialization.",
+    "keywords": [
+      "constructor"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_039",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "this call another constructor?",
+    "image": null,
+    "expected_answer": "Yes via this().",
+    "keywords": [
+      "this()"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_040",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "Constructor chaining?",
+    "image": null,
+    "expected_answer": "Calling one constructor from another using this().",
+    "keywords": [
+      "chaining",
+      "this()"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_041",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "Rule for this()?",
+    "image": null,
+    "expected_answer": "Must be first statement.",
+    "keywords": [
+      "first statement"
+    ],
+    "must_cover": [
+      "Rule"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_042",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "this call methods?",
+    "image": null,
+    "expected_answer": "Yes this.display().",
+    "keywords": [
+      "method"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_043",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "this as argument?",
+    "image": null,
+    "expected_answer": "Yes pass current object.",
+    "keywords": [
+      "argument"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_044",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "this returned from method?",
+    "image": null,
+    "expected_answer": "Yes return this.",
+    "keywords": [
+      "return"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_045",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "this Keyword",
+    "question": "What stored in this?",
+    "image": null,
+    "expected_answer": "Reference of current object.",
+    "keywords": [
+      "reference"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_046",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Static Keyword",
+    "question": "What is static?",
+    "image": null,
+    "expected_answer": "Belongs to class not object; shared among all objects.",
+    "keywords": [
+      "class",
+      "shared"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_047",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Static Keyword",
+    "question": "Static variable?",
+    "image": null,
+    "expected_answer": "Shared among all objects.",
+    "keywords": [
+      "shared"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_048",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Static Keyword",
+    "question": "Why static variables?",
+    "image": null,
+    "expected_answer": "Save memory for common value.",
+    "keywords": [
+      "memory"
+    ],
+    "must_cover": [
+      "Purpose"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_049",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Static Keyword",
+    "question": "Static method?",
+    "image": null,
+    "expected_answer": "Belongs to class callable without object.",
+    "keywords": [
+      "class method"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_050",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Static Keyword",
+    "question": "Static method access instance vars?",
+    "image": null,
+    "expected_answer": "No.",
+    "keywords": [
+      "no access"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_051",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Static Keyword",
+    "question": "How call static method?",
+    "image": null,
+    "expected_answer": "ClassName.methodName().",
+    "keywords": [
+      "class name"
+    ],
+    "must_cover": [
+      "Syntax"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_052",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Static Keyword",
+    "question": "Why main static?",
+    "image": null,
+    "expected_answer": "JVM calls without object.",
+    "keywords": [
+      "JVM"
+    ],
+    "must_cover": [
+      "Reason"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_053",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Static Keyword",
+    "question": "Static block?",
+    "image": null,
+    "expected_answer": "For static init; executes class load.",
+    "keywords": [
+      "static block"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_054",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Static Keyword",
+    "question": "Static block vs main order?",
+    "image": null,
+    "expected_answer": "Static block first then main.",
+    "keywords": [
+      "order"
+    ],
+    "must_cover": [
+      "Order"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_055",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Static Keyword",
+    "question": "Static vs non-static vars?",
+    "image": null,
+    "expected_answer": "Shared one copy vs separate per object.",
+    "keywords": [
+      "shared"
+    ],
+    "must_cover": [
+      "Difference"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_056",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Access Modifiers",
+    "question": "What are access modifiers?",
+    "image": null,
+    "expected_answer": "Keywords controlling accessibility.",
+    "keywords": [
+      "access"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_057",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Access Modifiers",
+    "question": "How many?",
+    "image": null,
+    "expected_answer": "Four: private, default, protected, public.",
+    "keywords": [
+      "four"
+    ],
+    "must_cover": [
+      "Count"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_058",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Access Modifiers",
+    "question": "Most restrictive?",
+    "image": null,
+    "expected_answer": "private.",
+    "keywords": [
+      "private"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_059",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Access Modifiers",
+    "question": "Least restrictive?",
+    "image": null,
+    "expected_answer": "public.",
+    "keywords": [
+      "public"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_060",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Access Modifiers",
+    "question": "Default modifier?",
+    "image": null,
+    "expected_answer": "Package access.",
+    "keywords": [
+      "default",
+      "package"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_061",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Access Modifiers",
+    "question": "Protected?",
+    "image": null,
+    "expected_answer": "Same class/package/child class.",
+    "keywords": [
+      "protected"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_062",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Access Modifiers",
+    "question": "Private outside class?",
+    "image": null,
+    "expected_answer": "No.",
+    "keywords": [
+      "private"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_063",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Access Modifiers",
+    "question": "Encapsulation modifier?",
+    "image": null,
+    "expected_answer": "private with getters/setters.",
+    "keywords": [
+      "private"
+    ],
+    "must_cover": [
+      "Usage"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_064",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Access Modifiers",
+    "question": "Top-level class private?",
+    "image": null,
+    "expected_answer": "No, public/default only.",
+    "keywords": [
+      "top-level"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_065",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Access Modifiers",
+    "question": "Inheritance modifier?",
+    "image": null,
+    "expected_answer": "protected.",
+    "keywords": [
+      "protected"
+    ],
+    "must_cover": [
+      "Usage"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_066",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Encapsulation",
+    "question": "Encapsulation definition?",
+    "image": null,
+    "expected_answer": "Binding data and methods into single unit.",
+    "keywords": [
+      "binding"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_067",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Encapsulation",
+    "question": "How achieved?",
+    "image": null,
+    "expected_answer": "private vars + public getters/setters.",
+    "keywords": [
+      "getter",
+      "setter"
+    ],
+    "must_cover": [
+      "Implementation"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_068",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Encapsulation",
+    "question": "Why important?",
+    "image": null,
+    "expected_answer": "Data security, hiding, controlled access, maintainability.",
+    "keywords": [
+      "security"
+    ],
+    "must_cover": [
+      "Benefits"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_069",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Encapsulation",
+    "question": "Data hiding?",
+    "image": null,
+    "expected_answer": "Restrict direct access via modifiers.",
+    "keywords": [
+      "data hiding"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_070",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Encapsulation",
+    "question": "Encapsulation vs data hiding?",
+    "image": null,
+    "expected_answer": "Wrapping vs restricting access.",
+    "keywords": [
+      "wrapping"
+    ],
+    "must_cover": [
+      "Difference"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_071",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Encapsulation",
+    "question": "Getter method?",
+    "image": null,
+    "expected_answer": "Retrieves private variable value.",
+    "keywords": [
+      "getter"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_072",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Encapsulation",
+    "question": "Setter method?",
+    "image": null,
+    "expected_answer": "Updates private variable value.",
+    "keywords": [
+      "setter"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_073",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Encapsulation",
+    "question": "Encapsulation without getters/setters?",
+    "image": null,
+    "expected_answer": "No for fresher-level.",
+    "keywords": [
+      "getter",
+      "setter"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_074",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Encapsulation",
+    "question": "Real-world example?",
+    "image": null,
+    "expected_answer": "ATM machine.",
+    "keywords": [
+      "ATM"
+    ],
+    "must_cover": [
+      "Example"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_075",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Inheritance",
+    "question": "Inheritance definition?",
+    "image": null,
+    "expected_answer": "One class acquires properties/methods of another.",
+    "keywords": [
+      "acquire"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_076",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "Why used?",
+    "image": null,
+    "expected_answer": "Reusability, maintainability, less duplication.",
+    "keywords": [
+      "reusability"
+    ],
+    "must_cover": [
+      "Benefits"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_077",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Inheritance",
+    "question": "Keyword?",
+    "image": null,
+    "expected_answer": "extends.",
+    "keywords": [
+      "extends"
+    ],
+    "must_cover": [
+      "Keyword"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_078",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Inheritance",
+    "question": "Parent class?",
+    "image": null,
+    "expected_answer": "Class whose members inherited.",
+    "keywords": [
+      "parent"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_079",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Inheritance",
+    "question": "Child class?",
+    "image": null,
+    "expected_answer": "Class that inherits.",
+    "keywords": [
+      "child"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_080",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "Types supported?",
+    "image": null,
+    "expected_answer": "Single, multilevel, hierarchical.",
+    "keywords": [
+      "single",
+      "multilevel",
+      "hierarchical"
+    ],
+    "must_cover": [
+      "Types"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_081",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "Multiple inheritance classes?",
+    "image": null,
+    "expected_answer": "No, via interfaces only.",
+    "keywords": [
+      "interfaces"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_082",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "Constructors inherited?",
+    "image": null,
+    "expected_answer": "No.",
+    "keywords": [
+      "not inherited"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_083",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "super keyword?",
+    "image": null,
+    "expected_answer": "Refers immediate parent object; access vars/methods/constructors.",
+    "keywords": [
+      "super"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_084",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "IS-A relationship?",
+    "image": null,
+    "expected_answer": "Represents inheritance.",
+    "keywords": [
+      "IS-A"
+    ],
+    "must_cover": [
+      "Concept"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_085",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Polymorphism",
+    "question": "Polymorphism definition?",
+    "image": null,
+    "expected_answer": "One thing many forms.",
+    "keywords": [
+      "many forms"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_086",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Polymorphism",
+    "question": "Types?",
+    "image": null,
+    "expected_answer": "Compile-time and run-time.",
+    "keywords": [
+      "compile-time",
+      "run-time"
+    ],
+    "must_cover": [
+      "Types"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_087",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Compile-time polymorphism?",
+    "image": null,
+    "expected_answer": "Method overloading; compiler decides.",
+    "keywords": [
+      "overloading"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_088",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Run-time polymorphism?",
+    "image": null,
+    "expected_answer": "Method overriding; JVM decides at runtime.",
+    "keywords": [
+      "overriding"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_089",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Method overloading?",
+    "image": null,
+    "expected_answer": "Same name different params.",
+    "keywords": [
+      "overloading"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_090",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Method overriding?",
+    "image": null,
+    "expected_answer": "New implementation in child class.",
+    "keywords": [
+      "overriding"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_091",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Dynamic method dispatch?",
+    "image": null,
+    "expected_answer": "Overridden method resolved at runtime.",
+    "keywords": [
+      "dispatch"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_092",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Constructors overridden?",
+    "image": null,
+    "expected_answer": "No, not inherited.",
+    "keywords": [
+      "not overridden"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_093",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Static methods overridden?",
+    "image": null,
+    "expected_answer": "No, hidden.",
+    "keywords": [
+      "hidden"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_094",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Overloading vs overriding?",
+    "image": null,
+    "expected_answer": "Compile vs runtime, same class vs parent/child, different vs same params.",
+    "keywords": [
+      "overloading",
+      "overriding"
+    ],
+    "must_cover": [
+      "Difference"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_095",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Abstraction",
+    "question": "Abstraction definition?",
+    "image": null,
+    "expected_answer": "Hiding implementation details exposing essential functionality.",
+    "keywords": [
+      "hiding"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_096",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Why used?",
+    "image": null,
+    "expected_answer": "Reduce complexity, improve security/maintainability, hide internals.",
+    "keywords": [
+      "complexity"
+    ],
+    "must_cover": [
+      "Benefits"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_097",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "How achieved?",
+    "image": null,
+    "expected_answer": "Abstract classes and interfaces.",
+    "keywords": [
+      "abstract class",
+      "interface"
+    ],
+    "must_cover": [
+      "Implementation"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_098",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Abstract class?",
+    "image": null,
+    "expected_answer": "Declared abstract; cannot instantiate.",
+    "keywords": [
+      "abstract"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_099",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Abstract method?",
+    "image": null,
+    "expected_answer": "Method without implementation.",
+    "keywords": [
+      "abstract method"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_100",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Abstract class normal methods?",
+    "image": null,
+    "expected_answer": "Yes both abstract and concrete.",
+    "keywords": [
+      "concrete"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_101",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Object of abstract class?",
+    "image": null,
+    "expected_answer": "No.",
+    "keywords": [
+      "instantiate"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_102",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Child not implement abstract method?",
+    "image": null,
+    "expected_answer": "Child must be abstract.",
+    "keywords": [
+      "abstract"
+    ],
+    "must_cover": [
+      "Rule"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_103",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Abstraction vs encapsulation?",
+    "image": null,
+    "expected_answer": "Hides implementation vs hides data.",
+    "keywords": [
+      "implementation",
+      "data"
+    ],
+    "must_cover": [
+      "Difference"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_104",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Concepts for abstraction?",
+    "image": null,
+    "expected_answer": "Abstract classes and interfaces.",
+    "keywords": [
+      "abstract class",
+      "interface"
+    ],
+    "must_cover": [
+      "Concepts"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_105",
+    "type": "normal_speech",
+    "difficulty": "beginner",
+    "topic": "Interfaces",
+    "question": "Interface definition?",
+    "image": null,
+    "expected_answer": "Blueprint with abstract methods and constants.",
+    "keywords": [
+      "blueprint"
+    ],
+    "must_cover": [
+      "Definition"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_106",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Why used?",
+    "image": null,
+    "expected_answer": "Abstraction, multiple inheritance, loose coupling.",
+    "keywords": [
+      "multiple inheritance"
+    ],
+    "must_cover": [
+      "Benefits"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_107",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Object of interface?",
+    "image": null,
+    "expected_answer": "No.",
+    "keywords": [
+      "instantiate"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_108",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "extends vs implements?",
+    "image": null,
+    "expected_answer": "extends class inheritance; implements interface.",
+    "keywords": [
+      "extends",
+      "implements"
+    ],
+    "must_cover": [
+      "Difference"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_109",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Interface methods abstract?",
+    "image": null,
+    "expected_answer": "Yes public abstract by default.",
+    "keywords": [
+      "abstract"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_110",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Interface variables final?",
+    "image": null,
+    "expected_answer": "Yes public static final by default.",
+    "keywords": [
+      "final"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_111",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Method implementations in interface?",
+    "image": null,
+    "expected_answer": "Yes default and static (Java 8).",
+    "keywords": [
+      "default",
+      "static"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_112",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Multiple interfaces?",
+    "image": null,
+    "expected_answer": "Yes class can implement multiple.",
+    "keywords": [
+      "multiple"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_113",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Interface extend interface?",
+    "image": null,
+    "expected_answer": "Yes.",
+    "keywords": [
+      "extends"
+    ],
+    "must_cover": [
+      "Fact"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  },
+  {
+    "id": "JAVA_NS_114",
+    "type": "normal_speech",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Multiple inheritance feature?",
+    "image": null,
+    "expected_answer": "Interfaces.",
+    "keywords": [
+      "interfaces"
+    ],
+    "must_cover": [
+      "Feature"
+    ],
+    "marks": 10,
+    "evaluation_rubric": {
+      "conceptual_accuracy": 4,
+      "keyword_coverage": 2,
+      "explanation": 2,
+      "example": 2
+    }
+  }
+]

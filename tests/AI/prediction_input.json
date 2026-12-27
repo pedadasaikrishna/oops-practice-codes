@@ -1,0 +1,772 @@
+[
+  {
+    "id": "JAVA_PI_001",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "Constructors",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(10 + 20); } }",
+    "expected_output": "30",
+    "accepted_outputs": [
+      "30"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_002",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "Classes & Objects",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(\"Hello\" + \" World\"); } }",
+    "expected_output": "Hello World",
+    "accepted_outputs": [
+      "Hello World"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_003",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { int a=5,b=2; System.out.println(a+b); } }",
+    "expected_output": "7",
+    "accepted_outputs": [
+      "7"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_004",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(10/3); } }",
+    "expected_output": "3",
+    "accepted_outputs": [
+      "3"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_005",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(10.0/3); } }",
+    "expected_output": "3.3333333333333335",
+    "accepted_outputs": [
+      "3.3333333333333335"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_006",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(6+7); } }",
+    "expected_output": "13",
+    "accepted_outputs": [
+      "13"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_007",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(7+8); } }",
+    "expected_output": "15",
+    "accepted_outputs": [
+      "15"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_008",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(8+9); } }",
+    "expected_output": "17",
+    "accepted_outputs": [
+      "17"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_009",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(9+10); } }",
+    "expected_output": "19",
+    "accepted_outputs": [
+      "19"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_010",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(10+11); } }",
+    "expected_output": "21",
+    "accepted_outputs": [
+      "21"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_011",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(11+12); } }",
+    "expected_output": "23",
+    "accepted_outputs": [
+      "23"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_012",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(12+13); } }",
+    "expected_output": "25",
+    "accepted_outputs": [
+      "25"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_013",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(13+14); } }",
+    "expected_output": "27",
+    "accepted_outputs": [
+      "27"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_014",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(14+15); } }",
+    "expected_output": "29",
+    "accepted_outputs": [
+      "29"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_015",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(15+16); } }",
+    "expected_output": "31",
+    "accepted_outputs": [
+      "31"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_016",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(16+17); } }",
+    "expected_output": "33",
+    "accepted_outputs": [
+      "33"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_017",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(17+18); } }",
+    "expected_output": "35",
+    "accepted_outputs": [
+      "35"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_018",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(18+19); } }",
+    "expected_output": "37",
+    "accepted_outputs": [
+      "37"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_019",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(19+20); } }",
+    "expected_output": "39",
+    "accepted_outputs": [
+      "39"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_020",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(20+21); } }",
+    "expected_output": "41",
+    "accepted_outputs": [
+      "41"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_021",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(21+22); } }",
+    "expected_output": "43",
+    "accepted_outputs": [
+      "43"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_022",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(22+23); } }",
+    "expected_output": "45",
+    "accepted_outputs": [
+      "45"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_023",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(23+24); } }",
+    "expected_output": "47",
+    "accepted_outputs": [
+      "47"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_024",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(24+25); } }",
+    "expected_output": "49",
+    "accepted_outputs": [
+      "49"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_025",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(25+26); } }",
+    "expected_output": "51",
+    "accepted_outputs": [
+      "51"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_026",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(26+27); } }",
+    "expected_output": "53",
+    "accepted_outputs": [
+      "53"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_027",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(27+28); } }",
+    "expected_output": "55",
+    "accepted_outputs": [
+      "55"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_028",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(28+29); } }",
+    "expected_output": "57",
+    "accepted_outputs": [
+      "57"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_029",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(29+30); } }",
+    "expected_output": "59",
+    "accepted_outputs": [
+      "59"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_030",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(30+31); } }",
+    "expected_output": "61",
+    "accepted_outputs": [
+      "61"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_031",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(31+32); } }",
+    "expected_output": "63",
+    "accepted_outputs": [
+      "63"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_032",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(32+33); } }",
+    "expected_output": "65",
+    "accepted_outputs": [
+      "65"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_033",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(33+34); } }",
+    "expected_output": "67",
+    "accepted_outputs": [
+      "67"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_034",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(34+35); } }",
+    "expected_output": "69",
+    "accepted_outputs": [
+      "69"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_035",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(35+36); } }",
+    "expected_output": "71",
+    "accepted_outputs": [
+      "71"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_036",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(36+37); } }",
+    "expected_output": "73",
+    "accepted_outputs": [
+      "73"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_037",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(37+38); } }",
+    "expected_output": "75",
+    "accepted_outputs": [
+      "75"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_038",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(38+39); } }",
+    "expected_output": "77",
+    "accepted_outputs": [
+      "77"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_039",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(39+40); } }",
+    "expected_output": "79",
+    "accepted_outputs": [
+      "79"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_040",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(40+41); } }",
+    "expected_output": "81",
+    "accepted_outputs": [
+      "81"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_041",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(41+42); } }",
+    "expected_output": "83",
+    "accepted_outputs": [
+      "83"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_042",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(42+43); } }",
+    "expected_output": "85",
+    "accepted_outputs": [
+      "85"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_043",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(43+44); } }",
+    "expected_output": "87",
+    "accepted_outputs": [
+      "87"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_044",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(44+45); } }",
+    "expected_output": "89",
+    "accepted_outputs": [
+      "89"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_045",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(45+46); } }",
+    "expected_output": "91",
+    "accepted_outputs": [
+      "91"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_046",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(46+47); } }",
+    "expected_output": "93",
+    "accepted_outputs": [
+      "93"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_047",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(47+48); } }",
+    "expected_output": "95",
+    "accepted_outputs": [
+      "95"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_048",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(48+49); } }",
+    "expected_output": "97",
+    "accepted_outputs": [
+      "97"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_049",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(49+50); } }",
+    "expected_output": "99",
+    "accepted_outputs": [
+      "99"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_050",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(50+51); } }",
+    "expected_output": "101",
+    "accepted_outputs": [
+      "101"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_051",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(51+52); } }",
+    "expected_output": "103",
+    "accepted_outputs": [
+      "103"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_052",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(52+53); } }",
+    "expected_output": "105",
+    "accepted_outputs": [
+      "105"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_053",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(53+54); } }",
+    "expected_output": "107",
+    "accepted_outputs": [
+      "107"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_054",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(54+55); } }",
+    "expected_output": "109",
+    "accepted_outputs": [
+      "109"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_055",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "OOP",
+    "question": "Predict output.",
+    "code": "class Test { public static void main(String[] args) { System.out.println(55+56); } }",
+    "expected_output": "111",
+    "accepted_outputs": [
+      "111"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  }
+]

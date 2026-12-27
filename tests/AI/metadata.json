@@ -1,0 +1,21 @@
+{
+  "track": "java",
+  "title": "Java AI Interview",
+  "version": "1.0",
+  "total_questions": 10,
+  "duration_minutes": 30,
+  "selection": {
+    "normal_speech": 4,
+    "prediction_input": 3,
+    "prediction_choice": 3
+  },
+  "proctoring": {
+    "enabled": true,
+    "max_warnings": 3,
+    "terminate_on_exceed": true
+  },
+  "evaluation": {
+    "strict_mode": true,
+    "pass_percentage": 60
+  }
+}
