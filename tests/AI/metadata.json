@@ -2,12 +2,12 @@
   "track": "java",
   "title": "Java AI Interview",
   "version": "1.0",
-  "total_questions": 10,
-  "duration_minutes": 30,
+  "total_questions": 15,
+  "duration_minutes": 40,
   "selection": {
-    "normal_speech": 4,
+    "normal_speech": 10,
     "prediction_input": 3,
-    "prediction_choice": 3
+    "prediction_choice": 2
   },
   "proctoring": {
     "enabled": true,
