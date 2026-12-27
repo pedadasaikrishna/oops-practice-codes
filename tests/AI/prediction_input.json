@@ -2,13 +2,13 @@
   {
     "id": "JAVA_PI_001",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "Constructors",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(10 + 20); } }",
-    "expected_output": "30",
+    "difficulty": "advanced",
+    "topic": "IQ Logic",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    static String f(String s){return s.length()<2?s:f(s.substring(2))+s.substring(0,2);}\n    public static void main(String[] args) {\n        System.out.print(f(\"abcdefg\"));\n    }\n}",
+    "expected_output": "gefcdab",
     "accepted_outputs": [
-      "30"
+      "gefcdab"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -16,13 +16,13 @@
   {
     "id": "JAVA_PI_002",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "Classes & Objects",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(\"Hello\" + \" World\"); } }",
-    "expected_output": "Hello World",
+    "difficulty": "intermediate",
+    "topic": "IQ Logic",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int n=9875,s=0;\n        while(n>9){s=0; while(n>0){s+=n%10;n/=10;} n=s;}\n        System.out.print(n);\n    }\n}",
+    "expected_output": "2",
     "accepted_outputs": [
-      "Hello World"
+      "2"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -30,13 +30,13 @@
   {
     "id": "JAVA_PI_003",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { int a=5,b=2; System.out.println(a+b); } }",
-    "expected_output": "7",
+    "difficulty": "intermediate",
+    "topic": "IQ Logic",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int a=0,b=1;\n        for(int i=0;i<6;i++){b=a+b; a=b-a;}\n        System.out.print(a+\" \"+b);\n    }\n}",
+    "expected_output": "8 13",
     "accepted_outputs": [
-      "7"
+      "8 13"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -44,13 +44,13 @@
   {
     "id": "JAVA_PI_004",
     "type": "prediction_input",
-    "difficulty": "intermediate",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(10/3); } }",
-    "expected_output": "3",
+    "difficulty": "beginner",
+    "topic": "Data Types",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        char c='x'; c++;\n        System.out.print(c);\n    }\n}",
+    "expected_output": "y",
     "accepted_outputs": [
-      "3"
+      "y"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -59,12 +59,12 @@
     "id": "JAVA_PI_005",
     "type": "prediction_input",
     "difficulty": "intermediate",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(10.0/3); } }",
-    "expected_output": "3.3333333333333335",
+    "topic": "Encapsulation",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        Box b=new Box();\n        int[] x=b.get(); x[0]=50;\n        System.out.print(x[0]+\" \"+b.first());\n    }\n}\nclass Box{private int[] d={1,2,3}; int[] get(){return d.clone();} int first(){return d[0];}}",
+    "expected_output": "50 1",
     "accepted_outputs": [
-      "3.3333333333333335"
+      "50 1"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -72,13 +72,13 @@
   {
     "id": "JAVA_PI_006",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(6+7); } }",
-    "expected_output": "13",
+    "difficulty": "advanced",
+    "topic": "Polymorphism",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    static void f(int a,long b){System.out.print(\"IL\");}\n    static void f(long a,long b){System.out.print(\"LL\");}\n    static void g(Character c){System.out.print(\"C\");}\n    static void g(int i){System.out.print(\"I\");}\n    public static void main(String[] args) {\n        f(1,2); g('z');\n    }\n}",
+    "expected_output": "ILI",
     "accepted_outputs": [
-      "13"
+      "ILI"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -86,13 +86,13 @@
   {
     "id": "JAVA_PI_007",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(7+8); } }",
-    "expected_output": "15",
+    "difficulty": "advanced",
+    "topic": "Exception Handling",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    static int f(){int x=0; try{x=5; return x++;}finally{x+=10; System.out.print(x+\" \");}}\n    public static void main(String[] args) {\n        System.out.print(f());\n    }\n}",
+    "expected_output": "16 5",
     "accepted_outputs": [
-      "15"
+      "16 5"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -101,12 +101,12 @@
     "id": "JAVA_PI_008",
     "type": "prediction_input",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(8+9); } }",
-    "expected_output": "17",
+    "topic": "Strings",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        String s=\"Programming\";\n        System.out.print(s.indexOf('g')+\" \"+s.lastIndexOf('g')+\" \"+s.substring(3,7));\n    }\n}",
+    "expected_output": "3 10 gram",
     "accepted_outputs": [
-      "17"
+      "3 10 gram"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -114,262 +114,10 @@
   {
     "id": "JAVA_PI_009",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(9+10); } }",
-    "expected_output": "19",
-    "accepted_outputs": [
-      "19"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_010",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(10+11); } }",
-    "expected_output": "21",
-    "accepted_outputs": [
-      "21"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_011",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(11+12); } }",
-    "expected_output": "23",
-    "accepted_outputs": [
-      "23"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_012",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(12+13); } }",
-    "expected_output": "25",
-    "accepted_outputs": [
-      "25"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_013",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(13+14); } }",
-    "expected_output": "27",
-    "accepted_outputs": [
-      "27"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_014",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(14+15); } }",
-    "expected_output": "29",
-    "accepted_outputs": [
-      "29"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_015",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(15+16); } }",
-    "expected_output": "31",
-    "accepted_outputs": [
-      "31"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_016",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(16+17); } }",
-    "expected_output": "33",
-    "accepted_outputs": [
-      "33"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_017",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(17+18); } }",
-    "expected_output": "35",
-    "accepted_outputs": [
-      "35"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_018",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(18+19); } }",
-    "expected_output": "37",
-    "accepted_outputs": [
-      "37"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_019",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(19+20); } }",
-    "expected_output": "39",
-    "accepted_outputs": [
-      "39"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_020",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(20+21); } }",
-    "expected_output": "41",
-    "accepted_outputs": [
-      "41"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_021",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(21+22); } }",
-    "expected_output": "43",
-    "accepted_outputs": [
-      "43"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_022",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(22+23); } }",
-    "expected_output": "45",
-    "accepted_outputs": [
-      "45"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_023",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(23+24); } }",
-    "expected_output": "47",
-    "accepted_outputs": [
-      "47"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_024",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(24+25); } }",
-    "expected_output": "49",
-    "accepted_outputs": [
-      "49"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_025",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(25+26); } }",
-    "expected_output": "51",
-    "accepted_outputs": [
-      "51"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_026",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(26+27); } }",
-    "expected_output": "53",
-    "accepted_outputs": [
-      "53"
-    ],
-    "marks": 10,
-    "case_sensitive": true
-  },
-  {
-    "id": "JAVA_PI_027",
-    "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(27+28); } }",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        Pay p=new Dev();\n        System.out.print(p.total());\n    }\n}\nabstract class Pay{int total(){return base()+bonus();} abstract int base(); int bonus(){return 5;}}\nclass Dev extends Pay{int base(){return 40;} int bonus(){return super.bonus()*3;}}",
     "expected_output": "55",
     "accepted_outputs": [
       "55"
@@ -378,15 +126,269 @@
     "case_sensitive": true
   },
   {
-    "id": "JAVA_PI_028",
+    "id": "JAVA_PI_010",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "Data Types",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(1.0/0+\" \"+(0.0/0.0==0.0/0.0));\n    }\n}",
+    "expected_output": "Infinity false",
+    "accepted_outputs": [
+      "Infinity false"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_011",
+    "type": "prediction_input",
+    "difficulty": "advanced",
+    "topic": "Static Keyword",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(K.A+\" \");\n        System.out.print(K.B);\n    }\n}\nclass K{static final int A=1; static int B=2; static{System.out.print(\"init \");}}",
+    "expected_output": "1 init 2",
+    "accepted_outputs": [
+      "1 init 2"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_012",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "Control Flow",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int k=0;\n        switch(\"b\"){case \"a\":k+=1;case \"b\":k+=10;case \"c\":k+=100;default:k+=1000;}\n        System.out.print(k);\n    }\n}",
+    "expected_output": "1110",
+    "accepted_outputs": [
+      "1110"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_013",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "Strings",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        StringBuilder sb=new StringBuilder(\"abcdef\");\n        sb.delete(1,3).insert(2,\"XY\").reverse();\n        System.out.print(sb);\n    }\n}",
+    "expected_output": "feYXda",
+    "accepted_outputs": [
+      "feYXda"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_014",
+    "type": "prediction_input",
+    "difficulty": "advanced",
+    "topic": "Collections",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        var set=new java.util.HashSet<Short>();\n        for(short i=0;i<50;i++){set.add(i); set.remove(i-1);}\n        System.out.print(set.size());\n    }\n}",
+    "expected_output": "50",
+    "accepted_outputs": [
+      "50"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_015",
     "type": "prediction_input",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(28+29); } }",
-    "expected_output": "57",
+    "topic": "Strings",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(1+2+\"3\"+4+5);\n    }\n}",
+    "expected_output": "3345",
     "accepted_outputs": [
-      "57"
+      "3345"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_016",
+    "type": "prediction_input",
+    "difficulty": "advanced",
+    "topic": "Exception Handling",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int i=0;\n        try{try{i=1; throw new Exception();}finally{i+=10;}}\n        catch(Exception e){i*=2;}\n        finally{i++;}\n        System.out.print(i);\n    }\n}",
+    "expected_output": "23",
+    "accepted_outputs": [
+      "23"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_017",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        B b=new B();\n        System.out.print(b.n+b.who()+((A)b).n);\n    }\n}\nclass A{String n=\"A\"; String who(){return n;}}\nclass B extends A{String n=\"B\";}",
+    "expected_output": "BAA",
+    "accepted_outputs": [
+      "BAA"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_018",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "Data Types",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print('a'+'b'+\"c\");\n    }\n}",
+    "expected_output": "195c",
+    "accepted_outputs": [
+      "195c"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_019",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "Data Types",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        byte b=(byte)200;\n        short s=(short)70000;\n        System.out.print(b+\" \"+s);\n    }\n}",
+    "expected_output": "-56 4464",
+    "accepted_outputs": [
+      "-56 4464"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_020",
+    "type": "prediction_input",
+    "difficulty": "advanced",
+    "topic": "Inheritance",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        B b=new B();\n        System.out.print(b.v+\" \"+b.w);\n    }\n}\nclass A{int v=10; A(){init();} void init(){v=20;}}\nclass B extends A{int w=30; void init(){v=w+1; w=99;}}",
+    "expected_output": "1 30",
+    "accepted_outputs": [
+      "1 30"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_021",
+    "type": "prediction_input",
+    "difficulty": "advanced",
+    "topic": "Collections",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        var l=new java.util.ArrayList<Integer>();\n        for(int i=1;i<=6;i++) l.add(i);\n        for(int i=0;i<l.size();i++) if(l.get(i)%2!=0 || l.get(i)%4==0) l.remove(i);\n        System.out.print(l);\n    }\n}",
+    "expected_output": "[2, 4, 6]",
+    "accepted_outputs": [
+      "[2, 4, 6]",
+      "[2,4,6]"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_022",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        Shape[] a={new Quad(),new Shape(),new Tri()};\n        for(Shape s:a) s.show();\n    }\n}\nclass Shape{int sides(){return 0;} void show(){System.out.print(sides());}}\nclass Tri extends Shape{int sides(){return 3;}}\nclass Quad extends Tri{int sides(){return super.sides()+1;}}",
+    "expected_output": "403",
+    "accepted_outputs": [
+      "403"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_023",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(new C().add(3).twice().add(1).twice().v);\n    }\n}\nclass C{int v; C add(int n){v+=n; return this;} C twice(){v*=2; return this;}}",
+    "expected_output": "14",
+    "accepted_outputs": [
+      "14"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_024",
+    "type": "prediction_input",
+    "difficulty": "advanced",
+    "topic": "Collections",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        var m=new java.util.TreeMap<String,Integer>();\n        for(String w:\"to be or not to be\".split(\" \")) m.merge(w,1,Integer::sum);\n        System.out.print(m);\n    }\n}",
+    "expected_output": "{be=2, not=1, or=1, to=2}",
+    "accepted_outputs": [
+      "{be=2, not=1, or=1, to=2}",
+      "{be=2,not=1,or=1,to=2}"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_025",
+    "type": "prediction_input",
+    "difficulty": "beginner",
+    "topic": "Data Types",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print((int)-3.9+\" \"+Math.round(-2.5)+\" \"+Math.round(2.5));\n    }\n}",
+    "expected_output": "-3 -2 3",
+    "accepted_outputs": [
+      "-3 -2 3"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_026",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "IQ Logic",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int[] a={1,2,3,4,5};\n        for(int i=1;i<a.length;i++) a[i]+=a[i-1];\n        System.out.print(a[a.length-1]-a[2]);\n    }\n}",
+    "expected_output": "9",
+    "accepted_outputs": [
+      "9"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_027",
+    "type": "prediction_input",
+    "difficulty": "advanced",
+    "topic": "Static Keyword",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new Q(); System.out.print(\"-\"); new Q();\n    }\n}\nclass P{static{System.out.print(\"a\");} {System.out.print(\"b\");} P(){System.out.print(\"c\");}}\nclass Q extends P{static{System.out.print(\"d\");} {System.out.print(\"e\");} Q(){super(); System.out.print(\"f\");}}",
+    "expected_output": "adbcef-bcef",
+    "accepted_outputs": [
+      "adbcef-bcef"
+    ],
+    "marks": 10,
+    "case_sensitive": true
+  },
+  {
+    "id": "JAVA_PI_028",
+    "type": "prediction_input",
+    "difficulty": "intermediate",
+    "topic": "Methods",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    static void change(String s,StringBuilder b){s+=\"!\"; b.append(\"!\"); b=new StringBuilder(\"new\");}\n    public static void main(String[] args) {\n        String s=\"Hi\"; StringBuilder b=new StringBuilder(\"Yo\");\n        change(s,b);\n        System.out.print(s+\" \"+b);\n    }\n}",
+    "expected_output": "Hi Yo!",
+    "accepted_outputs": [
+      "Hi Yo!"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -394,13 +396,13 @@
   {
     "id": "JAVA_PI_029",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(29+30); } }",
-    "expected_output": "59",
+    "difficulty": "intermediate",
+    "topic": "Wrapper Classes",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        Long x=10L;\n        System.out.print(x.equals(10)+\" \"+x.equals(10L)+\" \"+(x==10));\n    }\n}",
+    "expected_output": "false true true",
     "accepted_outputs": [
-      "59"
+      "false true true"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -409,12 +411,12 @@
     "id": "JAVA_PI_030",
     "type": "prediction_input",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(30+31); } }",
-    "expected_output": "61",
+    "topic": "Operators",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int x=10;\n        x+=x++ + ++x;\n        System.out.print(x);\n    }\n}",
+    "expected_output": "32",
     "accepted_outputs": [
-      "61"
+      "32"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -422,13 +424,13 @@
   {
     "id": "JAVA_PI_031",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(31+32); } }",
-    "expected_output": "63",
+    "difficulty": "advanced",
+    "topic": "IQ Logic",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        boolean[] door=new boolean[31];\n        for(int i=1;i<=30;i++) for(int j=i;j<=30;j+=i) door[j]=!door[j];\n        int c=0; for(boolean d:door) if(d)c++;\n        System.out.print(c);\n    }\n}",
+    "expected_output": "5",
     "accepted_outputs": [
-      "63"
+      "5"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -436,13 +438,13 @@
   {
     "id": "JAVA_PI_032",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(32+33); } }",
-    "expected_output": "65",
+    "difficulty": "advanced",
+    "topic": "Constructors",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new B();\n    }\n}\nclass A{A(){System.out.print(\"A\");} A(int x){this(); System.out.print(x);}}\nclass B extends A{int y=f(); B(){super(7); System.out.print(\"B\");} int f(){System.out.print(\"f\"); return 1;}}",
+    "expected_output": "A7fB",
     "accepted_outputs": [
-      "65"
+      "A7fB"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -450,13 +452,13 @@
   {
     "id": "JAVA_PI_033",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(33+34); } }",
-    "expected_output": "67",
+    "difficulty": "intermediate",
+    "topic": "Strings",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        String s=null;\n        s+=\"ok\";\n        System.out.print(s+\" \"+s.length());\n    }\n}",
+    "expected_output": "nullok 6",
     "accepted_outputs": [
-      "67"
+      "nullok 6"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -464,13 +466,13 @@
   {
     "id": "JAVA_PI_034",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(34+35); } }",
-    "expected_output": "69",
+    "difficulty": "intermediate",
+    "topic": "Constructors",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(new P().x);\n    }\n}\nclass P{int x; P(){this(5); x++;} P(int v){x=v*2;}}",
+    "expected_output": "11",
     "accepted_outputs": [
-      "69"
+      "11"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -478,13 +480,13 @@
   {
     "id": "JAVA_PI_035",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(35+36); } }",
-    "expected_output": "71",
+    "difficulty": "advanced",
+    "topic": "IQ Logic",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    static int f(int n){return n<=0?0:n%2==0?f(n/2)+1:f(n-1)+2;}\n    public static void main(String[] args) {\n        System.out.print(f(13));\n    }\n}",
+    "expected_output": "9",
     "accepted_outputs": [
-      "71"
+      "9"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -493,12 +495,12 @@
     "id": "JAVA_PI_036",
     "type": "prediction_input",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(36+37); } }",
-    "expected_output": "73",
+    "topic": "Operators",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(-17/5+\" \"+-17%5);\n    }\n}",
+    "expected_output": "-3 -2",
     "accepted_outputs": [
-      "73"
+      "-3 -2"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -506,13 +508,13 @@
   {
     "id": "JAVA_PI_037",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(37+38); } }",
-    "expected_output": "75",
+    "difficulty": "advanced",
+    "topic": "Polymorphism",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        A x=new B(); x.p(\"hi\");\n        B y=new B(); y.p(\"hi\");\n    }\n}\nclass A{void p(Object o){System.out.print(\"AO\");} }\nclass B extends A{void p(String s){System.out.print(\"BS\");} void p(Object o){System.out.print(\"BO\");}}",
+    "expected_output": "BOBS",
     "accepted_outputs": [
-      "75"
+      "BOBS"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -520,13 +522,13 @@
   {
     "id": "JAVA_PI_038",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(38+39); } }",
-    "expected_output": "77",
+    "difficulty": "intermediate",
+    "topic": "Data Types",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int x=1000000;\n        long y=x*x;\n        System.out.print(y);\n    }\n}",
+    "expected_output": "-727379968",
     "accepted_outputs": [
-      "77"
+      "-727379968"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -534,13 +536,13 @@
   {
     "id": "JAVA_PI_039",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(39+40); } }",
-    "expected_output": "79",
+    "difficulty": "intermediate",
+    "topic": "Operators",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int x=10;\n        x+=3.7;\n        System.out.print(x);\n    }\n}",
+    "expected_output": "13",
     "accepted_outputs": [
-      "79"
+      "13"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -549,12 +551,12 @@
     "id": "JAVA_PI_040",
     "type": "prediction_input",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(40+41); } }",
-    "expected_output": "81",
+    "topic": "Control Flow",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int s=0;\n        for(int i=0;i<10;i++){if(i%2==0)continue; if(i>7)break; s+=i;}\n        System.out.print(s);\n    }\n}",
+    "expected_output": "16",
     "accepted_outputs": [
-      "81"
+      "16"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -562,13 +564,13 @@
   {
     "id": "JAVA_PI_041",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(41+42); } }",
-    "expected_output": "83",
+    "difficulty": "advanced",
+    "topic": "IQ Logic",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    static int c=0;\n    static int f(int n){c++; return n<2?1:f(n-1)+f(n-2);}\n    public static void main(String[] args) {\n        int r=f(5);\n        System.out.print(r+\" \"+c);\n    }\n}",
+    "expected_output": "8 15",
     "accepted_outputs": [
-      "83"
+      "8 15"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -576,13 +578,13 @@
   {
     "id": "JAVA_PI_042",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(42+43); } }",
-    "expected_output": "85",
+    "difficulty": "intermediate",
+    "topic": "Operators",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int a=5,b=3;\n        System.out.print((a&b)+\" \"+(a|b)+\" \"+(a^b)+\" \"+(~a));\n    }\n}",
+    "expected_output": "1 7 6 -6",
     "accepted_outputs": [
-      "85"
+      "1 7 6 -6"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -590,13 +592,13 @@
   {
     "id": "JAVA_PI_043",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(43+44); } }",
-    "expected_output": "87",
+    "difficulty": "advanced",
+    "topic": "Interfaces",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        I x=new C(); x.m();\n    }\n}\ninterface I{default void m(){System.out.print(\"I\");}}\nclass P{public void m(){System.out.print(\"P\");}}\nclass C extends P implements I{}",
+    "expected_output": "P",
     "accepted_outputs": [
-      "87"
+      "P"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -604,13 +606,13 @@
   {
     "id": "JAVA_PI_044",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(44+45); } }",
-    "expected_output": "89",
+    "difficulty": "intermediate",
+    "topic": "Strings",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        String[] p=\"a,b,,c,,\".split(\",\");\n        System.out.print(p.length);\n    }\n}",
+    "expected_output": "4",
     "accepted_outputs": [
-      "89"
+      "4"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -618,13 +620,13 @@
   {
     "id": "JAVA_PI_045",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(45+46); } }",
-    "expected_output": "91",
+    "difficulty": "intermediate",
+    "topic": "Static Keyword",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        C a=new C(), b=new C(); a=null; C c=new C();\n        System.out.print(b.id+\" \"+c.id+\" \"+C.count);\n    }\n}\nclass C{static int count; int id; C(){id=++count;}}",
+    "expected_output": "2 3 3",
     "accepted_outputs": [
-      "91"
+      "2 3 3"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -632,13 +634,13 @@
   {
     "id": "JAVA_PI_046",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(46+47); } }",
-    "expected_output": "93",
+    "difficulty": "advanced",
+    "topic": "Polymorphism",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        A a=new B();\n        System.out.print(a.show()+a.t()+new B().n());\n    }\n}\nclass A{private String n(){return \"A\";} String show(){return n();} static String s(){return \"sA\";} String t(){return s();}}\nclass B extends A{String n(){return \"B\";} static String s(){return \"sB\";}}",
+    "expected_output": "AsAB",
     "accepted_outputs": [
-      "93"
+      "AsAB"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -647,12 +649,12 @@
     "id": "JAVA_PI_047",
     "type": "prediction_input",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(47+48); } }",
-    "expected_output": "95",
+    "topic": "Arrays",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int[][] a=new int[3][4];\n        a[1]=new int[2];\n        System.out.print(a[0].length+a[1].length+a.length);\n    }\n}",
+    "expected_output": "9",
     "accepted_outputs": [
-      "95"
+      "9"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -660,13 +662,13 @@
   {
     "id": "JAVA_PI_048",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(48+49); } }",
-    "expected_output": "97",
+    "difficulty": "intermediate",
+    "topic": "Operators",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print((-8>>1)+\" \"+(-8>>>28)+\" \"+(1<<33));\n    }\n}",
+    "expected_output": "-4 15 2",
     "accepted_outputs": [
-      "97"
+      "-4 15 2"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -674,13 +676,13 @@
   {
     "id": "JAVA_PI_049",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(49+50); } }",
-    "expected_output": "99",
+    "difficulty": "advanced",
+    "topic": "Arrays",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int i=0; int[] a={0,0,0};\n        a[i++]=i++ + 5;\n        System.out.print(a[0]+\" \"+a[1]+\" \"+i);\n    }\n}",
+    "expected_output": "6 0 2",
     "accepted_outputs": [
-      "99"
+      "6 0 2"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -688,13 +690,13 @@
   {
     "id": "JAVA_PI_050",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(50+51); } }",
-    "expected_output": "101",
+    "difficulty": "intermediate",
+    "topic": "Operators",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        boolean f=false;\n        if(f=true) System.out.print(\"A\"+f);\n        else System.out.print(\"B\"+f);\n    }\n}",
+    "expected_output": "Atrue",
     "accepted_outputs": [
-      "101"
+      "Atrue"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -702,13 +704,13 @@
   {
     "id": "JAVA_PI_051",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(51+52); } }",
-    "expected_output": "103",
+    "difficulty": "advanced",
+    "topic": "Exception Handling",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    @SuppressWarnings(\"finally\")\n    static String f(){try{throw new RuntimeException();}finally{return \"safe\";}}\n    public static void main(String[] args) {\n        System.out.print(f());\n    }\n}",
+    "expected_output": "safe",
     "accepted_outputs": [
-      "103"
+      "safe"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -717,12 +719,12 @@
     "id": "JAVA_PI_052",
     "type": "prediction_input",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(52+53); } }",
-    "expected_output": "105",
+    "topic": "Control Flow",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int i=0;\n        while(i++<5);\n        System.out.print(i);\n    }\n}",
+    "expected_output": "6",
     "accepted_outputs": [
-      "105"
+      "6"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -730,13 +732,13 @@
   {
     "id": "JAVA_PI_053",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(53+54); } }",
-    "expected_output": "107",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        Greet g=()->\"Ravi\";\n        System.out.print(g.hi());\n    }\n}\ninterface Greet{default String hi(){return \"Hi \"+name();} String name();}",
+    "expected_output": "Hi Ravi",
     "accepted_outputs": [
-      "107"
+      "Hi Ravi"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -744,13 +746,13 @@
   {
     "id": "JAVA_PI_054",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(54+55); } }",
-    "expected_output": "109",
+    "difficulty": "advanced",
+    "topic": "Collections",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        var s=new java.util.HashSet<Key>();\n        Key a=new Key(1); s.add(a); s.add(new Key(1));\n        a.id=2;\n        System.out.print(s.size()+\" \"+s.contains(a)+\" \"+s.contains(new Key(1)));\n    }\n}\nclass Key{int id; Key(int i){id=i;} public boolean equals(Object o){return o instanceof Key k && k.id==id;} public int hashCode(){return id;}}",
+    "expected_output": "1 false false",
     "accepted_outputs": [
-      "109"
+      "1 false false"
     ],
     "marks": 10,
     "case_sensitive": true
@@ -758,13 +760,13 @@
   {
     "id": "JAVA_PI_055",
     "type": "prediction_input",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "Predict output.",
-    "code": "class Test { public static void main(String[] args) { System.out.println(55+56); } }",
-    "expected_output": "111",
+    "difficulty": "intermediate",
+    "topic": "Exception Handling",
+    "question": "Predict the exact output.",
+    "code": "class Test {\n    static int f(){try{throw new RuntimeException();}catch(Exception e){return 1;}finally{System.out.print(\"F\");}}\n    public static void main(String[] args) {\n        System.out.print(f());\n    }\n}",
+    "expected_output": "F1",
     "accepted_outputs": [
-      "111"
+      "F1"
     ],
     "marks": 10,
     "case_sensitive": true

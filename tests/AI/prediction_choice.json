@@ -3,30 +3,30 @@
     "id": "JAVA_PC_001",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "Classes & Objects",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(\"Hello\"); } }",
+    "topic": "Strings",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        String a=\"java\", b=\"java\", c=new String(\"java\");\n        System.out.print((a==b)+\" \"+(a==c)+\" \"+a.equals(c));\n    }\n}",
     "options": [
-      "Hello",
-      "Error",
-      "null",
-      "No output"
+      "true true true",
+      "false false true",
+      "true false false",
+      "true false true"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_002",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(4); } }",
+    "topic": "Operators",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(10+20+\"Java\"+10+20);\n    }\n}",
     "options": [
-      "4",
-      "Error",
-      "null",
-      "0"
+      "30Java1020",
+      "1020Java1020",
+      "30Java30",
+      "1020Java30"
     ],
     "correct_option": 0,
     "marks": 10
@@ -35,78 +35,78 @@
     "id": "JAVA_PC_003",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(6); } }",
+    "topic": "Operators",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int x=5;\n        x=x++;\n        System.out.print(x);\n    }\n}",
     "options": [
       "6",
-      "Error",
-      "null",
-      "0"
+      "0",
+      "Compilation error",
+      "5"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_004",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(8); } }",
+    "difficulty": "intermediate",
+    "topic": "IQ Logic",
+    "question": "Trace the increments carefully. What is printed?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int i=1;\n        int j=i++ + ++i + i--;\n        System.out.print(i+\" \"+j);\n    }\n}",
     "options": [
-      "8",
-      "Error",
-      "null",
-      "0"
+      "3 7",
+      "2 6",
+      "2 7",
+      "3 6"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_005",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(10); } }",
+    "topic": "Data Types",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        byte b=127;\n        b++;\n        System.out.print(b);\n    }\n}",
     "options": [
-      "10",
-      "Error",
-      "null",
-      "0"
+      "128",
+      "Compilation error",
+      "127",
+      "-128"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_006",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(12); } }",
+    "difficulty": "intermediate",
+    "topic": "Data Types",
+    "question": "What happens here?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        byte b=10;\n        b=b+1;\n        System.out.print(b);\n    }\n}",
     "options": [
-      "12",
-      "Error",
-      "null",
-      "0"
+      "11",
+      "Compilation error",
+      "10",
+      "ArithmeticException"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_007",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(14); } }",
+    "topic": "Data Types",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        char c='A';\n        System.out.print((c+1)+\" \"+(char)(c+1));\n    }\n}",
     "options": [
-      "14",
-      "Error",
-      "null",
-      "0"
+      "66 B",
+      "B B",
+      "A1 B",
+      "Compilation error"
     ],
     "correct_option": 0,
     "marks": 10
@@ -114,31 +114,31 @@
   {
     "id": "JAVA_PC_008",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(16); } }",
+    "difficulty": "intermediate",
+    "topic": "Data Types",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int x=Integer.MAX_VALUE;\n        System.out.print(x+1==Integer.MIN_VALUE);\n    }\n}",
     "options": [
-      "16",
-      "Error",
-      "null",
-      "0"
+      "false",
+      "Compilation error",
+      "ArithmeticException",
+      "true"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_009",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(18); } }",
+    "difficulty": "advanced",
+    "topic": "Wrapper Classes",
+    "question": "What will be the output with default JVM settings?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        Integer a=127,b=127,c=128,d=128;\n        System.out.print((a==b)+\" \"+(c==d));\n    }\n}",
     "options": [
-      "18",
-      "Error",
-      "null",
-      "0"
+      "true false",
+      "true true",
+      "false false",
+      "false true"
     ],
     "correct_option": 0,
     "marks": 10
@@ -147,62 +147,62 @@
     "id": "JAVA_PC_010",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(20); } }",
+    "topic": "Operators",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(5/2+\" \"+5%-2+\" \"+-5%2);\n    }\n}",
     "options": [
-      "20",
-      "Error",
-      "null",
-      "0"
+      "2.5 1 -1",
+      "2 1 -1",
+      "2 -1 1",
+      "2 -1 -1"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_011",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(22); } }",
+    "difficulty": "intermediate",
+    "topic": "Data Types",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print((0.1+0.2==0.3)+\" \"+(0.5+0.25==0.75));\n    }\n}",
     "options": [
-      "22",
-      "Error",
-      "null",
-      "0"
+      "true true",
+      "false false",
+      "true false",
+      "false true"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_012",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(24); } }",
+    "difficulty": "intermediate",
+    "topic": "Operators",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int x=0;\n        boolean r=(x>0)&&(++x>0);\n        boolean s=(x==0)|(++x>0);\n        System.out.print(x+\" \"+r+\" \"+s);\n    }\n}",
     "options": [
-      "24",
-      "Error",
-      "null",
-      "0"
+      "2 false true",
+      "0 false true",
+      "1 false true",
+      "1 false false"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_013",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(26); } }",
+    "topic": "Control Flow",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int d=2;\n        switch(d){case 1:System.out.print(\"A\");\n        case 2:System.out.print(\"B\");\n        case 3:System.out.print(\"C\");break;\n        default:System.out.print(\"D\");}\n    }\n}",
     "options": [
-      "26",
-      "Error",
-      "null",
-      "0"
+      "BC",
+      "B",
+      "BCD",
+      "C"
     ],
     "correct_option": 0,
     "marks": 10
@@ -211,14 +211,14 @@
     "id": "JAVA_PC_014",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(28); } }",
+    "topic": "Control Flow",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int i;\n        for(i=0;i<5;i++);\n        System.out.print(i);\n    }\n}",
     "options": [
-      "28",
-      "Error",
-      "null",
-      "0"
+      "5",
+      "4",
+      "01234",
+      "Compilation error"
     ],
     "correct_option": 0,
     "marks": 10
@@ -226,15 +226,15 @@
   {
     "id": "JAVA_PC_015",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(30); } }",
+    "difficulty": "intermediate",
+    "topic": "IQ Logic",
+    "question": "What number is printed?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int c=0;\n        for(int i=1;i<=4;i++)\n         for(int j=i;j<=4;j++)\n          if((i+j)%2==0) c++;\n        System.out.print(c);\n    }\n}",
     "options": [
-      "30",
-      "Error",
-      "null",
-      "0"
+      "6",
+      "4",
+      "8",
+      "10"
     ],
     "correct_option": 0,
     "marks": 10
@@ -242,143 +242,143 @@
   {
     "id": "JAVA_PC_016",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(32); } }",
+    "difficulty": "intermediate",
+    "topic": "IQ Logic",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int n=1234,r=0;\n        while(n>0){r=r*10+n%10;n/=10;}\n        System.out.print(r);\n    }\n}",
     "options": [
-      "32",
-      "Error",
-      "null",
-      "0"
+      "1234",
+      "4321",
+      "10",
+      "432"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_017",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(34); } }",
+    "difficulty": "advanced",
+    "topic": "IQ Logic",
+    "question": "What does this method print?",
+    "code": "class Test {\n    static int f(int n){return n<=1?n:f(n-1)+f(n-2);}\n    public static void main(String[] args) {\n        System.out.print(f(7));\n    }\n}",
     "options": [
-      "34",
-      "Error",
-      "null",
-      "0"
+      "8",
+      "21",
+      "7",
+      "13"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_018",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(36); } }",
+    "difficulty": "advanced",
+    "topic": "IQ Logic",
+    "question": "Trace the recursion. What is printed?",
+    "code": "class Test {\n    static void f(int n){if(n==0)return; System.out.print(n); f(n-1); System.out.print(n);}\n    public static void main(String[] args) {\n        f(3);\n    }\n}",
     "options": [
-      "36",
-      "Error",
-      "null",
-      "0"
+      "321",
+      "123321",
+      "321123",
+      "3210123"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_019",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(38); } }",
+    "difficulty": "intermediate",
+    "topic": "IQ Logic",
+    "question": "Find the output.",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int x=10,y=20;\n        x^=y; y^=x; x^=y;\n        System.out.print(x+\" \"+y);\n    }\n}",
     "options": [
-      "38",
-      "Error",
-      "null",
-      "0"
+      "10 20",
+      "20 10",
+      "30 10",
+      "0 20"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_020",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(40); } }",
+    "topic": "Arrays",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int[] a={1,2,3};\n        int[] b=a;\n        b[0]=9;\n        System.out.print(a[0]+\" \"+a.length);\n    }\n}",
     "options": [
-      "40",
-      "Error",
-      "null",
-      "0"
+      "1 3",
+      "9 3",
+      "9 2",
+      "1 9"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_021",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(42); } }",
+    "difficulty": "intermediate",
+    "topic": "Arrays",
+    "question": "What is the result?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int[] a=new int[3];\n        System.out.print(a[3]);\n    }\n}",
     "options": [
-      "42",
-      "Error",
+      "0",
+      "ArrayIndexOutOfBoundsException",
       "null",
-      "0"
+      "Compilation error"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_022",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(44); } }",
+    "difficulty": "advanced",
+    "topic": "IQ Logic",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        int[] a={2,0,1};\n        int i=a[a[a[0]]];\n        System.out.print(i);\n    }\n}",
     "options": [
-      "44",
-      "Error",
-      "null",
-      "0"
+      "2",
+      "1",
+      "0",
+      "ArrayIndexOutOfBoundsException"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_023",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(46); } }",
+    "topic": "Strings",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        String s=\"Hello\";\n        s.concat(\" World\");\n        s.toUpperCase();\n        System.out.print(s);\n    }\n}",
     "options": [
-      "46",
-      "Error",
-      "null",
-      "0"
+      "Hello World",
+      "HELLO WORLD",
+      "HELLO",
+      "Hello"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_024",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(48); } }",
+    "difficulty": "intermediate",
+    "topic": "Strings",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        StringBuilder a=new StringBuilder(\"ab\");\n        StringBuilder b=a.append(\"c\").reverse();\n        System.out.print(a+\" \"+(a==b));\n    }\n}",
     "options": [
-      "48",
-      "Error",
-      "null",
-      "0"
+      "cba true",
+      "abc false",
+      "cba false",
+      "ab true"
     ],
     "correct_option": 0,
     "marks": 10
@@ -386,15 +386,15 @@
   {
     "id": "JAVA_PC_025",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(50); } }",
+    "difficulty": "advanced",
+    "topic": "Strings",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        String a=\"ja\"+\"va\", p=\"ja\", b=p+\"va\";\n        System.out.print((a==\"java\")+\" \"+(b==\"java\")+\" \"+(b.intern()==\"java\"));\n    }\n}",
     "options": [
-      "50",
-      "Error",
-      "null",
-      "0"
+      "true false true",
+      "true true true",
+      "false false true",
+      "true false false"
     ],
     "correct_option": 0,
     "marks": 10
@@ -402,31 +402,31 @@
   {
     "id": "JAVA_PC_026",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(52); } }",
+    "difficulty": "intermediate",
+    "topic": "Methods",
+    "question": "Java passes arguments how? Predict the output.",
+    "code": "class Test {\n    static void f(int x,int[] a){x=100; a[0]=100; a=new int[]{500};}\n    public static void main(String[] args) {\n        int x=1; int[] a={1};\n        f(x,a);\n        System.out.print(x+\" \"+a[0]);\n    }\n}",
     "options": [
-      "52",
-      "Error",
-      "null",
-      "0"
+      "100 100",
+      "1 500",
+      "1 100",
+      "1 1"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_027",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(54); } }",
+    "topic": "Classes & Objects",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        P p=new P();\n        System.out.print(p.age+\" \"+p.name+\" \"+p.ok);\n    }\n}\nclass P{int age; String name; boolean ok;}",
     "options": [
-      "54",
-      "Error",
-      "null",
-      "0"
+      "0 null false",
+      "0  false",
+      "Compilation error",
+      "NullPointerException"
     ],
     "correct_option": 0,
     "marks": 10
@@ -434,111 +434,111 @@
   {
     "id": "JAVA_PC_028",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(56); } }",
+    "difficulty": "intermediate",
+    "topic": "Classes & Objects",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        P a=new P(), b=a;\n        a=new P(); a.v=2;\n        System.out.print(b.v+\" \"+a.v);\n    }\n}\nclass P{int v=1;}",
     "options": [
-      "56",
-      "Error",
-      "null",
-      "0"
+      "2 2",
+      "1 2",
+      "1 1",
+      "2 1"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_029",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(58); } }",
+    "difficulty": "intermediate",
+    "topic": "Constructors",
+    "question": "What happens here?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new P();\n        System.out.print(\"OK\");\n    }\n}\nclass P{P(int x){}}",
     "options": [
-      "58",
-      "Error",
-      "null",
-      "0"
+      "OK",
+      "NullPointerException",
+      "Compilation error",
+      "No output"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_030",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(60); } }",
+    "topic": "Constructors",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new P();\n    }\n}\nclass P{void P(){System.out.print(\"A\");} P(){System.out.print(\"B\");}}",
     "options": [
-      "60",
-      "Error",
-      "null",
-      "0"
+      "A",
+      "AB",
+      "B",
+      "Compilation error"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_031",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(62); } }",
+    "difficulty": "intermediate",
+    "topic": "Constructors",
+    "question": "What is the order of output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new B();\n    }\n}\nclass A{A(){System.out.print(\"A\");}}\nclass B extends A{B(){this(1);System.out.print(\"B\");} B(int x){super();System.out.print(\"C\");}}",
     "options": [
-      "62",
-      "Error",
-      "null",
-      "0"
+      "ABC",
+      "CAB",
+      "ACB",
+      "BCA"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_032",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(64); } }",
+    "difficulty": "intermediate",
+    "topic": "this Keyword",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        P p=new P(); p.set(10);\n        System.out.print(p.x);\n    }\n}\nclass P{int x=5; void set(int x){x=x;}}",
     "options": [
-      "64",
-      "Error",
-      "null",
-      "0"
+      "10",
+      "0",
+      "5",
+      "Compilation error"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_033",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(66); } }",
+    "topic": "Static Keyword",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new C(); new C(); C c=new C();\n        System.out.print(c.n+\" \"+c.m);\n    }\n}\nclass C{static int n; int m; C(){n++;m++;}}",
     "options": [
-      "66",
-      "Error",
-      "null",
-      "0"
+      "1 1",
+      "3 3",
+      "1 3",
+      "3 1"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_034",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(68); } }",
+    "difficulty": "advanced",
+    "topic": "Static Keyword",
+    "question": "What is the order of output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new A(); new A();\n    }\n}\nclass A{static{System.out.print(\"S\");} {System.out.print(\"I\");} A(){System.out.print(\"C\");}}",
     "options": [
-      "68",
-      "Error",
-      "null",
-      "0"
+      "SICIC",
+      "SICSIC",
+      "ICSIC",
+      "SCICI"
     ],
     "correct_option": 0,
     "marks": 10
@@ -546,31 +546,31 @@
   {
     "id": "JAVA_PC_035",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(70); } }",
+    "difficulty": "intermediate",
+    "topic": "Static Keyword",
+    "question": "What happens here?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        A a=null;\n        a.hi();\n    }\n}\nclass A{static void hi(){System.out.print(\"Hi\");}}",
     "options": [
-      "70",
-      "Error",
-      "null",
-      "0"
+      "NullPointerException",
+      "Compilation error",
+      "No output",
+      "Hi"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_036",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(72); } }",
+    "difficulty": "advanced",
+    "topic": "Inheritance",
+    "question": "What is the initialization order?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new B();\n    }\n}\nclass A{static{System.out.print(\"1\");} A(){System.out.print(\"2\");}}\nclass B extends A{static{System.out.print(\"3\");} {System.out.print(\"4\");} B(){System.out.print(\"5\");}}",
     "options": [
-      "72",
-      "Error",
-      "null",
-      "0"
+      "13245",
+      "12345",
+      "13425",
+      "31245"
     ],
     "correct_option": 0,
     "marks": 10
@@ -578,127 +578,127 @@
   {
     "id": "JAVA_PC_037",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(74); } }",
+    "difficulty": "advanced",
+    "topic": "Inheritance",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new B();\n    }\n}\nclass A{A(){show();} void show(){System.out.print(\"A\");}}\nclass B extends A{int x=7; void show(){System.out.print(x);}}",
     "options": [
-      "74",
-      "Error",
-      "null",
+      "7",
+      "A",
+      "NullPointerException",
       "0"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_038",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(76); } }",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        A o=new B();\n        System.out.print(o.x+\" \"+o.get());\n    }\n}\nclass A{int x=10; int get(){return x;}}\nclass B extends A{int x=20; int get(){return x;}}",
     "options": [
-      "76",
-      "Error",
-      "null",
-      "0"
+      "20 20",
+      "10 20",
+      "10 10",
+      "20 10"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_039",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(78); } }",
+    "difficulty": "intermediate",
+    "topic": "Inheritance",
+    "question": "What happens here?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new B().f();\n        System.out.print(\"done\");\n    }\n}\nclass A{private void f(){}}\nclass B extends A{}",
     "options": [
-      "78",
-      "Error",
-      "null",
-      "0"
+      "done",
+      "NullPointerException",
+      "Compilation error",
+      "No output"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_040",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(80); } }",
+    "topic": "Polymorphism",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        A x=new B(); x.s();\n    }\n}\nclass A{void s(){System.out.print(\"A\");}}\nclass B extends A{void s(){System.out.print(\"B\");}}",
     "options": [
-      "80",
-      "Error",
-      "null",
-      "0"
+      "A",
+      "AB",
+      "Compilation error",
+      "B"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_041",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(82); } }",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        A x=new B(); x.s(); x.t();\n    }\n}\nclass A{static void s(){System.out.print(\"A\");} void t(){System.out.print(\"a\");}}\nclass B extends A{static void s(){System.out.print(\"B\");} void t(){System.out.print(\"b\");}}",
     "options": [
-      "82",
-      "Error",
-      "null",
-      "0"
+      "Bb",
+      "Ab",
+      "Aa",
+      "Ba"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_042",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(84); } }",
+    "difficulty": "advanced",
+    "topic": "Polymorphism",
+    "question": "Which overload is chosen?",
+    "code": "class Test {\n    static void f(long x){System.out.print(\"long\");}\n    static void f(Integer x){System.out.print(\"Integer\");}\n    static void f(int... x){System.out.print(\"varargs\");}\n    public static void main(String[] args) {\n        f(5);\n    }\n}",
     "options": [
-      "84",
-      "Error",
-      "null",
-      "0"
+      "Integer",
+      "varargs",
+      "long",
+      "Compilation error"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_043",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(86); } }",
+    "difficulty": "advanced",
+    "topic": "Polymorphism",
+    "question": "Which overload is chosen?",
+    "code": "class Test {\n    static void f(Object o){System.out.print(\"Object\");}\n    static void f(String s){System.out.print(\"String\");}\n    public static void main(String[] args) {\n        Object o=\"hi\";\n        f(o); f(null);\n    }\n}",
     "options": [
-      "86",
-      "Error",
-      "null",
-      "0"
+      "StringString",
+      "ObjectString",
+      "ObjectObject",
+      "Compilation error"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_044",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(88); } }",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "What happens when this is run?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        A a=new A();\n        B b=(B)a;\n        System.out.print(\"OK\");\n    }\n}\nclass A{}\nclass B extends A{}",
     "options": [
-      "88",
-      "Error",
-      "null",
-      "0"
+      "ClassCastException",
+      "OK",
+      "Compilation error",
+      "NullPointerException"
     ],
     "correct_option": 0,
     "marks": 10
@@ -706,95 +706,95 @@
   {
     "id": "JAVA_PC_045",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(90); } }",
+    "difficulty": "intermediate",
+    "topic": "Polymorphism",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        A a=new B(); A n=null;\n        System.out.print((a instanceof A)+\" \"+(a instanceof B)+\" \"+(n instanceof A));\n    }\n}\nclass A{}\nclass B extends A{}",
     "options": [
-      "90",
-      "Error",
-      "null",
-      "0"
+      "true false false",
+      "false true false",
+      "true true false",
+      "true true true"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_046",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(92); } }",
+    "difficulty": "intermediate",
+    "topic": "Abstraction",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new Sq().show();\n    }\n}\nabstract class S{S(){System.out.print(\"S \");} abstract int area(); void show(){System.out.print(area());}}\nclass Sq extends S{int area(){return 16;}}",
     "options": [
-      "92",
-      "Error",
-      "null",
-      "0"
+      "16",
+      "S 16",
+      "Compilation error",
+      "S 0"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_047",
     "type": "prediction_choice",
     "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(94); } }",
+    "topic": "Abstraction",
+    "question": "What happens here?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        new A().f();\n    }\n}\nabstract class A{void f(){System.out.print(\"f\");}}",
     "options": [
-      "94",
-      "Error",
-      "null",
-      "0"
+      "f",
+      "NullPointerException",
+      "No output",
+      "Compilation error"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_048",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(96); } }",
+    "difficulty": "advanced",
+    "topic": "Interfaces",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        System.out.print(new Z().hi());\n    }\n}\ninterface X{default String hi(){return \"X\";}}\ninterface Y{default String hi(){return \"Y\";}}\nclass Z implements X,Y{public String hi(){return Y.super.hi()+X.super.hi();}}",
     "options": [
-      "96",
-      "Error",
-      "null",
-      "0"
+      "XY",
+      "Y",
+      "YX",
+      "Compilation error"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_049",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(98); } }",
+    "difficulty": "intermediate",
+    "topic": "Interfaces",
+    "question": "What happens here?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        I.V=20;\n        System.out.print(I.V);\n    }\n}\ninterface I{int V=10;}",
     "options": [
-      "98",
-      "Error",
-      "null",
+      "20",
+      "10",
+      "Compilation error",
       "0"
     ],
-    "correct_option": 0,
+    "correct_option": 2,
     "marks": 10
   },
   {
     "id": "JAVA_PC_050",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(100); } }",
+    "difficulty": "intermediate",
+    "topic": "Encapsulation",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        Acc a=new Acc();\n        a.withdraw(150); a.withdraw(-50); a.withdraw(30);\n        System.out.print(a.getBal());\n    }\n}\nclass Acc{private int bal=100; int getBal(){return bal;} void withdraw(int a){if(a>0&&a<=bal)bal-=a;}}",
     "options": [
-      "100",
-      "Error",
-      "null",
-      "0"
+      "70",
+      "-80",
+      "120",
+      "-30"
     ],
     "correct_option": 0,
     "marks": 10
@@ -802,79 +802,79 @@
   {
     "id": "JAVA_PC_051",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(102); } }",
+    "difficulty": "intermediate",
+    "topic": "final Keyword",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        final StringBuilder s=new StringBuilder(\"A\");\n        s.append(\"B\");\n        System.out.print(s);\n    }\n}",
     "options": [
-      "102",
-      "Error",
-      "null",
-      "0"
+      "A",
+      "Compilation error",
+      "UnsupportedOperationException",
+      "AB"
     ],
-    "correct_option": 0,
+    "correct_option": 3,
     "marks": 10
   },
   {
     "id": "JAVA_PC_052",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(104); } }",
+    "difficulty": "intermediate",
+    "topic": "Exception Handling",
+    "question": "What will be the output?",
+    "code": "class Test {\n    static int f(){int x=1; try{return x;} finally{x=2;}}\n    public static void main(String[] args) {\n        System.out.print(f());\n    }\n}",
     "options": [
-      "104",
-      "Error",
-      "null",
-      "0"
+      "2",
+      "1",
+      "0",
+      "Compilation error"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_053",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(106); } }",
+    "difficulty": "intermediate",
+    "topic": "Exception Handling",
+    "question": "What is printed?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        try{System.out.print(\"A\"); int x=1/0; System.out.print(\"B\");}\n        catch(ArithmeticException e){System.out.print(\"C\");}\n        finally{System.out.print(\"D\");}\n    }\n}",
     "options": [
-      "106",
-      "Error",
-      "null",
-      "0"
+      "ABCD",
+      "ACD",
+      "AC",
+      "AD"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_054",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(108); } }",
+    "difficulty": "advanced",
+    "topic": "Collections",
+    "question": "What will be the output?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        var l=new java.util.ArrayList<Integer>(java.util.List.of(10,20,30));\n        l.remove(1);\n        l.remove(Integer.valueOf(10));\n        System.out.print(l);\n    }\n}",
     "options": [
-      "108",
-      "Error",
-      "null",
-      "0"
+      "[20]",
+      "[30]",
+      "[20, 30]",
+      "IndexOutOfBoundsException"
     ],
-    "correct_option": 0,
+    "correct_option": 1,
     "marks": 10
   },
   {
     "id": "JAVA_PC_055",
     "type": "prediction_choice",
-    "difficulty": "beginner",
-    "topic": "OOP",
-    "question": "What will be output?",
-    "code": "class Test { public static void main(String[] args) { System.out.println(110); } }",
+    "difficulty": "intermediate",
+    "topic": "Wrapper Classes",
+    "question": "What happens here?",
+    "code": "class Test {\n    public static void main(String[] args) {\n        Integer x=null;\n        int y=x;\n        System.out.print(y);\n    }\n}",
     "options": [
-      "110",
-      "Error",
+      "NullPointerException",
+      "0",
       "null",
-      "0"
+      "Compilation error"
     ],
     "correct_option": 0,
     "marks": 10
